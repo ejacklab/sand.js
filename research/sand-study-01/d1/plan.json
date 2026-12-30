@@ -1,0 +1,10 @@
+{
+  "rounds": 3,
+  "positions": [0.79, 0.19, 0.58],
+  "minimum_cpu_gain_pct": 5,
+  "cases": [
+    {"name": "cull", "method": "cull", "target": "initial"},
+    {"name": "scale", "method": "scale", "value": 1.0, "target": "initial"},
+    {"name": "samples", "method": "samples", "value": 26, "target": "focus_median"}
+  ]
+}

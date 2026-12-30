@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sand.js / Computation study 01</title>
+<style>
+:root{color-scheme:light;--bg:#f7f4ed;--ink:#1b2d30;--clay:#944321;--green:#126356;--line:#d8d4cb;--gray:#536164}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1020px;padding:36px 5vw 58px;background:var(--bg);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;font-size:12px;letter-spacing:2px;font-weight:700;padding:0 0 14px;border-bottom:1px solid var(--ink)}
+header span{color:var(--clay)}h1,h2{font:500 46px/1.06 Georgia,serif;letter-spacing:-1px;margin:28px 0 12px}
+h2{font-size:27px;letter-spacing:-.4px}p{margin:8px 0 18px;color:var(--gray);max-width:80ch}
+section{border-bottom:1px solid var(--line);padding:6px 0 22px}.controls{display:flex;gap:15px;flex-wrap:wrap;margin:22px 0}
+label{font-size:12px;font-weight:600;display:flex;gap:6px;flex-direction:column}
+select,button{font:500 15px system-ui;color:var(--ink);background:#fffcf5;border-radius:5px;border:1px solid #928f84;padding:9px;cursor:pointer}
+.group{flex:1}button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.bar{display:grid;align-items:center;grid-template-columns:minmax(130px,1fr) 2.6fr 82px 78px;gap:10px;margin:16px 0;line-height:1.3}
+#bars,.scroll{font-variant-numeric:tabular-nums;font-size:14px}
+.track{background:#e8e4da;height:17px;border-radius:2px;overflow:hidden}.fill{height:100%;background:var(--green)}.value,.gain{text-align:right}.gain{font-weight:700}
+small,footer{font-size:13px;color:var(--gray)}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap}td,th{padding:11px 15px;border-bottom:1px solid var(--line)}th{color:var(--gray);font-size:12px;letter-spacing:.1px;font-weight:550}th:first-child,td:first-child{text-align:left;padding-left:0}details{margin-top:20px}
+summary{font-weight:600;cursor:pointer}#caption{line-height:1.5}footer{padding-top:18px}#decision{border-left:3px solid var(--clay);padding:3px 0 3px 18px}
+@media(max-width:620px){body{padding:22px 18px}h1{font-size:35px}header{font-size:10px;letter-spacing:1.3px}
+.bar{grid-template-columns:1fr 74px 68px;gap:6px;margin:19px 0}.track{grid-column:1/-1;grid-row:2;height:11px}.controls{gap:12px}select{width:100%}.group{min-width:150px}p{font-size:15px}}
+</style>
+<header><span>Sand.js &nbsp; / &nbsp; Study 01</span> D1 &nbsp; Computation</header>
+<main>
+<h1>What does a frame cost?</h1>
+<p id="about"></p>
+<section>
+<div class="controls"><label class="group">Workload<select id="phase"><option value="initial">First render</option><option value="focus_median">Refocus</option><option value="sequence">Full sequence</option></select></label>
+<label class="group">Measure<select id="cost"><option value="cpu_ms">CPU seconds</option><option value="wall_ms">Elapsed seconds</option><option value="peak_tree_rss_mib">Peak RSS (MiB)</option></select></label>
+<label>Comparison<select id="round"><option value="0">All rounds</option></select></label></div>
+<div id="bars" aria-live="polite"></div><small id="caption"></small>
+<p id="decision"></p>
+</section>
+<section>
+<h2>Did the image change?</h2>
+<p>Each render is compared with the original at the same focus in the same round. Even a one-level channel change counts. An exact match is stricter than a visual judgment.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Exact frames</th><th>Worst mean RGB error</th><th>Max error</th></tr></thead><tbody id="pixels"></tbody></table></div>
+<small>Errors use a 0–255 scale. This table includes the first render and every focus change across all rounds.</small>
+</section>
+<section>
+<h2>Repeatability</h2>
+<div class="scroll"><table><thead id="head"></thead><tbody id="details"></tbody></table></div>
+<small id="spread"></small>
+<details><summary>How to read the results</summary>
+<p id="rules"></p>
+<p>The browser ran one case at a time. CPU seconds sum user and system time across the Chromium process tree. Several cores can work during one second of elapsed time. Timing includes a synchronous WebGL readback. The full sequence adds the initial render and all measured focus changes, taking the largest sampled RSS. It excludes PNG capture and pauses.</p>
+<p>Peak resident memory is sampled about every 100 ms. Shared pages can be counted more than once. The initial number includes browser overhead. Refocus memory can include earlier capture buffers. These runs do not measure device power or physical GPU time.</p>
+<p id="env"></p></details></section>
+</main><footer>Sand.js · Three.js r188 · 2048 × 1152 · Fixed camera and seed</footer>
+<script>
+const d=/*RESULTS*/;
+const el=id=>document.getElementById(id), ids=Object.keys(d.cases), rounds=d.plan.rounds;
+const fmt=x=>(x>0?'+':'')+x.toFixed(1)+'%';
+const name=id=>d.cases[id];
+const row=(tag,values)=>'<tr>'+values.map(x=>'<'+tag+'>'+x+'</'+tag+'>').join('')+'</tr>';
+el('about').textContent=d.trials.length+' isolated browser launches · '+rounds+' rounds · '+d.plan.positions.length+' focus changes per scene. Each trial changes one part of the original renderer.';
+for(let i=1;i<=rounds;i++)el('round').add(new Option('Round '+i,i));
+el('pixels').innerHTML=ids.slice(1).map(id=>{const s=d.summary[id];return row('td',[name(id),s.exact+' / '+s.frames,s.worst_mae.toFixed(3),s.max_error])}).join('');
+el('rules').textContent='A CPU saving must recur in every paired round and reach a median of '+d.plan.minimum_cpu_gain_pct+'% over at least three rounds. This is an experimental screening rule. Refocus uses the median over normalized vertical positions '+d.plan.positions.join(', ')+'.';
+el('env').textContent='Chromium '+d.browser+' · '+d.renderer+' · '+d.match+'/'+rounds+' original PNGs match the saved reference file. '+(d.stable?'All control captures repeated exactly.':'Control images varied across rounds.');
+function update(){
+ const p=el('phase').value,k=el('cost').value,r=+el('round').value,div=k==='peak_tree_rss_mib'?1:1000;
+ const values=ids.map(id=>{
+   const m=d.summary[id][p][k],t=d.trials.find(x=>x.round===r&&x.name===id);
+   return {id,cost:(r?t[p][k]:m.median)/div,gain:r?t.gain[p][k]:m.paired_gain_pct}
+ });
+ const cap=Math.max(...values.map(v=>v.cost));
+ el('bars').innerHTML=values.map(v=>{
+   const color=v.id==='baseline'?'#52636a':v.gain>=0?'var(--green)':'var(--clay)';
+   return '<div class="bar"><span>'+name(v.id)+'</span><div class="track"><div class="fill" style="width:'+v.cost/cap*100+'%;background:'+color+'"></div></div><span class="value">'+v.cost.toFixed(div===1?1:2)+'</span><span class="gain" style="color:'+color+'">'+(v.id==='baseline'?'Base':fmt(v.gain))+'</span></div>';
+ }).join('');
+ el('caption').textContent=(r?'Single round. ':'Bars show median costs. Percentages show median paired savings, so they can differ from the ratio of the two bars. ')+'Shorter bars mean lower cost. Positive percentages mean savings.';
+ const tests=ids.slice(1).filter(id=>d.summary[id].target===p);
+ el('decision').textContent='Targeted CPU checks across all rounds — '+(tests.map(id=>{
+ const s=d.summary[id];return name(id)+' · '+s.signal+', '+(s.output==='exact'?'pixels matched':'pixels changed')
+ }).join('. ')||'No trial targets this phase')+'.';
+ el('head').innerHTML=row('th',['Method',...Array.from({length:rounds},(_,i)=>'Round '+(i+1)),'Wins']);
+ el('details').innerHTML=ids.slice(1).map(id=>row('td',[name(id),...d.trials.filter(q=>q.name===id).map(q=>fmt(q.gain[p][k])),d.summary[id][p][k].wins+' / '+rounds])).join('');
+ el('spread').textContent='All rounds · '+el('phase').selectedOptions[0].text+' · '+el('cost').selectedOptions[0].text+'. Each value compares against that round’s original.';
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=update);
+update();
+</script></html>

@@ -1,0 +1,2185 @@
+{
+  "manifest": {
+    "plan": {
+      "rounds": 3,
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "minimum_cpu_gain_pct": 5,
+      "cases": [
+        {
+          "name": "cull",
+          "method": "cull",
+          "target": "initial"
+        },
+        {
+          "name": "scale",
+          "method": "scale",
+          "value": 1.0,
+          "target": "initial"
+        },
+        {
+          "name": "samples",
+          "method": "samples",
+          "value": 26,
+          "target": "focus_median"
+        }
+      ]
+    },
+    "html": {
+      "baseline": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+      "cull": "dc991e6098ccb8a62950c1d6e38a95ae64663872bb48e1611d812bf4d407ec3b",
+      "scale": "df6e3c6ca4a087bae4560aa9e5bdf5a5ccf72046341df1d36954f1993c6bb34b",
+      "samples": "0f4d69a9d2ab333a000c88bde190950416166bed2f0dc54554ac52aaf9026f23"
+    },
+    "probe": "1c95b5b89cbdbe5859c25b474d4999b93f2e1ba5c9a2a14833c014d9ba4caa11",
+    "queue": [
+      [
+        1,
+        "baseline"
+      ],
+      [
+        1,
+        "cull"
+      ],
+      [
+        1,
+        "scale"
+      ],
+      [
+        1,
+        "samples"
+      ],
+      [
+        2,
+        "samples"
+      ],
+      [
+        2,
+        "scale"
+      ],
+      [
+        2,
+        "cull"
+      ],
+      [
+        2,
+        "baseline"
+      ],
+      [
+        3,
+        "scale"
+      ],
+      [
+        3,
+        "samples"
+      ],
+      [
+        3,
+        "baseline"
+      ],
+      [
+        3,
+        "cull"
+      ]
+    ]
+  },
+  "summary": {
+    "baseline": {
+      "initial": {
+        "cpu_ms": {
+          "median": 181450.0,
+          "range": [
+            178080.0,
+            232120.0
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "wall_ms": {
+          "median": 39322.2,
+          "range": [
+            38855.78,
+            51501.85
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "peak_tree_rss_mib": {
+          "median": 644.39,
+          "range": [
+            643.92,
+            644.63
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        }
+      },
+      "focus_median": {
+        "cpu_ms": {
+          "median": 16940.0,
+          "range": [
+            13370.0,
+            18970.0
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "wall_ms": {
+          "median": 2580.61,
+          "range": [
+            2032.5,
+            2796.6
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "peak_tree_rss_mib": {
+          "median": 550.18,
+          "range": [
+            545.83,
+            553.19
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        }
+      },
+      "sequence": {
+        "cpu_ms": {
+          "median": 231150.0,
+          "range": [
+            219110.0,
+            287050.0
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "wall_ms": {
+          "median": 46506.93,
+          "range": [
+            45572.38,
+            59661.76
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        },
+        "peak_tree_rss_mib": {
+          "median": 644.39,
+          "range": [
+            643.92,
+            644.63
+          ],
+          "paired_gain_pct": 0.0,
+          "paired_range_pct": [
+            0.0,
+            0.0
+          ],
+          "wins": 0
+        }
+      },
+      "exact": 12,
+      "frames": 12,
+      "worst_mae": 0.0,
+      "worst_rmse": 0.0,
+      "max_error": 0
+    },
+    "cull": {
+      "initial": {
+        "cpu_ms": {
+          "median": 150830.0,
+          "range": [
+            145090.0,
+            202080.0
+          ],
+          "paired_gain_pct": 15.302,
+          "paired_range_pct": [
+            12.942,
+            20.039
+          ],
+          "wins": 3
+        },
+        "wall_ms": {
+          "median": 34795.54,
+          "range": [
+            33525.52,
+            48402.57
+          ],
+          "paired_gain_pct": 11.512,
+          "paired_range_pct": [
+            6.018,
+            13.718
+          ],
+          "wins": 3
+        },
+        "peak_tree_rss_mib": {
+          "median": 645.61,
+          "range": [
+            644.38,
+            645.63
+          ],
+          "paired_gain_pct": -0.192,
+          "paired_range_pct": [
+            -0.262,
+            0.039
+          ],
+          "wins": 1
+        }
+      },
+      "focus_median": {
+        "cpu_ms": {
+          "median": 14670.0,
+          "range": [
+            13870.0,
+            26130.0
+          ],
+          "paired_gain_pct": -3.74,
+          "paired_range_pct": [
+            -37.744,
+            13.4
+          ],
+          "wins": 1
+        },
+        "wall_ms": {
+          "median": 2111.75,
+          "range": [
+            2050.86,
+            3776.64
+          ],
+          "paired_gain_pct": -0.903,
+          "paired_range_pct": [
+            -35.044,
+            18.169
+          ],
+          "wins": 1
+        },
+        "peak_tree_rss_mib": {
+          "median": 552.87,
+          "range": [
+            546.88,
+            554.17
+          ],
+          "paired_gain_pct": -0.192,
+          "paired_range_pct": [
+            -0.725,
+            0.058
+          ],
+          "wins": 1
+        }
+      },
+      "sequence": {
+        "cpu_ms": {
+          "median": 193080.0,
+          "range": [
+            188300.0,
+            276170.0
+          ],
+          "paired_gain_pct": 11.88,
+          "paired_range_pct": [
+            3.79,
+            18.538
+          ],
+          "wins": 3
+        },
+        "wall_ms": {
+          "median": 41299.65,
+          "range": [
+            39928.88,
+            59508.94
+          ],
+          "paired_gain_pct": 9.376,
+          "paired_range_pct": [
+            0.256,
+            14.144
+          ],
+          "wins": 3
+        },
+        "peak_tree_rss_mib": {
+          "median": 645.61,
+          "range": [
+            644.38,
+            645.63
+          ],
+          "paired_gain_pct": -0.192,
+          "paired_range_pct": [
+            -0.262,
+            0.039
+          ],
+          "wins": 1
+        }
+      },
+      "exact": 12,
+      "frames": 12,
+      "worst_mae": 0.0,
+      "worst_rmse": 0.0,
+      "max_error": 0,
+      "target": "initial",
+      "signal": "lower CPU",
+      "output": "exact"
+    },
+    "scale": {
+      "initial": {
+        "cpu_ms": {
+          "median": 187090.0,
+          "range": [
+            168640.0,
+            238050.0
+          ],
+          "paired_gain_pct": -2.555,
+          "paired_range_pct": [
+            -5.06,
+            7.06
+          ],
+          "wins": 1
+        },
+        "wall_ms": {
+          "median": 39363.53,
+          "range": [
+            37585.38,
+            59662.02
+          ],
+          "paired_gain_pct": -0.105,
+          "paired_range_pct": [
+            -15.844,
+            3.27
+          ],
+          "wins": 1
+        },
+        "peak_tree_rss_mib": {
+          "median": 614.48,
+          "range": [
+            614.23,
+            616.86
+          ],
+          "paired_gain_pct": 4.611,
+          "paired_range_pct": [
+            4.308,
+            4.642
+          ],
+          "wins": 3
+        }
+      },
+      "focus_median": {
+        "cpu_ms": {
+          "median": 13850.0,
+          "range": [
+            13200.0,
+            23780.0
+          ],
+          "paired_gain_pct": 1.272,
+          "paired_range_pct": [
+            -25.356,
+            18.241
+          ],
+          "wins": 2
+        },
+        "wall_ms": {
+          "median": 2054.16,
+          "range": [
+            2042.4,
+            3567.99
+          ],
+          "paired_gain_pct": -0.487,
+          "paired_range_pct": [
+            -27.583,
+            20.4
+          ],
+          "wins": 1
+        },
+        "peak_tree_rss_mib": {
+          "median": 524.39,
+          "range": [
+            516.05,
+            525.67
+          ],
+          "paired_gain_pct": 4.975,
+          "paired_range_pct": [
+            4.688,
+            5.456
+          ],
+          "wins": 3
+        }
+      },
+      "sequence": {
+        "cpu_ms": {
+          "median": 227490.0,
+          "range": [
+            211780.0,
+            308090.0
+          ],
+          "paired_gain_pct": -3.825,
+          "paired_range_pct": [
+            -7.33,
+            8.38
+          ],
+          "wins": 1
+        },
+        "wall_ms": {
+          "median": 45463.41,
+          "range": [
+            44042.57,
+            70104.45
+          ],
+          "paired_gain_pct": 0.239,
+          "paired_range_pct": [
+            -17.503,
+            5.299
+          ],
+          "wins": 2
+        },
+        "peak_tree_rss_mib": {
+          "median": 614.48,
+          "range": [
+            614.23,
+            616.86
+          ],
+          "paired_gain_pct": 4.611,
+          "paired_range_pct": [
+            4.308,
+            4.642
+          ],
+          "wins": 3
+        }
+      },
+      "exact": 0,
+      "frames": 12,
+      "worst_mae": 2.0278,
+      "worst_rmse": 3.722,
+      "max_error": 118,
+      "target": "initial",
+      "signal": "inconclusive",
+      "output": "changed"
+    },
+    "samples": {
+      "initial": {
+        "cpu_ms": {
+          "median": 203880.0,
+          "range": [
+            168470.0,
+            272710.0
+          ],
+          "paired_gain_pct": -14.488,
+          "paired_range_pct": [
+            -17.487,
+            7.153
+          ],
+          "wins": 1
+        },
+        "wall_ms": {
+          "median": 46545.23,
+          "range": [
+            37562.8,
+            65005.67
+          ],
+          "paired_gain_pct": -18.369,
+          "paired_range_pct": [
+            -26.22,
+            3.328
+          ],
+          "wins": 1
+        },
+        "peak_tree_rss_mib": {
+          "median": 645.35,
+          "range": [
+            643.44,
+            645.48
+          ],
+          "paired_gain_pct": -0.149,
+          "paired_range_pct": [
+            -0.242,
+            0.185
+          ],
+          "wins": 1
+        }
+      },
+      "focus_median": {
+        "cpu_ms": {
+          "median": 8560.0,
+          "range": [
+            6940.0,
+            9700.0
+          ],
+          "paired_gain_pct": 48.867,
+          "paired_range_pct": [
+            35.976,
+            59.032
+          ],
+          "wins": 3
+        },
+        "wall_ms": {
+          "median": 1250.57,
+          "range": [
+            1044.07,
+            1401.14
+          ],
+          "paired_gain_pct": 49.898,
+          "paired_range_pct": [
+            38.471,
+            59.542
+          ],
+          "wins": 3
+        },
+        "peak_tree_rss_mib": {
+          "median": 551.04,
+          "range": [
+            548.11,
+            564.0
+          ],
+          "paired_gain_pct": -0.418,
+          "paired_range_pct": [
+            -1.954,
+            -0.156
+          ],
+          "wins": 0
+        }
+      },
+      "sequence": {
+        "cpu_ms": {
+          "median": 229950.0,
+          "range": [
+            190620.0,
+            303350.0
+          ],
+          "paired_gain_pct": -4.947,
+          "paired_range_pct": [
+            -5.678,
+            17.534
+          ],
+          "wins": 1
+        },
+        "wall_ms": {
+          "median": 50372.15,
+          "range": [
+            40942.7,
+            69657.64
+          ],
+          "paired_gain_pct": -10.532,
+          "paired_range_pct": [
+            -16.754,
+            11.964
+          ],
+          "wins": 1
+        },
+        "peak_tree_rss_mib": {
+          "median": 645.35,
+          "range": [
+            643.44,
+            645.48
+          ],
+          "paired_gain_pct": -0.149,
+          "paired_range_pct": [
+            -0.242,
+            0.185
+          ],
+          "wins": 1
+        }
+      },
+      "exact": 0,
+      "frames": 12,
+      "worst_mae": 1.87247,
+      "worst_rmse": 3.07729,
+      "max_error": 49,
+      "target": "focus_median",
+      "signal": "lower CPU",
+      "output": "changed"
+    }
+  },
+  "trials": [
+    {
+      "html_sha256": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 7884 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 8344",
+        "[.WebGL-0x118c003bb000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 51501.85,
+        "cpu_ms": 232120.0,
+        "peak_tree_rss_mib": 643.92,
+        "start_tree_rss_mib": 303.13,
+        "rss_samples": 475
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2514.41,
+          "cpu_ms": 16900.0,
+          "peak_tree_rss_mib": 529.75,
+          "start_tree_rss_mib": 529.27,
+          "rss_samples": 24
+        },
+        {
+          "wall_ms": 2796.6,
+          "cpu_ms": 19060.0,
+          "peak_tree_rss_mib": 555.79,
+          "start_tree_rss_mib": 555.79,
+          "rss_samples": 23
+        },
+        {
+          "wall_ms": 2848.9,
+          "cpu_ms": 18970.0,
+          "peak_tree_rss_mib": 545.83,
+          "start_tree_rss_mib": 545.83,
+          "rss_samples": 26
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2796.6,
+        "cpu_ms": 18970.0,
+        "peak_tree_rss_mib": 545.83
+      },
+      "round": 1,
+      "name": "baseline",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 287050.0,
+        "wall_ms": 59661.76,
+        "peak_tree_rss_mib": 643.92
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "focus_median": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "sequence": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    },
+    {
+      "html_sha256": "dc991e6098ccb8a62950c1d6e38a95ae64663872bb48e1611d812bf4d407ec3b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 9089 ms",
+        "visible tiles 242",
+        "Three.js r188 triangles 7929856 output 2048 1152 ms to submit 10010",
+        "[.WebGL-0x381c003bde00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 48402.57,
+        "cpu_ms": 202080.0,
+        "peak_tree_rss_mib": 645.61,
+        "start_tree_rss_mib": 303.43,
+        "rss_samples": 456
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2931.58,
+          "cpu_ms": 21140.0,
+          "peak_tree_rss_mib": 530.5,
+          "start_tree_rss_mib": 529.98,
+          "rss_samples": 26
+        },
+        {
+          "wall_ms": 3776.64,
+          "cpu_ms": 26130.0,
+          "peak_tree_rss_mib": 559.09,
+          "start_tree_rss_mib": 559.06,
+          "rss_samples": 30
+        },
+        {
+          "wall_ms": 4398.15,
+          "cpu_ms": 26820.0,
+          "peak_tree_rss_mib": 546.88,
+          "start_tree_rss_mib": 546.64,
+          "rss_samples": 38
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 3776.64,
+        "cpu_ms": 26130.0,
+        "peak_tree_rss_mib": 546.88
+      },
+      "round": 1,
+      "name": "cull",
+      "work": {
+        "submitted_triangles": 7929856,
+        "tiles": 242,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 276170.0,
+        "wall_ms": 59508.94,
+        "peak_tree_rss_mib": 645.61
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 12.941581940375668,
+          "wall_ms": 6.017803243961137,
+          "peak_tree_rss_mib": -0.2624549633494929
+        },
+        "focus_median": {
+          "cpu_ms": -37.743806009488665,
+          "wall_ms": -35.043981978116285,
+          "peak_tree_rss_mib": -0.19236758697762205
+        },
+        "sequence": {
+          "cpu_ms": 3.7902804389479186,
+          "wall_ms": 0.2561439689342046,
+          "peak_tree_rss_mib": -0.2624549633494929
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    },
+    {
+      "html_sha256": "df6e3c6ca4a087bae4560aa9e5bdf5a5ccf72046341df1d36954f1993c6bb34b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "d5911de8cdd9d1084cb2eb2d2efe4744b9f8a47febd64b70ab5ec54a86293b50",
+        "focus0": "89b2a1c0b55f2bd2eef4028a47293be4c0cd492df83db9ced4272a4f272317e5",
+        "focus1": "65774ef4e5b001f9d86f50e34ca045a263611f944d536da8105470d4d30bce5f",
+        "focus2": "3a6eb2a03e137a85ff70de9cf84ea94ba16939ac1e330b553a3592b672150efa"
+      },
+      "console": [
+        "Surface built in 10339 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 11190",
+        "[.WebGL-0xd4003bde00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 59662.02,
+        "cpu_ms": 238050.0,
+        "peak_tree_rss_mib": 614.23,
+        "start_tree_rss_mib": 302.75,
+        "rss_samples": 558
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 3596.06,
+          "cpu_ms": 23780.0,
+          "peak_tree_rss_mib": 497.32,
+          "start_tree_rss_mib": 497.32,
+          "rss_samples": 24
+        },
+        {
+          "wall_ms": 3278.38,
+          "cpu_ms": 22320.0,
+          "peak_tree_rss_mib": 524.37,
+          "start_tree_rss_mib": 524.37,
+          "rss_samples": 28
+        },
+        {
+          "wall_ms": 3567.99,
+          "cpu_ms": 23940.0,
+          "peak_tree_rss_mib": 516.05,
+          "start_tree_rss_mib": 515.96,
+          "rss_samples": 25
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 3567.99,
+        "cpu_ms": 23780.0,
+        "peak_tree_rss_mib": 516.05
+      },
+      "round": 1,
+      "name": "scale",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 2359296,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 308090.0,
+        "wall_ms": 70104.45,
+        "peak_tree_rss_mib": 614.23
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": -2.554713079441668,
+          "wall_ms": -15.844421122736364,
+          "peak_tree_rss_mib": 4.610821220027324
+        },
+        "focus_median": {
+          "cpu_ms": -25.355824986821297,
+          "wall_ms": -27.583136665951507,
+          "peak_tree_rss_mib": 5.455911181136999
+        },
+        "sequence": {
+          "cpu_ms": -7.329733495906637,
+          "wall_ms": -17.503154449349122,
+          "peak_tree_rss_mib": 4.610821220027324
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 2118084,
+          "mae": 2.00963,
+          "rmse": 3.65907,
+          "max_error": 110
+        },
+        "focus0": {
+          "changed_pixels": 2112758,
+          "mae": 2.00063,
+          "rmse": 3.43605,
+          "max_error": 118
+        },
+        "focus1": {
+          "changed_pixels": 2102522,
+          "mae": 1.96042,
+          "rmse": 3.722,
+          "max_error": 111
+        },
+        "focus2": {
+          "changed_pixels": 2117732,
+          "mae": 2.0278,
+          "rmse": 3.53932,
+          "max_error": 104
+        }
+      }
+    },
+    {
+      "html_sha256": "0f4d69a9d2ab333a000c88bde190950416166bed2f0dc54554ac52aaf9026f23",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "db3d4fc26c0753d373bfdaec4ad92d173e9238dfcaf2f470ceb334a4930a9d55",
+        "focus0": "b3b593ae9bd0c71e836830311ca4462f0222a22a662b9732dde7c7bb44443cd7",
+        "focus1": "2d124c69fb86a9c6df81e69aed9b6251ccb36c424be175336286116b1400af73",
+        "focus2": "ee0aa21eb02a298da39c8a0bbe45de9e712bd5a862ef9f2517bbf913ac30a0c7"
+      },
+      "console": [
+        "Surface built in 8679 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 9212",
+        "[.WebGL-0x392c003bde00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 65005.67,
+        "cpu_ms": 272710.0,
+        "peak_tree_rss_mib": 645.48,
+        "start_tree_rss_mib": 304.8,
+        "rss_samples": 581
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 1902.14,
+          "cpu_ms": 12080.0,
+          "peak_tree_rss_mib": 527.12,
+          "start_tree_rss_mib": 526.98,
+          "rss_samples": 15
+        },
+        {
+          "wall_ms": 1348.69,
+          "cpu_ms": 8860.0,
+          "peak_tree_rss_mib": 556.21,
+          "start_tree_rss_mib": 556.16,
+          "rss_samples": 14
+        },
+        {
+          "wall_ms": 1401.14,
+          "cpu_ms": 9700.0,
+          "peak_tree_rss_mib": 548.11,
+          "start_tree_rss_mib": 548.04,
+          "rss_samples": 15
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 1401.14,
+        "cpu_ms": 9700.0,
+        "peak_tree_rss_mib": 548.11
+      },
+      "round": 1,
+      "name": "samples",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 63700992
+      },
+      "sequence": {
+        "cpu_ms": 303350.0,
+        "wall_ms": 69657.64,
+        "peak_tree_rss_mib": 645.48
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": -17.486644838876444,
+          "wall_ms": -26.220067822806367,
+          "peak_tree_rss_mib": -0.24226612001491787
+        },
+        "focus_median": {
+          "cpu_ms": 48.86663152345809,
+          "wall_ms": 49.8984481155689,
+          "peak_tree_rss_mib": -0.4177124745799924
+        },
+        "sequence": {
+          "cpu_ms": -5.6784532311444,
+          "wall_ms": -16.754249287986138,
+          "peak_tree_rss_mib": -0.24226612001491787
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 1873073,
+          "mae": 1.28328,
+          "rmse": 2.20395,
+          "max_error": 33
+        },
+        "focus0": {
+          "changed_pixels": 1682227,
+          "mae": 0.90346,
+          "rmse": 1.68874,
+          "max_error": 49
+        },
+        "focus1": {
+          "changed_pixels": 1991267,
+          "mae": 1.87247,
+          "rmse": 3.07729,
+          "max_error": 37
+        },
+        "focus2": {
+          "changed_pixels": 1725862,
+          "mae": 0.8988,
+          "rmse": 1.57754,
+          "max_error": 39
+        }
+      }
+    },
+    {
+      "html_sha256": "0f4d69a9d2ab333a000c88bde190950416166bed2f0dc54554ac52aaf9026f23",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "db3d4fc26c0753d373bfdaec4ad92d173e9238dfcaf2f470ceb334a4930a9d55",
+        "focus0": "b3b593ae9bd0c71e836830311ca4462f0222a22a662b9732dde7c7bb44443cd7",
+        "focus1": "2d124c69fb86a9c6df81e69aed9b6251ccb36c424be175336286116b1400af73",
+        "focus2": "ee0aa21eb02a298da39c8a0bbe45de9e712bd5a862ef9f2517bbf913ac30a0c7"
+      },
+      "console": [
+        "Surface built in 7650 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 8600",
+        "[.WebGL-0x17ac003a5e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 46545.23,
+        "cpu_ms": 203880.0,
+        "peak_tree_rss_mib": 643.44,
+        "start_tree_rss_mib": 304.14,
+        "rss_samples": 437
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 1372.06,
+          "cpu_ms": 9220.0,
+          "peak_tree_rss_mib": 537.2,
+          "start_tree_rss_mib": 534.33,
+          "rss_samples": 14
+        },
+        {
+          "wall_ms": 1204.29,
+          "cpu_ms": 8290.0,
+          "peak_tree_rss_mib": 564.0,
+          "start_tree_rss_mib": 563.99,
+          "rss_samples": 13
+        },
+        {
+          "wall_ms": 1250.57,
+          "cpu_ms": 8560.0,
+          "peak_tree_rss_mib": 566.34,
+          "start_tree_rss_mib": 566.34,
+          "rss_samples": 12
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 1250.57,
+        "cpu_ms": 8560.0,
+        "peak_tree_rss_mib": 564.0
+      },
+      "round": 2,
+      "name": "samples",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 63700992
+      },
+      "sequence": {
+        "cpu_ms": 229950.0,
+        "wall_ms": 50372.15,
+        "peak_tree_rss_mib": 643.44
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": -14.487870619946092,
+          "wall_ms": -18.368834907507736,
+          "peak_tree_rss_mib": 0.1846020197632659
+        },
+        "focus_median": {
+          "cpu_ms": 35.97606581899775,
+          "wall_ms": 38.47134071340714,
+          "peak_tree_rss_mib": -1.9541206457094207
+        },
+        "sequence": {
+          "cpu_ms": -4.947286750947013,
+          "wall_ms": -10.532190769935658,
+          "peak_tree_rss_mib": 0.1846020197632659
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 1873073,
+          "mae": 1.28328,
+          "rmse": 2.20395,
+          "max_error": 33
+        },
+        "focus0": {
+          "changed_pixels": 1682227,
+          "mae": 0.90346,
+          "rmse": 1.68874,
+          "max_error": 49
+        },
+        "focus1": {
+          "changed_pixels": 1991267,
+          "mae": 1.87247,
+          "rmse": 3.07729,
+          "max_error": 37
+        },
+        "focus2": {
+          "changed_pixels": 1725862,
+          "mae": 0.8988,
+          "rmse": 1.57754,
+          "max_error": 39
+        }
+      }
+    },
+    {
+      "html_sha256": "df6e3c6ca4a087bae4560aa9e5bdf5a5ccf72046341df1d36954f1993c6bb34b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "d5911de8cdd9d1084cb2eb2d2efe4744b9f8a47febd64b70ab5ec54a86293b50",
+        "focus0": "89b2a1c0b55f2bd2eef4028a47293be4c0cd492df83db9ced4272a4f272317e5",
+        "focus1": "65774ef4e5b001f9d86f50e34ca045a263611f944d536da8105470d4d30bce5f",
+        "focus2": "3a6eb2a03e137a85ff70de9cf84ea94ba16939ac1e330b553a3592b672150efa"
+      },
+      "console": [
+        "Surface built in 5229 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 5576",
+        "[.WebGL-0x1634003b5e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 39363.53,
+        "cpu_ms": 187090.0,
+        "peak_tree_rss_mib": 616.86,
+        "start_tree_rss_mib": 305.81,
+        "rss_samples": 368
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2042.4,
+          "cpu_ms": 13200.0,
+          "peak_tree_rss_mib": 502.5,
+          "start_tree_rss_mib": 502.17,
+          "rss_samples": 20
+        },
+        {
+          "wall_ms": 2086.85,
+          "cpu_ms": 14040.0,
+          "peak_tree_rss_mib": 531.06,
+          "start_tree_rss_mib": 531.02,
+          "rss_samples": 20
+        },
+        {
+          "wall_ms": 1970.63,
+          "cpu_ms": 13160.0,
+          "peak_tree_rss_mib": 525.67,
+          "start_tree_rss_mib": 525.58,
+          "rss_samples": 19
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2042.4,
+        "cpu_ms": 13200.0,
+        "peak_tree_rss_mib": 525.67
+      },
+      "round": 2,
+      "name": "scale",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 2359296,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 227490.0,
+        "wall_ms": 45463.41,
+        "peak_tree_rss_mib": 616.86
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": -5.059523809523809,
+          "wall_ms": -0.10510602153491348,
+          "peak_tree_rss_mib": 4.307897553635416
+        },
+        "focus_median": {
+          "cpu_ms": 1.2715033657442034,
+          "wall_ms": -0.48708487084871294,
+          "peak_tree_rss_mib": 4.974782624414774
+        },
+        "sequence": {
+          "cpu_ms": -3.824563004883392,
+          "wall_ms": 0.23911413009369686,
+          "peak_tree_rss_mib": 4.307897553635416
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 2118084,
+          "mae": 2.00963,
+          "rmse": 3.65907,
+          "max_error": 110
+        },
+        "focus0": {
+          "changed_pixels": 2112758,
+          "mae": 2.00063,
+          "rmse": 3.43605,
+          "max_error": 118
+        },
+        "focus1": {
+          "changed_pixels": 2102522,
+          "mae": 1.96042,
+          "rmse": 3.722,
+          "max_error": 111
+        },
+        "focus2": {
+          "changed_pixels": 2117732,
+          "mae": 2.0278,
+          "rmse": 3.53932,
+          "max_error": 104
+        }
+      }
+    },
+    {
+      "html_sha256": "dc991e6098ccb8a62950c1d6e38a95ae64663872bb48e1611d812bf4d407ec3b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 6327 ms",
+        "visible tiles 242",
+        "Three.js r188 triangles 7929856 output 2048 1152 ms to submit 6832",
+        "[.WebGL-0x1db4003a1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 34795.54,
+        "cpu_ms": 150830.0,
+        "peak_tree_rss_mib": 644.38,
+        "start_tree_rss_mib": 304.15,
+        "rss_samples": 331
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2050.86,
+          "cpu_ms": 13870.0,
+          "peak_tree_rss_mib": 529.52,
+          "start_tree_rss_mib": 529.18,
+          "rss_samples": 19
+        },
+        {
+          "wall_ms": 2017.02,
+          "cpu_ms": 13400.0,
+          "peak_tree_rss_mib": 558.13,
+          "start_tree_rss_mib": 558.09,
+          "rss_samples": 19
+        },
+        {
+          "wall_ms": 2436.23,
+          "cpu_ms": 14980.0,
+          "peak_tree_rss_mib": 552.87,
+          "start_tree_rss_mib": 552.77,
+          "rss_samples": 21
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2050.86,
+        "cpu_ms": 13870.0,
+        "peak_tree_rss_mib": 552.87
+      },
+      "round": 2,
+      "name": "cull",
+      "work": {
+        "submitted_triangles": 7929856,
+        "tiles": 242,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 193080.0,
+        "wall_ms": 41299.65,
+        "peak_tree_rss_mib": 644.38
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 15.302111410601977,
+          "wall_ms": 11.51171602809608,
+          "peak_tree_rss_mib": 0.03878193692505778
+        },
+        "focus_median": {
+          "cpu_ms": -3.7397157816005984,
+          "wall_ms": -0.9033210332103384,
+          "peak_tree_rss_mib": 0.057846309586227156
+        },
+        "sequence": {
+          "cpu_ms": 11.879877687006527,
+          "wall_ms": 9.37570080825271,
+          "peak_tree_rss_mib": 0.03878193692505778
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    },
+    {
+      "html_sha256": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 6040 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 6630",
+        "[.WebGL-0x1dbc003bf000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 39322.2,
+        "cpu_ms": 178080.0,
+        "peak_tree_rss_mib": 644.63,
+        "start_tree_rss_mib": 302.97,
+        "rss_samples": 370
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2246.7,
+          "cpu_ms": 14890.0,
+          "peak_tree_rss_mib": 529.83,
+          "start_tree_rss_mib": 529.32,
+          "rss_samples": 21
+        },
+        {
+          "wall_ms": 2032.5,
+          "cpu_ms": 13370.0,
+          "peak_tree_rss_mib": 558.45,
+          "start_tree_rss_mib": 558.41,
+          "rss_samples": 20
+        },
+        {
+          "wall_ms": 1970.98,
+          "cpu_ms": 12770.0,
+          "peak_tree_rss_mib": 553.19,
+          "start_tree_rss_mib": 553.1,
+          "rss_samples": 19
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2032.5,
+        "cpu_ms": 13370.0,
+        "peak_tree_rss_mib": 553.19
+      },
+      "round": 2,
+      "name": "baseline",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 219110.0,
+        "wall_ms": 45572.38,
+        "peak_tree_rss_mib": 644.63
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "focus_median": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "sequence": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    },
+    {
+      "html_sha256": "df6e3c6ca4a087bae4560aa9e5bdf5a5ccf72046341df1d36954f1993c6bb34b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "d5911de8cdd9d1084cb2eb2d2efe4744b9f8a47febd64b70ab5ec54a86293b50",
+        "focus0": "89b2a1c0b55f2bd2eef4028a47293be4c0cd492df83db9ced4272a4f272317e5",
+        "focus1": "65774ef4e5b001f9d86f50e34ca045a263611f944d536da8105470d4d30bce5f",
+        "focus2": "3a6eb2a03e137a85ff70de9cf84ea94ba16939ac1e330b553a3592b672150efa"
+      },
+      "console": [
+        "Surface built in 6310 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 6570",
+        "[.WebGL-0x11dc003b1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 37585.38,
+        "cpu_ms": 168640.0,
+        "peak_tree_rss_mib": 614.48,
+        "start_tree_rss_mib": 304.02,
+        "rss_samples": 354
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2054.16,
+          "cpu_ms": 13850.0,
+          "peak_tree_rss_mib": 501.04,
+          "start_tree_rss_mib": 500.69,
+          "rss_samples": 17
+        },
+        {
+          "wall_ms": 2418.68,
+          "cpu_ms": 15740.0,
+          "peak_tree_rss_mib": 529.6,
+          "start_tree_rss_mib": 529.54,
+          "rss_samples": 22
+        },
+        {
+          "wall_ms": 1984.35,
+          "cpu_ms": 13550.0,
+          "peak_tree_rss_mib": 524.39,
+          "start_tree_rss_mib": 524.29,
+          "rss_samples": 18
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2054.16,
+        "cpu_ms": 13850.0,
+        "peak_tree_rss_mib": 524.39
+      },
+      "round": 3,
+      "name": "scale",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 2359296,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 211780.0,
+        "wall_ms": 44042.57,
+        "peak_tree_rss_mib": 614.48
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 7.05979608707633,
+          "wall_ms": 3.2695264385375906,
+          "peak_tree_rss_mib": 4.641599031642324
+        },
+        "focus_median": {
+          "cpu_ms": 18.240850059031878,
+          "wall_ms": 20.400215452935555,
+          "peak_tree_rss_mib": 4.687556799592854
+        },
+        "sequence": {
+          "cpu_ms": 8.379839930780879,
+          "wall_ms": 5.298909216325396,
+          "peak_tree_rss_mib": 4.641599031642324
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 2118084,
+          "mae": 2.00963,
+          "rmse": 3.65907,
+          "max_error": 110
+        },
+        "focus0": {
+          "changed_pixels": 2112758,
+          "mae": 2.00063,
+          "rmse": 3.43605,
+          "max_error": 118
+        },
+        "focus1": {
+          "changed_pixels": 2102522,
+          "mae": 1.96042,
+          "rmse": 3.722,
+          "max_error": 111
+        },
+        "focus2": {
+          "changed_pixels": 2117732,
+          "mae": 2.0278,
+          "rmse": 3.53932,
+          "max_error": 104
+        }
+      }
+    },
+    {
+      "html_sha256": "0f4d69a9d2ab333a000c88bde190950416166bed2f0dc54554ac52aaf9026f23",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "db3d4fc26c0753d373bfdaec4ad92d173e9238dfcaf2f470ceb334a4930a9d55",
+        "focus0": "b3b593ae9bd0c71e836830311ca4462f0222a22a662b9732dde7c7bb44443cd7",
+        "focus1": "2d124c69fb86a9c6df81e69aed9b6251ccb36c424be175336286116b1400af73",
+        "focus2": "ee0aa21eb02a298da39c8a0bbe45de9e712bd5a862ef9f2517bbf913ac30a0c7"
+      },
+      "console": [
+        "Surface built in 6342 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 6862",
+        "[.WebGL-0x15f4003b1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 37562.8,
+        "cpu_ms": 168470.0,
+        "peak_tree_rss_mib": 645.35,
+        "start_tree_rss_mib": 303.59,
+        "rss_samples": 354
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 1044.07,
+          "cpu_ms": 6770.0,
+          "peak_tree_rss_mib": 529.52,
+          "start_tree_rss_mib": 529.23,
+          "rss_samples": 11
+        },
+        {
+          "wall_ms": 1299.59,
+          "cpu_ms": 8440.0,
+          "peak_tree_rss_mib": 558.95,
+          "start_tree_rss_mib": 558.91,
+          "rss_samples": 12
+        },
+        {
+          "wall_ms": 1036.24,
+          "cpu_ms": 6940.0,
+          "peak_tree_rss_mib": 551.04,
+          "start_tree_rss_mib": 550.94,
+          "rss_samples": 11
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 1044.07,
+        "cpu_ms": 6940.0,
+        "peak_tree_rss_mib": 551.04
+      },
+      "round": 3,
+      "name": "samples",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 63700992
+      },
+      "sequence": {
+        "cpu_ms": 190620.0,
+        "wall_ms": 40942.7,
+        "peak_tree_rss_mib": 645.35
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 7.153485808762745,
+          "wall_ms": 3.3276387708598203,
+          "peak_tree_rss_mib": -0.14897810332252773
+        },
+        "focus_median": {
+          "cpu_ms": 59.031877213695395,
+          "wall_ms": 59.5417362561565,
+          "peak_tree_rss_mib": -0.15631247955214905
+        },
+        "sequence": {
+          "cpu_ms": 17.53406878650227,
+          "wall_ms": 11.964302954419919,
+          "peak_tree_rss_mib": -0.14897810332252773
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 1873073,
+          "mae": 1.28328,
+          "rmse": 2.20395,
+          "max_error": 33
+        },
+        "focus0": {
+          "changed_pixels": 1682227,
+          "mae": 0.90346,
+          "rmse": 1.68874,
+          "max_error": 49
+        },
+        "focus1": {
+          "changed_pixels": 1991267,
+          "mae": 1.87247,
+          "rmse": 3.07729,
+          "max_error": 37
+        },
+        "focus2": {
+          "changed_pixels": 1725862,
+          "mae": 0.8988,
+          "rmse": 1.57754,
+          "max_error": 39
+        }
+      }
+    },
+    {
+      "html_sha256": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 6131 ms",
+        "Three.js r188 triangles 11796480 output 2048 1152 ms to submit 6441",
+        "[.WebGL-0x44c003b9e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 38855.78,
+        "cpu_ms": 181450.0,
+        "peak_tree_rss_mib": 644.39,
+        "start_tree_rss_mib": 301.14,
+        "rss_samples": 370
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2689.95,
+          "cpu_ms": 17200.0,
+          "peak_tree_rss_mib": 529.88,
+          "start_tree_rss_mib": 529.52,
+          "rss_samples": 21
+        },
+        {
+          "wall_ms": 2580.61,
+          "cpu_ms": 16940.0,
+          "peak_tree_rss_mib": 558.52,
+          "start_tree_rss_mib": 558.48,
+          "rss_samples": 22
+        },
+        {
+          "wall_ms": 2380.59,
+          "cpu_ms": 15560.0,
+          "peak_tree_rss_mib": 550.18,
+          "start_tree_rss_mib": 550.09,
+          "rss_samples": 23
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2580.61,
+        "cpu_ms": 16940.0,
+        "peak_tree_rss_mib": 550.18
+      },
+      "round": 3,
+      "name": "baseline",
+      "work": {
+        "submitted_triangles": 11796480,
+        "tiles": 360,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 231150.0,
+        "wall_ms": 46506.93,
+        "peak_tree_rss_mib": 644.39
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "focus_median": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        },
+        "sequence": {
+          "cpu_ms": 0.0,
+          "wall_ms": 0.0,
+          "peak_tree_rss_mib": 0.0
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    },
+    {
+      "html_sha256": "dc991e6098ccb8a62950c1d6e38a95ae64663872bb48e1611d812bf4d407ec3b",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.12.16",
+      "playwright": "1.62.0",
+      "flags": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--in-process-gpu",
+        "--ignore-gpu-blocklist"
+      ],
+      "positions": [
+        0.79,
+        0.19,
+        0.58
+      ],
+      "output": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      },
+      "console": [
+        "Surface built in 6596 ms",
+        "visible tiles 242",
+        "Three.js r188 triangles 7929856 output 2048 1152 ms to submit 7052",
+        "[.WebGL-0x18fc003bde00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "errors": [],
+      "browser": "158.0.8127.0",
+      "initial": {
+        "wall_ms": 33525.52,
+        "cpu_ms": 145090.0,
+        "peak_tree_rss_mib": 645.63,
+        "start_tree_rss_mib": 303.52,
+        "rss_samples": 321
+      },
+      "device": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "width": 2048,
+        "height": 1152,
+        "revision": "188",
+        "gpu_timer_available": true
+      },
+      "focus": [
+        {
+          "wall_ms": 2020.72,
+          "cpu_ms": 13790.0,
+          "peak_tree_rss_mib": 530.78,
+          "start_tree_rss_mib": 530.34,
+          "rss_samples": 19
+        },
+        {
+          "wall_ms": 2270.89,
+          "cpu_ms": 14670.0,
+          "peak_tree_rss_mib": 559.43,
+          "start_tree_rss_mib": 559.38,
+          "rss_samples": 22
+        },
+        {
+          "wall_ms": 2111.75,
+          "cpu_ms": 14750.0,
+          "peak_tree_rss_mib": 554.17,
+          "start_tree_rss_mib": 554.09,
+          "rss_samples": 18
+        }
+      ],
+      "focus_median": {
+        "wall_ms": 2111.75,
+        "cpu_ms": 14670.0,
+        "peak_tree_rss_mib": 554.17
+      },
+      "round": 3,
+      "name": "cull",
+      "work": {
+        "submitted_triangles": 7929856,
+        "tiles": 242,
+        "nominal_target_px": 5164824,
+        "nominal_focus_fetches": 125042688
+      },
+      "sequence": {
+        "cpu_ms": 188300.0,
+        "wall_ms": 39928.88,
+        "peak_tree_rss_mib": 645.63
+      },
+      "gain": {
+        "initial": {
+          "cpu_ms": 20.038578120694407,
+          "wall_ms": 13.71806202320479,
+          "peak_tree_rss_mib": -0.19243005012492576
+        },
+        "focus_median": {
+          "cpu_ms": 13.400236127508855,
+          "wall_ms": 18.168572546800956,
+          "peak_tree_rss_mib": -0.7252172016431003
+        },
+        "sequence": {
+          "cpu_ms": 18.53774605234696,
+          "wall_ms": 14.14423613857118,
+          "peak_tree_rss_mib": -0.19243005012492576
+        }
+      },
+      "images": {
+        "initial": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus0": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus1": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        },
+        "focus2": {
+          "changed_pixels": 0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "max_error": 0
+        }
+      }
+    }
+  ]
+}
