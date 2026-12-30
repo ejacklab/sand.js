@@ -1,3 +1,32 @@
+# Sand.js
+
+**2027 vision** · Build an open-source browser engine dedicated to simulating and rendering sand. Sand.js is a fork of [Three.js](https://github.com/mrdoob/three.js). We can change the engine itself wherever measurements show that specializing for sand helps.
+
+**Status** · Project inception. The engine still runs upstream Three.js code. The objectives below describe work ahead.
+
+## What should real sand feel like?
+
+Our first application is [Boring Stone](https://github.com/661818yijack/boring-stone). Picture a dark stone rolling slowly across moonlit volcanic sand. A low ridge builds ahead of it. Grains slip to either side, and the edges of the track settle behind it. As the camera pulls back, the track should remain part of the same landscape.
+
+## 2027 objectives
+
+- **Render sand across scales.** Preserve the appearance of grains, ripples and dunes as lighting and viewing distance change. Watch for flicker and visible jumps in detail during motion.
+- **Make contact believable.** Study displacement, accumulation and slope collapse against footage of real sand. Track where displaced material goes. Keep Boring Stone’s gradual surface restoration a separate game effect.
+- **Specialize the engine.** Profile simulation, geometry updates, memory traffic and shading. Use those results to decide which Three.js internals to change.
+- **Measure the benefit.** Start with desktop browsers, then repeat on a Samsung Galaxy S25 Ultra. Publish the scenes, settings, results and trade-offs so others can reproduce the comparison.
+
+## How will we know it works?
+
+Can Sand.js produce more convincing sand than stock Three.js on the same hardware within the same frame budget?
+
+Start with a tap and a rolling stone. Replay identical inputs with the same camera, lighting, resolution, device and browser. Compare recordings against real sand at matched frame budgets. At matched visual quality, report median and 95th-percentile frame times and memory use. Record both engine revisions and keep results even when the fork shows no advantage.
+
+## Upstream documentation
+
+The packages, examples and badges below belong to Three.js. Its [MIT license](LICENSE) remains in place.
+
+---
+
 # three.js
 
 [![NPM Package][npm]][npm-url]
