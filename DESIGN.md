@@ -34,6 +34,34 @@ The proposed contract sets the centre of the depression 12 mm below the surface 
 
 The library could resolve the ID and convert units once per edit, then use a numerical helper in the inner loop. A readable public interface and efficient internal code can coexist.
 
+## Selective specialization
+
+**Keep Three.js unchanged by default. Replace only the outermost operation that needs sand-specific behaviour.** The outer operation is the one a caller uses to accomplish a task, such as creating a depression. It can use the existing renderer and shared mathematics directly.
+
+| What we observe | What to do |
+| --- | --- |
+| Three.js already expresses the operation clearly and meets the quality and computation goals | Use it directly. Skip a Sand.js alias that simply forwards the same arguments. |
+| A sand task forces callers to reconstruct the same rules or coordinate several general operations | Give the task one descriptive entry point. Implement the sand rules there and reuse the lower-level work that still fits. |
+| A measured bottleneck or a reproducible quality defect remains below that entry point | Isolate the cause, change the smallest relevant part and compare it with the unchanged baseline. |
+
+The [Study 01 experiment](research/sand-study-01/inlining/) found no consistent benefit from removing three call layers. Call depth alone is a poor reason to rewrite a working path. Keeping unrelated internals intact also limits the changes we have to reconcile when adopting upstream updates.
+
+### Example · Creating a depression
+
+A scene author wants to place a depression once. The renderer needs its height at many sample positions. These are separate tasks. A **proposed** authoring operation could look like this.
+
+```js
+sand.createSandDepression({
+  centerX: 564, centerY: 333,
+  radiusX: 381, radiusY: 76,
+  tilt: 0.155, depth: 78, bankHeight: 14, skew: 0.185
+});
+```
+
+Using the study’s procedural units, this operation would validate the radii and record the shape once. The terrain loop could then evaluate the existing shared height formula at each sample. The author supplies the shape, while the engine owns sampling. Adding a forwarding function to every sample would leave the author’s task unchanged.
+
+To evaluate this proposal, give fresh agents the same scene to build through each interface. Hold the height formula fixed. Compare first-attempt success and time per accepted build (D2), measure setup and sampling costs separately (D1), and check the resulting heights and renders (D3). The earlier pilot measured edits to existing code. This public API remains untested.
+
 ## When to share code
 
 **Allow intentional duplication when removing it would make the behaviour harder to understand, change or verify.** AI can draft similar functions quickly. We still pay for every copy that has to stay consistent.

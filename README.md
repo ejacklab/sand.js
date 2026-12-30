@@ -4,7 +4,7 @@
 
 **Status** · Project inception. The engine still runs upstream Three.js code. The objectives below describe work ahead.
 
-Our [design philosophy](DESIGN.md) is **Clear. Simple. Direct.** It explains how we design sand operations for AI agents, when to share code and how we measure the cost of making a change.
+Our [design philosophy](DESIGN.md) is **Clear. Simple. Direct.** We use [selective specialization](DESIGN.md#selective-specialization). Keep Three.js where it fits, implement sand-specific behaviour at the outermost operation that needs it, and use measurements to guide deeper changes.
 
 ## What should real sand feel like?
 
