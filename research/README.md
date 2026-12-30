@@ -2,9 +2,13 @@
 
 **Question** — Which parts of Three.js could we specialize for realistic sand, and how would we know the fork helped?
 
-This investigation covers selected paths in [Sand.js at 11b0b57](https://github.com/ejacklab/sand.js/tree/11b0b57c5c96911f690450b8078d8d8de0fd23da), Three.js 0.188.0. Only S02 has an executable experiment so far. No device speedup or visual improvement has been established.
+This investigation covers selected paths in [Sand.js at 11b0b57](https://github.com/ejacklab/sand.js/tree/11b0b57c5c96911f690450b8078d8d8de0fd23da), Three.js 0.188.0. The S02 experiment measures upload requests. Device speedups remain untested.
 
 [Upload experiment](upload.md) · [Reproduction script](upload.mjs) · [Recorded results](results.json)
+
+## Visual studies
+
+[Sand study 01 · Low sun](sand-study-01/) records a procedural Three.js beach scene and its 2048 × 1152 render. It includes the editable source, a standalone focus demo and observations on computation, build simplicity for AI agents and quality.
 
 ## How a frame reaches the GPU
 
