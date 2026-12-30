@@ -1,0 +1,84 @@
+{
+  "node": "v24.24.0",
+  "equalFloat64Heights": 657495,
+  "results": {
+    "original": {
+      "count": {
+        "land": 657495,
+        "hollow": 2629980,
+        "mainHollow": 0,
+        "noise": 6951008,
+        "clamp": 376058,
+        "square": 31747789,
+        "hill": 15779880
+      },
+      "total": 58142210,
+      "removedVsOriginal": 0
+    },
+    "wrapper": {
+      "count": {
+        "land": 657495,
+        "hollow": 2629980,
+        "mainHollow": 657495,
+        "noise": 6951008,
+        "clamp": 376058,
+        "square": 31747789,
+        "hill": 15779880
+      },
+      "total": 58799705,
+      "removedVsOriginal": -657495
+    },
+    "direct": {
+      "count": {
+        "land": 657495,
+        "hollow": 1972485,
+        "mainHollow": 657495,
+        "noise": 6951008,
+        "clamp": 376058,
+        "square": 31747789,
+        "hill": 15779880
+      },
+      "total": 58142210,
+      "removedVsOriginal": 0
+    },
+    "inline": {
+      "count": {
+        "land": 657495,
+        "hollow": 1972485,
+        "mainHollow": 0,
+        "noise": 6951008,
+        "clamp": 376058,
+        "square": 31747789,
+        "hill": 15779880
+      },
+      "total": 57484715,
+      "removedVsOriginal": 657495
+    },
+    "two": {
+      "count": {
+        "land": 0,
+        "hollow": 1972485,
+        "mainHollow": 0,
+        "noise": 6951008,
+        "clamp": 376058,
+        "square": 31747789,
+        "hill": 15779880
+      },
+      "total": 56827220,
+      "removedVsOriginal": 1314990
+    },
+    "three": {
+      "count": {
+        "land": 0,
+        "hollow": 1972485,
+        "mainHollow": 0,
+        "noise": 6779564,
+        "clamp": 204614,
+        "square": 31662067,
+        "hill": 15779880
+      },
+      "total": 56398610,
+      "removedVsOriginal": 1743600
+    }
+  }
+}

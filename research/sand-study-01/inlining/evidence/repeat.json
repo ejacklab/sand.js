@@ -1,0 +1,261 @@
+{
+  "browser": "158.0.8127.0",
+  "warmups": 6,
+  "samples": 657495,
+  "rows": [
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 409.90000000037253,
+        "original": 317.8999999994412
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 455.3999999994412,
+        "three": 430.30000000074506
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 474.6000000005588,
+        "original": 545.6999999992549
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 502.29999999981374,
+        "three": 440.20000000018626
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 523.9000000003725,
+        "original": 344.90000000037253
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 416.90000000037253,
+        "three": 321.09999999962747
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 391.20000000018626,
+        "original": 477.20000000018626
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 421.5,
+        "three": 383.20000000018626
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 350,
+        "original": 374.5
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 346,
+        "three": 371.90000000037253
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 530.2000000001863,
+        "original": 439
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 498.20000000018626,
+        "three": 450.70000000018626
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 368.1000000005588,
+        "original": 367.8999999994412
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 425.40000000037253,
+        "three": 431.1000000005588
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 327.40000000037253,
+        "original": 293.8999999994412
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 322.70000000018626,
+        "three": 392.70000000018626
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 340,
+        "original": 368.40000000037253
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 467.59999999962747,
+        "three": 327
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 420,
+        "original": 423.90000000037253
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 493.29999999981374,
+        "three": 360.30000000074506
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 395.79999999981374,
+        "original": 397
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 377.1000000005588,
+        "three": 513.0999999996275
+      }
+    },
+    {
+      "order": [
+        "three",
+        "original"
+      ],
+      "wallMs": {
+        "three": 410.40000000037253,
+        "original": 455.40000000037253
+      }
+    },
+    {
+      "order": [
+        "original",
+        "three"
+      ],
+      "wallMs": {
+        "original": 382.40000000037253,
+        "three": 369.40000000037253
+      }
+    }
+  ],
+  "summary": {
+    "medianMs": {
+      "original": 419.20000000018626,
+      "three": 394.25
+    },
+    "pairedPct": -4.455609855004538,
+    "faster": 15,
+    "blockPct": [
+      -8.93738386190353,
+      -7.814325783505804,
+      0.6971389863222766,
+      -2.1598049493026297
+    ]
+  }
+}

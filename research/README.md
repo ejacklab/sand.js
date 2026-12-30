@@ -10,6 +10,8 @@ This investigation covers selected paths in [Sand.js at 11b0b57](https://github.
 
 [Sand study 01 · Low sun](sand-study-01/) records a procedural Three.js beach scene and its 2048 × 1152 render. It includes the editable source, a standalone focus demo and observations on computation, build simplicity for AI agents and quality.
 
+[Does removing three calls make Sand.js faster?](sand-study-01/inlining/) connects a V8 compiler trace with terrain timings, 15 fresh-agent builds and image comparisons.
+
 ## How a frame reaches the GPU
 
 In [WebGLRenderer](https://github.com/ejacklab/sand.js/blob/11b0b57c5c96911f690450b8078d8d8de0fd23da/src/renderers/WebGLRenderer.js#L1721-L1743), the renderer walks the scene and optionally sorts render lists. During [traversal](https://github.com/ejacklab/sand.js/blob/11b0b57c5c96911f690450b8078d8d8de0fd23da/src/renderers/WebGLRenderer.js#L1884-L1997), visible meshes pass a frustum test unless culling is disabled. [WebGLObjects](https://github.com/ejacklab/sand.js/blob/11b0b57c5c96911f690450b8078d8d8de0fd23da/src/renderers/webgl/WebGLObjects.js#L3-L41) tracks geometry updates per frame. [WebGLAttributes](https://github.com/ejacklab/sand.js/blob/11b0b57c5c96911f690450b8078d8d8de0fd23da/src/renderers/webgl/WebGLAttributes.js#L75-L139) can merge buffer update ranges. Its [version check](https://github.com/ejacklab/sand.js/blob/11b0b57c5c96911f690450b8078d8d8de0fd23da/src/renderers/webgl/WebGLAttributes.js#L187-L217) allows unchanged buffers to be reused.

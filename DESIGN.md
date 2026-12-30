@@ -74,7 +74,9 @@ Keep the three dimensions separate so a shorter program cannot hide a slower ren
 
 ## Evidence and open questions
 
-The [D1 benchmark](https://github.com/ejacklab/sand.js/blob/ee79c8fbcad7e5c3437e4e9bdab336c9a1b916af/research/sand-study-01/d1/evidence/summary.md) found that skipping off-camera tiles reduced first-render CPU time by a median paired 15.3% across three SwiftShader rounds. All 12 comparison frames matched. That experiment measured rendering work. **Sand.js has yet to measure whether a simpler API or less abstraction improves agent performance.**
+The [D1 benchmark](https://github.com/ejacklab/sand.js/blob/ee79c8fbcad7e5c3437e4e9bdab336c9a1b916af/research/sand-study-01/d1/evidence/summary.md) found that skipping off-camera tiles reduced first-render CPU time by a median paired 15.3% across three SwiftShader rounds. All 12 comparison frames matched. That experiment measured rendering work.
+
+The [Study 01 inlining experiment](research/sand-study-01/inlining/) found that V8 already inlined three helpers inside `hollow`. Manually removing three call layers produced no consistent speedup for grid generation or fresh agents editing the scene. A change to all four banks required two edits in the expanded version and one in the shared formula. Whether a simpler public API improves first-attempt performance remains open.
 
 Three studies motivate the proposed comparisons.
 

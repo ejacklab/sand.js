@@ -1,0 +1,238 @@
+{
+  "positions": 657495,
+  "changed_positions_vs_unedited": {
+    "tune": 70893,
+    "add": 13483,
+    "shared": 143716
+  },
+  "rows": [
+    {
+      "id": "m41",
+      "task": "tune",
+      "version": "original",
+      "elapsed_s": 7.271887437,
+      "packaging_s": 0.231815911,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "86b6d7040f795be0ac2dc27c1bb16b923aee4cad6e98470b04f40d094c226eb1",
+      "html_sha256": "28f26664477f2b3fe53074cc5d3658c5f139db08bfdc726894613721c031c33b"
+    },
+    {
+      "id": "k29",
+      "task": "tune",
+      "version": "named",
+      "elapsed_s": 7.471085341,
+      "packaging_s": 0.227246975,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "8673ed062f57ea5dfaac1a308007935f1274a4772877ff630b63099ad82a25d1",
+      "html_sha256": "1c1076140b91d611337c12bf9ae5be69ec8843b4bdb5fd99f28dfb1dedbfda01"
+    },
+    {
+      "id": "p63",
+      "task": "tune",
+      "version": "three",
+      "elapsed_s": 6.205658331,
+      "packaging_s": 0.191698459,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "0f1eb083ade00236e9780cc1059453a14d0bb22568b4f8043a9971dfd685f50f",
+      "html_sha256": "0cada636336640d5bbba862722d2576dfa7d0d523449c35d201fe5fd84b3a890"
+    },
+    {
+      "id": "r58",
+      "task": "add",
+      "version": "named",
+      "elapsed_s": 8.78712912,
+      "packaging_s": 0.159019882,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "211b2eeef16f71a3cd42da2a0bdf898a11c0cc2d072a8c4c4719effba2982cf4",
+      "html_sha256": "03db86121b3f0c90c99682215fe34e10f846ae8f7fd198f33c3414f2f62c8468"
+    },
+    {
+      "id": "g21",
+      "task": "add",
+      "version": "three",
+      "elapsed_s": 6.312304314,
+      "packaging_s": 0.1632188,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "ea9c8b87be1f551cfeff997236246f7a34d80bed9078690d1fb7f81c3e99d389",
+      "html_sha256": "1b6371f8e9606480968b2ee5049fead5f18ccdc90f0e4019dd85265786edd9ce"
+    },
+    {
+      "id": "v84",
+      "task": "add",
+      "version": "original",
+      "elapsed_s": 7.78468179,
+      "packaging_s": 0.181360683,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "3e549b999f7432c439455a905b4feb699c87b4233cabe949b59f22a6ccd50512",
+      "html_sha256": "a7ce51a50a30879aede2975b456718fa01067006388c10c3b1e2f2cc1da7a098"
+    },
+    {
+      "id": "b72",
+      "task": "shared",
+      "version": "three",
+      "elapsed_s": 8.586052815,
+      "packaging_s": 0.231928267,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "e3a2521be485486e9c9e74d1906e5da606745463b355de7fdcfb6033d1f5f540",
+      "html_sha256": "135ac356f3ced46197df3f09990b19a2bac7e1025489ad4f9a015a80b26f87a3"
+    },
+    {
+      "id": "t32",
+      "task": "shared",
+      "version": "original",
+      "elapsed_s": 7.459906528,
+      "packaging_s": 0.223100558,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "6655592a5f72d6590dc428b8af2a872516e914b58fe819a29e3ebe6f2d7fc9cc",
+      "html_sha256": "297773154ab168205dd032106ed0940ce975e90cc99531589fce1397b117d92c"
+    },
+    {
+      "id": "d96",
+      "task": "shared",
+      "version": "named",
+      "elapsed_s": 8.757054292,
+      "packaging_s": 0.277999275,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 1,
+      "source_sha256": "d1089a954364266af45613a5bdf44d86d76048eba3101a0444453ab50ad3cbf0",
+      "html_sha256": "3ef8dce312c0dabda29fe8accd3872e36a45ce589f81e3607ccf63625511a6d8"
+    },
+    {
+      "id": "h44",
+      "task": "shared",
+      "version": "original",
+      "elapsed_s": 9.589088232,
+      "packaging_s": 0.448787216,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "6655592a5f72d6590dc428b8af2a872516e914b58fe819a29e3ebe6f2d7fc9cc",
+      "html_sha256": "297773154ab168205dd032106ed0940ce975e90cc99531589fce1397b117d92c"
+    },
+    {
+      "id": "f17",
+      "task": "shared",
+      "version": "three",
+      "elapsed_s": 11.742414906,
+      "packaging_s": 0.193759176,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "e3a2521be485486e9c9e74d1906e5da606745463b355de7fdcfb6033d1f5f540",
+      "html_sha256": "135ac356f3ced46197df3f09990b19a2bac7e1025489ad4f9a015a80b26f87a3"
+    },
+    {
+      "id": "w12",
+      "task": "add",
+      "version": "original",
+      "elapsed_s": 6.936503592,
+      "packaging_s": 0.164057638,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "3e549b999f7432c439455a905b4feb699c87b4233cabe949b59f22a6ccd50512",
+      "html_sha256": "a7ce51a50a30879aede2975b456718fa01067006388c10c3b1e2f2cc1da7a098"
+    },
+    {
+      "id": "z92",
+      "task": "add",
+      "version": "three",
+      "elapsed_s": 7.029072719,
+      "packaging_s": 0.250562557,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "ea9c8b87be1f551cfeff997236246f7a34d80bed9078690d1fb7f81c3e99d389",
+      "html_sha256": "1b6371f8e9606480968b2ee5049fead5f18ccdc90f0e4019dd85265786edd9ce"
+    },
+    {
+      "id": "a53",
+      "task": "tune",
+      "version": "three",
+      "elapsed_s": 7.116142127,
+      "packaging_s": 0.208584917,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "0f1eb083ade00236e9780cc1059453a14d0bb22568b4f8043a9971dfd685f50f",
+      "html_sha256": "0cada636336640d5bbba862722d2576dfa7d0d523449c35d201fe5fd84b3a890"
+    },
+    {
+      "id": "s75",
+      "task": "tune",
+      "version": "original",
+      "elapsed_s": 6.823523023,
+      "packaging_s": 0.250429679,
+      "mismatched_heights": 0,
+      "unchanged_postprocessing": true,
+      "passed": true,
+      "round": 2,
+      "source_sha256": "86b6d7040f795be0ac2dc27c1bb16b923aee4cad6e98470b04f40d094c226eb1",
+      "html_sha256": "28f26664477f2b3fe53074cc5d3658c5f139db08bfdc726894613721c031c33b"
+    }
+  ],
+  "by_version": {
+    "original": {
+      "passed": 6,
+      "count": 6,
+      "total": 45.865590602,
+      "median": 7.365896982500001,
+      "cost_per_acceptance": 7.644265100333333
+    },
+    "named": {
+      "passed": 3,
+      "count": 3,
+      "total": 25.015268753,
+      "median": 8.757054292,
+      "cost_per_acceptance": 8.338422917666668
+    },
+    "three": {
+      "passed": 6,
+      "count": 6,
+      "total": 46.991645212,
+      "median": 7.072607423,
+      "cost_per_acceptance": 7.831940868666667
+    }
+  },
+  "tasks": {
+    "tune": "Adjust only the main hollow currently centred at (564,333). Shift it 27 units right and 14 up (+x right, +y down), make its vertical radius 58 and set its depth coefficient to 90. Keep every other parameter and feature unchanged.",
+    "add": "Add one new sand hollow at (1190,550) using the same profile, tilt and skew as the existing main hollow at (564,333). Use exactly half of that hollow's horizontal radius, vertical radius, depth and raised bank height. Add its height immediately after the four existing hollows, before the hills. Preserve all existing features.",
+    "shared": "Make the raised banks less irregular for every one of the four hollows. In the bank roughness calculation change the coarse noise weight from 0.37 to 0.25 and the fine noise weight from 0.14 to 0.08. Keep everything else unchanged."
+  },
+  "inputs_sha256": {
+    "named": "40e8a8d02353eca2096d5af8f170906a31ef6966438b1a1cd6b316a46ea47905",
+    "original": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+    "three": "734afa152f63f1bbf3491c1e70891b841083affceb9829199760a5c41fe75b03"
+  }
+}

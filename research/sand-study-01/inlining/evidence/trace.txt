@@ -1,0 +1,24 @@
+original
+Inlining address {address <SharedFunctionInfo clamp>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo hill>} into address {address <SharedFunctionInfo land>}
+Inlining address {address <SharedFunctionInfo noise>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hill>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo land>}
+
+wrapper
+Inlining address {address <SharedFunctionInfo clamp>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo hill>} into address {address <SharedFunctionInfo land>}
+Inlining address {address <SharedFunctionInfo noise>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hill>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo land>}
+Inlining address {address <SharedFunctionInfo>} into address {address <SharedFunctionInfo land>}
+
+three
+Inlining address {address <SharedFunctionInfo clamp>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo hill>} into address {address <SharedFunctionInfo run>}
+Inlining address {address <SharedFunctionInfo noise>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hill>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo hollow>}
+Inlining address {address <SharedFunctionInfo square>} into address {address <SharedFunctionInfo run>}

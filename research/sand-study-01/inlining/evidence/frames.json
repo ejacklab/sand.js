@@ -1,0 +1,71 @@
+{
+  "browser": "158.0.8127.0",
+  "device": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "width": 2048,
+    "height": 1152,
+    "revision": "188",
+    "gpu_timer_available": true
+  },
+  "focus_positions_after_initial": [
+    0.79,
+    0.19,
+    0.58
+  ],
+  "designs": {
+    "original": {
+      "html_sha256": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    },
+    "wrapper": {
+      "html_sha256": "319bc35cd0a9994dcac4b5c6bbb31baea97c47089595a8ab44b021800db3257e",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    },
+    "direct": {
+      "html_sha256": "5f121eb0d1006571d33d887ca9423c79fd2ed12a91d0d9059704fd372454990a",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    },
+    "inline": {
+      "html_sha256": "5fb052636a92da77912ec1037859e54f54b4f7f184fc3451dd3361fbf11eace2",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    },
+    "two": {
+      "html_sha256": "bc0b98f7864f5f8fc18b04214bdb597bb956b0e10d71a2e67d8a219d92e752d4",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    },
+    "three": {
+      "html_sha256": "acbb7b8d18eb398a60d1c536081804fa06edc93eb2c1a050d8f97b8eefbe861e",
+      "png_sha256": {
+        "initial": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+        "focus0": "38c94d7c0b95b1a3848c75a32fa254c4e0572122550a4a2b43c7f1308b3b4b2a",
+        "focus1": "e5b92e08767e401a45cf64f511de792e9bf9c6c70f67daa9cbce0721fd133416",
+        "focus2": "32170b3c02a84da7d52a20e0a1dadf3c02f532eddad51121ec69f5bfb1751cc6"
+      }
+    }
+  }
+}

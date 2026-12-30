@@ -1,0 +1,311 @@
+{
+  "summary": {
+    "warmups": 6,
+    "rounds": 24,
+    "points": 657495,
+    "original": {
+      "medianMs": 373.25000000046566
+    },
+    "library": {
+      "medianMs": 400.59999999962747,
+      "medianPairedSavingPct": -4.320492278025911,
+      "faster": 10
+    },
+    "bounded": {
+      "medianMs": 400.0500000002794,
+      "medianPairedSavingPct": -4.827641398633887,
+      "faster": 10
+    }
+  },
+  "rows": [
+    {
+      "order": [
+        "original",
+        "library",
+        "bounded"
+      ],
+      "original": 374.70000000018626,
+      "library": 280,
+      "bounded": 400.1000000005588,
+      "librarySavingPct": 25.273552175110538,
+      "boundedSavingPct": -6.778756338500114
+    },
+    {
+      "order": [
+        "library",
+        "bounded",
+        "original"
+      ],
+      "library": 634.4000000003725,
+      "bounded": 354.19999999925494,
+      "original": 363,
+      "librarySavingPct": -74.76584022048831,
+      "boundedSavingPct": 2.4242424244476757
+    },
+    {
+      "order": [
+        "bounded",
+        "original",
+        "library"
+      ],
+      "bounded": 368.1000000005588,
+      "original": 407.40000000037253,
+      "library": 470.90000000037253,
+      "librarySavingPct": -15.586647029931754,
+      "boundedSavingPct": 9.64653902792778
+    },
+    {
+      "order": [
+        "bounded",
+        "library",
+        "original"
+      ],
+      "bounded": 496.59999999962747,
+      "library": 421.90000000037253,
+      "original": 448,
+      "librarySavingPct": 5.8258928570597,
+      "boundedSavingPct": -10.84821428563114
+    },
+    {
+      "order": [
+        "library",
+        "original",
+        "bounded"
+      ],
+      "library": 447.29999999981374,
+      "original": 334.5,
+      "bounded": 272.5,
+      "librarySavingPct": -33.72197309411471,
+      "boundedSavingPct": 18.535127055306432
+    },
+    {
+      "order": [
+        "original",
+        "bounded",
+        "library"
+      ],
+      "original": 331.29999999981374,
+      "bounded": 404.29999999981374,
+      "library": 372,
+      "librarySavingPct": -12.284938122610667,
+      "boundedSavingPct": -22.03440990040477
+    },
+    {
+      "order": [
+        "original",
+        "library",
+        "bounded"
+      ],
+      "original": 677.5999999996275,
+      "library": 386.79999999981374,
+      "bounded": 421.59999999962747,
+      "librarySavingPct": 42.916174734352666,
+      "boundedSavingPct": 37.78040141678582
+    },
+    {
+      "order": [
+        "library",
+        "bounded",
+        "original"
+      ],
+      "library": 405.3999999994412,
+      "bounded": 327.1000000005588,
+      "original": 451.79999999981374,
+      "librarySavingPct": 10.270030987249147,
+      "boundedSavingPct": 27.600708277845587
+    },
+    {
+      "order": [
+        "bounded",
+        "original",
+        "library"
+      ],
+      "bounded": 364.59999999962747,
+      "original": 383.1000000005588,
+      "library": 374.5,
+      "librarySavingPct": 2.2448446882135875,
+      "boundedSavingPct": 4.829026364109723
+    },
+    {
+      "order": [
+        "bounded",
+        "library",
+        "original"
+      ],
+      "bounded": 464.8999999994412,
+      "library": 918.7000000001863,
+      "original": 386.29999999981374,
+      "librarySavingPct": -137.82034688082558,
+      "boundedSavingPct": -20.346880662610765
+    },
+    {
+      "order": [
+        "library",
+        "original",
+        "bounded"
+      ],
+      "library": 337.79999999981374,
+      "original": 358.8999999994412,
+      "bounded": 525.7000000001863,
+      "librarySavingPct": 5.879074951145258,
+      "boundedSavingPct": -46.475341320982096
+    },
+    {
+      "order": [
+        "original",
+        "bounded",
+        "library"
+      ],
+      "original": 368.5,
+      "bounded": 379.1000000005588,
+      "library": 356.09999999962747,
+      "librarySavingPct": 3.3649932158405726,
+      "boundedSavingPct": -2.8765264587676587
+    },
+    {
+      "order": [
+        "original",
+        "library",
+        "bounded"
+      ],
+      "original": 351.8999999994412,
+      "library": 559.7999999998137,
+      "bounded": 420.8999999994412,
+      "librarySavingPct": -59.0792838876677,
+      "boundedSavingPct": -19.60784313728603
+    },
+    {
+      "order": [
+        "library",
+        "bounded",
+        "original"
+      ],
+      "library": 491.20000000018626,
+      "bounded": 457.6000000005588,
+      "original": 387.3999999994412,
+      "librarySavingPct": -26.794011358000724,
+      "boundedSavingPct": -18.120805369442138
+    },
+    {
+      "order": [
+        "bounded",
+        "original",
+        "library"
+      ],
+      "bounded": 386.29999999981374,
+      "original": 327.40000000037253,
+      "library": 299.8999999994412,
+      "librarySavingPct": 8.399511301435558,
+      "boundedSavingPct": -17.99022602302205
+    },
+    {
+      "order": [
+        "bounded",
+        "library",
+        "original"
+      ],
+      "bounded": 307.5,
+      "library": 383.19999999925494,
+      "original": 371.80000000074506,
+      "librarySavingPct": -3.0661646042192237,
+      "boundedSavingPct": 17.294244217486877
+    },
+    {
+      "order": [
+        "library",
+        "original",
+        "bounded"
+      ],
+      "library": 421.1000000005588,
+      "original": 360.19999999925494,
+      "bounded": 400,
+      "librarySavingPct": -16.907273737209838,
+      "boundedSavingPct": -11.049416990790494
+    },
+    {
+      "order": [
+        "original",
+        "bounded",
+        "library"
+      ],
+      "original": 440.29999999981374,
+      "bounded": 413,
+      "library": 392.69999999925494,
+      "librarySavingPct": 10.810810810942295,
+      "boundedSavingPct": 6.20031796498417
+    },
+    {
+      "order": [
+        "original",
+        "library",
+        "bounded"
+      ],
+      "original": 374.90000000037253,
+      "library": 395.79999999981374,
+      "bounded": 447.3999999994412,
+      "librarySavingPct": -5.574819951832599,
+      "boundedSavingPct": -19.33849026380279
+    },
+    {
+      "order": [
+        "library",
+        "bounded",
+        "original"
+      ],
+      "library": 379,
+      "bounded": 426.8999999994412,
+      "original": 370.5,
+      "librarySavingPct": -2.294197031039147,
+      "boundedSavingPct": -15.222672064626508
+    },
+    {
+      "order": [
+        "bounded",
+        "original",
+        "library"
+      ],
+      "bounded": 347.5,
+      "original": 343.40000000037253,
+      "library": 746.7999999998137,
+      "librarySavingPct": -117.47233546855082,
+      "boundedSavingPct": -1.19394292359436
+    },
+    {
+      "order": [
+        "bounded",
+        "library",
+        "original"
+      ],
+      "bounded": 866.3000000007451,
+      "library": 338.59999999962747,
+      "original": 537.7000000001863,
+      "librarySavingPct": 37.02808257401708,
+      "boundedSavingPct": -61.11214431847591
+    },
+    {
+      "order": [
+        "library",
+        "original",
+        "bounded"
+      ],
+      "library": 612.6000000005588,
+      "original": 370.5,
+      "bounded": 327.29999999981374,
+      "librarySavingPct": -65.34412955480668,
+      "boundedSavingPct": 11.659919028390354
+    },
+    {
+      "order": [
+        "original",
+        "bounded",
+        "library"
+      ],
+      "original": 408.5,
+      "bounded": 377,
+      "library": 479,
+      "librarySavingPct": -17.25826193390454,
+      "boundedSavingPct": 7.711138310893517
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

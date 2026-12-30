@@ -30,6 +30,8 @@ The study uses Three.js r188 from [the baseline revision](https://github.com/eja
 
 This is a static appearance study. It does not simulate grain movement, mass conservation or recovery. A fair follow-up comparison would reuse the same camera, seed, resolution and focus while changing one rendering technique at a time.
 
+[Follow-up experiment on function inlining](inlining/) measures what happened when we removed three call layers from the main hollow. It includes the V8 trace, a reproduction script, paired timings and fresh-agent results.
+
 ## Rebuild and verify
 
 Use Node.js with npm. The original build used Node.js 24.24.0 and esbuild 0.28.2. Run these commands from the repository root. The installation is scoped to the study directory.
