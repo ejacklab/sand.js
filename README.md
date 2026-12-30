@@ -4,6 +4,8 @@
 
 **Status** · Project inception. The engine still runs upstream Three.js code. The objectives below describe work ahead.
 
+Our [design philosophy](DESIGN.md) is **Clear. Simple. Direct.** It explains how we design sand operations for AI agents, when to share code and how we measure the cost of making a change.
+
 ## What should real sand feel like?
 
 Our first application is [Boring Stone](https://github.com/661818yijack/boring-stone). Picture a dark stone rolling slowly across moonlit volcanic sand. A low ridge builds ahead of it. Grains slip to either side, and the edges of the track settle behind it. As the camera pulls back, the track should remain part of the same landscape.
