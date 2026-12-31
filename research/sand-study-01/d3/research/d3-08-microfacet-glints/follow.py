@@ -8,7 +8,7 @@ import numpy as np
 
 from models import source, study
 from modules import d3_06_grain_geometry as cuts
-from motion import VIEWS, PHASE, draw, packed, prepare, metrics, evaluate, es
+from motion import VIEWS, PHASE, draw, packed, prepare, metrics, evaluate, es, DIAGNOSTIC_SHA
 from checks import save, verified
 from capture import sha
 
@@ -32,11 +32,13 @@ def archive(folder,label,fields):
 
 def main(folder):
     old = json.loads((folder/"motion.json").read_text())
+    if old.get("diagnostic_sha") != DIAGNOSTIC_SHA:
+        raise ValueError("Changed diagnostic. Regenerate motion.py outputs in a fresh directory.")
     r = prepare()
     if old["scene"]!=r.scene_sha or old["driver"]!=r.driver:
         raise ValueError("Changed renderer")
     rows = {}
-    report = dict(scene=r.scene_sha,driver=r.driver,views=rows,
+    report = dict(scene=r.scene_sha,driver=r.driver,views=rows,diagnostic_sha=DIAGNOSTIC_SHA,
                   sources={n:sha(source(n).encode()) for n in PAIR})
     for view,factor in VIEWS.items():
         path = folder/f"motion-{view}.npz"

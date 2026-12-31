@@ -5,7 +5,8 @@ from pathlib import Path
 import sys
 
 import numpy as np
-from models import source, MAIN
+from models import source, MAIN, GLINT
+from modules.common import replace_once
 import replay as es
 from capture import sha
 from checks import save
@@ -13,6 +14,10 @@ from checks import save
 W,H = 240,160
 PHASE = (0.,.25,.5,.75,1.)
 VIEWS = {"near":.75,"middle":1.,"far":1.4}
+# Interpolated attributes can undershoot zero on thin triangles. Bound only
+# the two inputs to the shared direct term. Values of sunVis above 1 are valid.
+SAFE_GLINT = "float glint=5.8*micro*max(sunVis,0.)*pow(max(mat.r,0.),1.3);"
+DIAGNOSTIC_SHA = sha(Path(__file__).read_bytes())
 
 
 def packed(names):
@@ -22,6 +27,8 @@ def packed(names):
     blocks = []
     for i,name in enumerate(names):
         text = source(name).split("vec3 H=normalize(L+V);")[1].split("float sparkle=")[0]
+        if name not in ("off", "quad"):  # Quad bounds its own four samples.
+            text = replace_once(text, GLINT, SAFE_GLINT)
         blocks.append("{"+text+f" result[{i}]=glint; }}")
     return ("uniform vec3 cameraPosition;\n"+prefix+"vec4 result=vec4(0.);\n"+
             "\n".join(blocks)+"\n gl_FragColor=result; }")
@@ -127,6 +134,7 @@ def prepare():
 def main(folder,names=MAIN,tag="motion"):
     r = prepare()
     report = dict(scene=r.scene_sha,driver=r.driver,phase=PHASE,views=VIEWS,
+                  diagnostic_sha=DIAGNOSTIC_SHA,
                   sources={n:sha(source(n).encode()) for n in names},results={},files={})
     for view,factor in VIEWS.items():
         f = evaluate(r,factor,names)

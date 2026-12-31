@@ -1,6 +1,6 @@
 # D3-08 · Which glints should survive camera movement?
 
-**Keep the original still. For movement with Study 01's original specular lobe, offer the limited elliptical filter (A1) as an option.** Across three distances it reduced error in the changing glint signal by 22–28% against a 64-sample reference. It also removed light. At the far distance it retained 75.8% of bright reference samples, barely passing the 75% screen. Two individual positions fell below it. Defer a default change and any claim of measured mineral realism.
+**Keep the original for stills and for camera distances beyond 7,560 units.** Consider the limited elliptical filter (A1) for movement at the three tested distances with Study 01's original specular lobe. Across three distances it reduced error in the changing glint signal by 22–28% against a 64-sample reference. It also removed light. At 7,560 units it retained 75.8% of bright reference samples, barely passing the 75% screen. Two individual positions fell below it. Defer a default change and any claim of measured mineral realism.
 
 [Step through five positions locally](compare.html) · [Original full frame](../../../Sand-Study-01.png) · [Existing filter](evidence/probe.webp) · [A1 full frame](evidence/limited.webp) · [Scientific sources and algorithms](METHOD.md) · [Protocol](PROTOCOL.md) · [Reproduce and review](VERIFY.md)
 
@@ -67,13 +67,26 @@ A increased the middle-view signal by 14.97% relative to the dense reference. It
 
 | View | Spatial error reduction | Motion error reduction | Signal vs reference | Bright locations retained | Equal-mean point / A1 motion error ×1000 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Near | 23.2% | 21.7% | 94.9% | 93.0% | 6.64 / 5.66 |
-| Middle | 23.4% | 23.1% | 92.3% | 84.1% | 8.34 / 7.20 |
+| Near | 23.1% | 21.7% | 94.9% | 93.0% | 6.64 / 5.66 |
+| Middle | 23.4% | 23.0% | 92.3% | 84.1% | 8.34 / 7.20 |
 | Far | 31.4% | 28.2% | 87.8% | 75.8% | 14.25 / 12.05 |
 | Second bank crop | 23.1% | 23.9% | 94.2% | 87.5% | 15.36 / 12.87 |
 | Module 06 cuts, middle | 17.3% | 19.7% | 90.3% | 85.1% | 6.94 / 6.33 |
 
 A1 beats uniform attenuation at the same mean across all five comparisons. Halving the original actually gave **lower** middle motion error than A1 (5.36 versus 7.20) while retaining only 52.8% of bright locations. The energy and retention gates reject that apparent win. The [16-sample sensitivity check](evidence/sensitivity.json) gives 77.1% far retention. With 64 samples, phases 0 and 1 reach only 73.4% each. Those endpoints sample adjacent columns and are strongly related. No claim of passing every frame or distance is warranted.
+
+### Where does A1 lose too much light?
+
+A [separate Mesa check](evidence/range.json) repeated the far view and moved the camera farther away. It kept the original 75% bright-sample retention and 85–115% total-signal criteria. The last view extends the far clipping plane to 18,000 to keep the patch visible.
+
+| Distance | A1 bright samples retained | A1 signal vs reference | Pooled decision |
+| --- | ---: | ---: | --- |
+| 1.40× | 75.44% | 87.04% | Pass |
+| 1.45× | 78.19% | 86.94% | Pass on this additional crop |
+| 1.50× | 73.62% | 86.51% | Fail retention |
+| 1.60× | 68.13% | 83.94% | Fail retention and signal |
+
+At 1.60× the original also retained only 69.03%. A1 can only dim an existing reflection. It cannot recover one missed by point sampling. Use the original outside the tested range to avoid extra dimming. A new distant-view filter would need its own evidence. The [reproduction notes](VERIFY.md#distance-check-after-review) separate this check from the initial SwiftShader experiment.
 
 ### What remains after focus?
 

@@ -8,7 +8,7 @@ from models import MAIN, source
 from measure import plate, webp, read
 from checks import save, verified
 from capture import sha
-from motion import VIEWS, metrics
+from motion import VIEWS, metrics, DIAGNOSTIC_SHA
 
 
 def intensity(x):
@@ -26,6 +26,8 @@ def publish(folder,dest):
     if any(d["scene"]!=frames["frames"]["original"]["scene"] for d in [motion,timing,follow]):
         raise ValueError("Mixed scene")
     for d in (motion,follow):
+        if d.get("diagnostic_sha") != DIAGNOSTIC_SHA:
+            raise ValueError("Changed motion diagnostic")
         for key,digest in d["sources"].items():
             if sha(source(key).encode())!=digest:
                 raise ValueError("Changed shader")

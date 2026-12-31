@@ -15,7 +15,7 @@ from PIL import Image
 from models import HERE, D3, MAIN, MICRO, study, source, d3_08_glints
 from capture import sha
 from checks import verified
-from motion import metrics, H, W
+from motion import metrics, H, W, DIAGNOSTIC_SHA, packed
 
 
 E = HERE/"evidence"
@@ -60,6 +60,50 @@ class Study(unittest.TestCase):
                 with patch("models.study",return_value=(js.replace(MICRO,MICRO*count),page)):
                     with self.assertRaises(ValueError):
                         source(n)
+
+    def test_packed_glint_inputs(self):
+        # Check native and supersampled paths. Negative red is invalid for
+        # pow(x, 1.3), and the authored visibility may legitimately exceed 1.
+        for name in ("original", "limited", "ellipse", "facets", "probe"):
+            text = packed((name,))
+            self.assertIn("max(sunVis,0.)*pow(max(mat.r,0.),1.3)",text)
+            self.assertNotIn("pow(mat.r,1.3)",text)
+        self.assertIn("clamp(mat.r+mx*x+my*y,0.,1.)",packed(("quad",)))
+        self.assertIn("float glint=0.",packed(("off",)))
+        with patch("motion.source",return_value=source("off")):
+            with self.assertRaises(ValueError):
+                packed(("original",))
+
+    def test_reject_stale_motion(self):
+        import follow
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for record in ({}, {"diagnostic_sha":"stale"}):
+                (folder/"motion.json").write_text(json.dumps(record))
+                with self.assertRaisesRegex(ValueError,"Changed diagnostic"):
+                    follow.main(folder)
+
+    def test_range_check(self):
+        from range_check import CASES
+        data = report("range")
+        self.assertEqual(data["diagnostic_sha"],DIAGNOSTIC_SHA)
+        self.assertEqual(data["runner_sha"],sha((HERE/"range_check.py").read_bytes()))
+        self.assertEqual(data["native_sha"],sha(packed(CASES).encode()))
+        self.assertEqual(data["reference_sha"],sha(packed(("original","facets")).encode()))
+        self.assertEqual(data["scene"],report("motion")["scene"])
+        self.assertEqual([r["factor"] for r in data["rows"]],[1.4,1.45,1.5,1.6])
+        for row in data["rows"]:
+            self.assertGreaterEqual(row["minimum_before_clamp"],-1e-5)
+            for scores in row["scores"].values():
+                self.assertTrue(np.isfinite(list(scores.values())).all())
+        for row,expected in zip(data["rows"], (True, True, False, False), strict=True):
+            scores = row["scores"]
+            self.assertEqual(passes(scores["limited"],scores["original"]),expected)
+        self.assertLess(data["rows"][2]["scores"]["limited"]["retained"],.75)
+        last = data["rows"][-1]
+        self.assertEqual(last["clip"],[2000,18000])
+        self.assertLess(last["scores"]["limited"]["retained"],.75)
+        self.assertLess(last["scores"]["limited"]["ratio"],.85)
 
     def test_defects(self):
         ref = np.zeros((5,H,W))

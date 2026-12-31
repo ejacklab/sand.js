@@ -6,7 +6,7 @@ The base is [dev 5ec9535](https://github.com/ejacklab/sand.js/commit/5ec95354bea
 
 The [source study](../../../study.js), [offline page](../../../Sand-Study-01.html), [published image](../../../Sand-Study-01.png), [shared glint probe](../../modules/d3_08_glints.py) and [Module 02 replay](../d3-02-pbr/replay.py) are unchanged. Linux x86-64 on WSL2, Intel Core i7-14700F, Python 3.12.3, Node 24.22.3, NumPy 2.4.3, Pillow 12.2.0 and SciPy 1.17.1 were used. Chrome's ANGLE 2.1.27045 and SwiftShader libraries provided OpenGL ES 3.1 through Vulkan. The JSON records include source, page, library, helper, output and scene digests.
 
-**Browser check BLOCKED.** The optional shared WebGL smoke test stopped at Chromium startup with `setsockopt: Operation not permitted`. The native GLES replay executed the real shader programs using the original Three.js draw inputs. The original output was pixel-identical. The native header supplies the camera position built-in for C, as Three.js does for WebGL. JavaScript syntax and every viewer source tile were checked, including placement and ordering. Interactive browser behavior, hardware timing, device precision, mobile thermals and human visual preferences remain untested.
+**Initial browser check blocked, independently verified before merge.** The optional shared WebGL smoke test stopped at Chromium startup with `setsockopt: Operation not permitted`. The native GLES replay executed the real shader programs using the original Three.js draw inputs. The original output was pixel-identical. The native header supplies the camera position built-in for C, as Three.js does for WebGL. JavaScript syntax and every viewer source tile were checked, including placement and ordering. A separate Chromium WebGL 2 run matched every decoded RGB pixel for the original, stock probe and A1 against the archived frames. The viewer matched all 110 tiles across the three modes and five positions, including checks of the phase label and side swap. Hardware timing, device precision, mobile thermals and human visual preferences remain untested.
 
 ## Split, Run, Review
 
@@ -41,6 +41,27 @@ SRR reuse covers the full-frame captures. The uncached diagnostic programs expli
 * [D3-05](https://github.com/ejacklab/sand.js/tree/8d87783082ea6b2284557be3c06ae3653c60a0e3/research/sand-study-01/d3/research/d3-05-depth-of-field) found energy loss for thin highlights when interpolating the encoded cache. This justified the paired pre/post measurement with the original lens. We did not change the lens. Even a filtered lens cannot recover light lost at the cache ceiling.
 * [D3-06](https://github.com/ejacklab/sand.js/tree/4a8f0f0ded6fea0f35dbe3e9bf0fc1119b35ac70/research/sand-study-01/d3/research/d3-06-granular-geometry) identified sensitivity to grain representation. Facets change normal derivatives. The only added interaction uses the unchanged [cut probe](../../modules/d3_06_grain_geometry.py) at 1 versus 0, at the middle camera only. Each pair uses its own dense reference. The [result](evidence/follow.json) gives A1 only a 2.2% spatial advantage over equal-mean dimming on the cut bed. The wider geometry campaign was unnecessary.
 * [D3-07](https://github.com/ejacklab/sand.js/tree/e1b4146e799c9640cfc7cfba3fe278ba4111cb96/research/sand-study-01/d3/research/d3-07-granular-light-scattering) reported little visible scattering here, with a maximum two-code interaction for its filtered glints. We kept diffuse exchange disabled. Its [independent review](https://github.com/ejacklab/sand.js/blob/e1b4146e799c9640cfc7cfba3fe278ba4111cb96/research/sand-study-01/d3/research/d3-07-granular-light-scattering/REVIEW.md) motivated the deliberately defective controls and effective-source cache test.
+
+## Distance check after review
+
+The [original commit](https://github.com/ejacklab/sand.js/commit/2fff004240e3c18f74bf9c2b0f647dcfe82bbef1) credits AnAn. For the follow-up, Codex (GPT-6) reproduced the browser and distance checks, corrected the diagnostic and added regression tests. The glint_metrics reviewer recomputed motion and retention, and glint_fix_review checked scope and evidence consistency. Reasoning settings were unavailable.
+
+The review used Mesa 25.0.7 llvmpipe on Linux with software GLES 3.2. The local ANGLE library did not export `eglGetPlatformDisplay`. The [Mesa results](evidence/range.json) are an independent check. The [original measurements](evidence/follow.json) retain their SwiftShader provenance.
+
+At 1.45× and phase 0.5, interpolated sunlight visibility reached −0.00420. At 1.50× the 8 × 8 reference included a mineral red value of −0.0320. Raising that value to 1.3 produced a nonfinite result. The [packed diagnostic](motion.py) now bounds both inputs below at zero before computing direct light. It preserves visibility above one, the four-sample method's separate bounds and the strict rejection of nonfinite or significantly negative readbacks. Full-frame shaders and the original protocol are unchanged.
+
+Run the following from the D3-08 directory with the analysis dependencies below, Node and Mesa's surfaceless EGL and GL libraries. This independent sweep needs no private runner.
+
+```sh
+out=$(mktemp -d)
+export OPENBLAS_NUM_THREADS=1 LP_NUM_THREADS=2
+export LIBGL_ALWAYS_SOFTWARE=1 MESA_SHADER_CACHE_DISABLE=true
+python3 -B range_check.py "$out/range.json"
+```
+
+[The sweep](range_check.py) uses the original near/far planes of 2,000 and 9,000 through 1.50×. At 1.60× it extends the far plane to 18,000 for all paired draws. The four distances use the same five horizontal phases and 64-sample target. Use the pooled criteria in [the protocol](PROTOCOL.md). Differences across drivers near the retention cutoff matter. A single extra passing crop at 1.45× does not establish a continuous operating range.
+
+For a fresh full run, regenerate the motion and follow-up records together. They now include a digest of the diagnostic so that the old float arrays cannot silently enter a new comparison. Use [the original commit](https://github.com/ejacklab/sand.js/commit/2fff004240e3c18f74bf9c2b0f647dcfe82bbef1) to reproduce the historical unguarded run.
 
 ## Reproduce locally
 
@@ -83,4 +104,4 @@ do
 done
 ```
 
-The shared suite passed 13 tests. The focused suite passed 10. The last three commands test cache reuse. Fresh packet names and timings depend on the output path, environment and machine load. The unit tests inspect the checked-in archive. Compare fresh report values and decoded RGB hashes before comparing encodings. The [timing archive](evidence/timing.npz) contains the original pre/post uint8 crops. Five `check-*.npz` files hold float32 point, A1 and 64-sample arrays in phase, row, column order. The [motion report](evidence/motion.json) lists the hashes of larger all-model diagnostic files rebuilt locally. No private SRR source is distributed.
+The shared suite and updated focused suite each passed 13 tests. The last three commands test cache reuse. Fresh packet names and timings depend on the output path, environment and machine load. The unit tests inspect the checked-in archive. Compare fresh report values and decoded RGB hashes before comparing encodings. The [timing archive](evidence/timing.npz) contains the original pre/post uint8 crops. Five `check-*.npz` files hold float32 point, A1 and 64-sample arrays in phase, row, column order. The [motion report](evidence/motion.json) lists the hashes of larger all-model diagnostic files rebuilt locally. No private SRR source is distributed.
