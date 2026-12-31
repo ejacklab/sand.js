@@ -1,0 +1,6 @@
+{
+  "case": "pool-reference",
+  "scene": "Study 01 low sun, shallow pool in the main hollow",
+  "goal": "Check reflected bank placement and retain the dry study",
+  "run": [{"id":"D3-03","amount":1,"why":"Record the full response of the existing still pool before changing its optics."}]
+}
