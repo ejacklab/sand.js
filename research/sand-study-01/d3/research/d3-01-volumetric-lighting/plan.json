@@ -1,0 +1,6 @@
+{
+  "case": "dust-control",
+  "scene": "Pinned low sun, dry sand, static camera and initial focus",
+  "goal": "Resolve shafts without flattening the hollow or erasing grains",
+  "run": [{"id":"D3-01","amount":1,"why":"Stress the maximum supported dust loading to expose leakage and loss of local contrast."}]
+}
