@@ -1,0 +1,6 @@
+{
+  "case":"glint-isolation",
+  "scene":"Dry Study 01, fixed low sun, original focus and mineral field",
+  "goal":"Reduce false glint spikes under motion without losing resolved glints.",
+  "run":[{"id":"D3-08","amount":1.0,"why":"Compare the full derivative filter against the original before changing the lobe."}]
+}

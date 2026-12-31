@@ -1,0 +1,118 @@
+{
+  "environment": {
+    "study": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+    "html": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+    "original": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.4.3",
+    "pillow": "12.2.0",
+    "node": "v24.22.3",
+    "helpers": {
+      "research/d3-02-pbr/replay.py": "1182fcfa896465ec3bb491b196e00fefefe88679e7881b0c8152736ef97ec19f",
+      "research/d3-02-pbr/scene.cjs": "ae939e6ada26719f4fd8e60b8acb94adaed4e66af3a5a0bf2252a15e0f1594c7",
+      "experiment.py": "c5c68f989c0d81544d333132f8dece30a60b60afdd8a435ec4e2461cb223259e",
+      "checks.py": "e0a7fba77822938410788ffa2b0407473e9ae1bb85cb5c5013ae7fbd229c8d06",
+      "capture.py": "9cd896d6e3b60aa08fc11cd40c73bcf877201e9c556d6c6e5fb9ff284a8516f5",
+      "research/d3-08-microfacet-glints/PROTOCOL.md": "4bdb8dcb9ff5d253adb2e423594fd75007a7314839501e3bb0299d41d677426a"
+    },
+    "libraries": {
+      "libEGL.so": "be6e4b347e447c379a11c4ce85f9f39dea29aed0d7411a302c372903556d7be9",
+      "libGLESv2.so": "87474f31914c08f0aca4df4638e4f4e28a107680df3f10c877bc53e3d63034c6",
+      "libvk_swiftshader.so": "97ac367377f95bc10b1afe7418c1768716ce66fe54af0d59e6e6b855b07df47f"
+    }
+  },
+  "packet": "review-controls-e02ad3f6b3937061.md",
+  "frames": {
+    "original": {
+      "script_sha": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+      "files": {
+        "original-dc012aba3c399202-raw.png": "f8be506a51f1359add33b6e83544839afddc515987b421091b922ce60ea40c00",
+        "original-dc012aba3c399202-focus.png": "02aa9bff182e79430843b67a65ccdf4a97462e721994d8e2f620d002cddf97df"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.6861,
+      "rgb": "d3edc35fb200433afcad7e8fe66dee2949dceb8c7adada366a0c4455b6b06fd9",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    },
+    "off": {
+      "script_sha": "aa1596443470fbcb7a715b1f72b81b60773b38c7611ec9368937776278c447c4",
+      "files": {
+        "off-aa1596443470fbcb-raw.png": "bcdcb032cd196c002f28288771f30893f8b9be377460d9232e2497757b7cf99f",
+        "off-aa1596443470fbcb-focus.png": "e32b9de32aa5fcb159c5b91c22ce3f0660f33cd49d046f6bf5cbb9da4b1867d0"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.8038,
+      "rgb": "6a1061319359391b5f2c166ebfb438d7a6132cfe024f86c5990bc41073cbabc0",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    },
+    "noSpark": {
+      "script_sha": "8ea3800de4dad7851bd291d5413b063fcc335a3f55ab3aa7464aedb9cc032209",
+      "files": {
+        "noSpark-8ea3800de4dad785-raw.png": "ab8a995420345b0eb2fbaf5f4c2cd4c1829cf84a2055bf94fa12d87e221c2b3e",
+        "noSpark-8ea3800de4dad785-focus.png": "63562c92a7aef50c7a227f1a3b8d80e56b6e610b948609f1d0f137dfcadbb4dc"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.8417,
+      "rgb": "88ebc5b6fb1fad0da7ae0a3dd78c368d2092b25fe81a0b8e66d623f1626b3133",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    },
+    "noPale": {
+      "script_sha": "a0316baa368ccdb7669e55975e2461a26aa5b918327c61539effb64cbc1f8b66",
+      "files": {
+        "noPale-a0316baa368ccdb7-raw.png": "c8d1ac2cc1fa90483b45240a39e9ec002f776a13c6ac2d399137f0a13ca606c0",
+        "noPale-a0316baa368ccdb7-focus.png": "e501c4151ec3bef5239ebd0f32739ed391b279af10c5a2b1f33443e6292f21bc"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.7617,
+      "rgb": "ae2f4c8a3021938a3109ca517eece9ae4cbaa93b3cedeacf75d2b12888df9d48",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    },
+    "plain": {
+      "script_sha": "acdbb95953d01cf8698e4105af4faaa7fcc1544dde81d42fb0fad0c0802384b8",
+      "files": {
+        "plain-acdbb95953d01cf8-raw.png": "8de42b73cb537c26ab19ac55e137672db8978ea9a77485f714abd0ac6297c8d1",
+        "plain-acdbb95953d01cf8-focus.png": "87b4e3b718e47c2d9a273b207cd4b031939669c8510d5c8733464aa9d3e2712a"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.7254,
+      "rgb": "b87ec77f8f3767bb87aad537fc86bd3a0142237ca2f51c010fd64bd340d4a3a2",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    },
+    "probe": {
+      "script_sha": "cb6b6c905b1f2623d0cb00dfa0e1abec3d8662c749a07d1db94a3cb10a668603",
+      "files": {
+        "probe-cb6b6c905b1f2623-raw.png": "2448b0653a5ef160ee98908c3256b12950bb48f717db8317d2bf7795d89ddcc7",
+        "probe-cb6b6c905b1f2623-focus.png": "4dbba2d91c22ab7c5b0cccf4f98756fd9611c0629950f3c69010161f307ff1c0"
+      },
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "seconds": 1.7295,
+      "rgb": "142aabb602ec79fad19a131d50b98d74d069fbbab7d06b7ded5c2173ce2de8c6",
+      "alpha": "b3979f0b5293c87f084edf2b6b730a27de0d1ffda566eacccc29d284150e1318"
+    }
+  }
+}
