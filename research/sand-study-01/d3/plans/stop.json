@@ -1,0 +1,8 @@
+{
+  "case": "hold-for-comparison",
+  "scene": "Study 01, dry sand, same framing.",
+  "prior": "Sky fill helps the hollow but reduces some sunlit detail. More sun elevations helped the upper transition while a lower one steepened.",
+  "goal": "Stop here for visual comparison. Retain the original while these trade-offs remain open. Do not spend another render or combine the changes.",
+  "run": [],
+  "skip": {"D3-03": "There is no pool in this scene."}
+}

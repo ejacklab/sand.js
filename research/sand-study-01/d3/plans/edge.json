@@ -1,0 +1,11 @@
+{
+  "case": "shadow-edge",
+  "scene": "Study 01, the same low sun, warm rim and dark hollow.",
+  "goal": "Smooth the cast-shadow transition while keeping the hollow dark and the lit rim distinct.",
+  "prior": "D3-11 lifted the hollow mean from 33.549 to 39.787 and the rim from 117.019 to 120.139. This widespread change warrants an isolated test of the sun angles.",
+  "run": [
+    {"id": "D3-12", "amount": 1, "why": "Sample the full seven-elevation interval to look for a softer distant transition while maintaining near contact and original overall light."}
+  ],
+  "skip": {"D3-03": "A pool changes the dry scene."},
+  "defer": {"D3-11": "Inspect the first trial separately. Do not combine both effects yet."}
+}

@@ -32,6 +32,8 @@ This is a static appearance study. It does not simulate grain movement, mass con
 
 [Follow-up experiment on function inlining](inlining/) measures what happened when we removed three call layers from the main hollow. It includes the V8 trace, a reproduction script, paired timings and fresh-agent results.
 
+[D3 visual quality experiments](d3/) provide 12 independent Python modules, an agent selection workflow and results from two shadow trials.
+
 ## Rebuild and verify
 
 Use Node.js with npm. The original build used Node.js 24.24.0 and esbuild 0.28.2. Run these commands from the repository root. The installation is scoped to the study directory.

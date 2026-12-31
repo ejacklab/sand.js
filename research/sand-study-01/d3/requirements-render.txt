@@ -1,0 +1,4 @@
+# Versions used for the recorded software-rendering pilot.
+playwright==1.62.0
+numpy==2.3.5
+pillow==13.0.0

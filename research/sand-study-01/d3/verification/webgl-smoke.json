@@ -1,0 +1,80 @@
+{
+  "baseline": {
+    "differs_from_baseline": false,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-01": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-02": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-03": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-04": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-05": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-06": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-07": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-08": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-09": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-10": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-11": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  },
+  "D3-12": {
+    "differs_from_baseline": true,
+    "refocus": true,
+    "exact_reset": true,
+    "errors": []
+  }
+}
