@@ -2,7 +2,8 @@
 function trial(mode, material, scene, direction, rise=0, warm=128){
   const diagonal=scene==='saddle';
   const top=diagonal ? [0,3,0,0,0, 3,1,2,0,0, 0,2,0,0,0, 0,0,0,1,2, 0,0,0,2,0]
-           : scene==='cap' ? [0,1,1+rise,1,0] : [3,2,1,scene==='wall'?3:0,0,1,2,3];
+           : scene==='cap' ? [0,1,1+rise,1,0]
+           : scene==='wall' ? [3,3.5,1,1.5,0,1,2,3] : [3,2,1,0,0,1,2,3];
   const n=top.length, w=diagonal?5:n, p=diagonal?6:scene==='cap'?1:2;
   const q=diagonal?18:scene==='cap'?2:5;
   const owner=Uint32Array.from(top,(_,k)=>k===p || (scene==='cap' && k===q)?1:2);
@@ -10,6 +11,10 @@ function trial(mode, material, scene, direction, rise=0, warm=128){
   for(let i=0;i<n;i++)tint.set([180,i===p?warm:128,255,i===p?97:0],4*i);
   const L=[direction*.8,.6,0];
   const a=top[p-1]-top[p+1], b=diagonal?top[p-w]-top[p+w]:0;
+  // Unit spacing and one row. The other normal components are always (2,0).
+  if(scene==='open' || scene==='wall'){
+    if(a!==2 || top[q-1]-top[q+1]!==-2)throw Error('Endpoint normal changed');
+  }
   const direct=(.069+1.04*Math.max(0,(a*L[0]+2*L[1])/Math.hypot(a,b,2)))*97/(255*.38);
   function base(t){
     const z=t/255-.5;

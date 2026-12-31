@@ -6,7 +6,7 @@
 
 ![Only the shadowed receiver. The existing probe stays bright behind a blocker. Dense preserves the illuminated edge and goes dark behind the blocker.](evidence/reference.webp)
 
-Read across the first row for a lit grain beside a shadowed one. The second row matches average receiver brightness to the reference. The last inserts a ridge. Black indicates zero received light within the grain outline. This [small independent radiosity render](REFERENCE.md) exposes differences that the full image hides.
+Read across the first row for a lit grain beside a shadowed one. The second row matches average receiver brightness to the reference. The last inserts a ridge, which also changes nearby surface normals. The [matched axial test](REVIEW.md#axial-wall) isolates the visibility check. Black indicates zero received light within the grain outline. This [small independent radiosity render](REFERENCE.md) exposes differences that the full image hides.
 
 ## Split · Three possible paths
 

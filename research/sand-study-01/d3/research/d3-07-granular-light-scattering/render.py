@@ -50,6 +50,12 @@ def source_for(effect):
     return PAIRS[effect].apply(source, 1.) if effect else source
 
 
+def script_for(name):
+    mode, _, effect = name.partition('-')
+    source = source_for(effect)
+    return d3_07_granular_scattering.apply(source,1) if mode == 'probe' else source
+
+
 def kernel():
     sparse = (HERE/'transport.js').read_text()
     return (HERE/'dense.js').read_text()+replace_once(sparse,'function transport(', 'function sparse(')
@@ -94,8 +100,7 @@ def shader(vs, fs):
 
 def run(path, name):
     mode, _, effect = name.partition('-')
-    source = source_for(effect)
-    script = d3_07_granular_scattering.apply(source,1) if mode == 'probe' else source
+    script = script_for(name)
     original, page = experiment.study()
     replay.study = lambda: (script, page.replace(original, script, 1))
     replay.start = mesa
@@ -107,7 +112,7 @@ def run(path, name):
     vs, fs = d['vertex'], d['fragment']
     extra = mode not in ('off','probe')
     if extra:
-        data, meta['bake'] = bake(source,mode)
+        data, meta['bake'] = bake(script,mode)
         vs,fs = shader(vs,fs)
         gl.glActiveTexture(0x84C2)
         tex = replay.object_id(gl.glGenTextures)
