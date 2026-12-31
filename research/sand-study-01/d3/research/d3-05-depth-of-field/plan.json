@@ -1,0 +1,6 @@
+{
+  "case": "focus-boundary",
+  "scene": "Study 01 dry sand under the original low sun",
+  "goal": "Measure whether depth rejection keeps a focused lip clear and a blurred foreground soft.",
+  "run": [{"id":"D3-05","amount":1,"why":"Check the strongest original depth rejection independently of the original lens."}]
+}

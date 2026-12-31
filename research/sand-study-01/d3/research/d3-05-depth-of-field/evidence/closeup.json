@@ -1,0 +1,41 @@
+{
+  "focus": 5772.682057724544,
+  "magnification": 1.007053059748471,
+  "focal_mm": 289.64840271413414,
+  "radius": 45.25756292408346,
+  "half_difference": {
+    "mae": 2.360320055926288,
+    "p95": 9.0,
+    "peak": 63
+  },
+  "pinhole": {
+    "hash": "16e07df34f0cdc209ba1904281e4f9b602699c745274a9df461c757a4f61fc82",
+    "error": {
+      "mae": 10.05299222027814,
+      "p95": 37.0,
+      "peak": 153
+    },
+    "grain_gradient": 4.685879453993366,
+    "foreground_gradient": 4.827146670617129
+  },
+  "disc": {
+    "hash": "eb53fa9757aad3700130a7c564f14c9685477d4309ad5127db7e96f2ef92ce88",
+    "error": {
+      "mae": 1.1552249767162182,
+      "p95": 3.0,
+      "peak": 92
+    },
+    "grain_gradient": 4.728324160702725,
+    "foreground_gradient": 2.1450162754677917
+  },
+  "reference": {
+    "hash": "2efeceb7c3891e838e704132a532506d65769c6dc4cee7c0455f5b2e46fdd8a9",
+    "error": {
+      "mae": 0.0,
+      "p95": 0.0,
+      "peak": 0
+    },
+    "grain_gradient": 4.600018856111267,
+    "foreground_gradient": 2.0317065857971284
+  }
+}

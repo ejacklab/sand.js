@@ -1,0 +1,1012 @@
+{
+  "off": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        0,
+        0
+      ],
+      "sameRow": [
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0
+      ],
+      "down": [
+        0,
+        0
+      ],
+      "r": [
+        0,
+        0
+      ],
+      "again": [
+        0,
+        0
+      ],
+      "double": [
+        0,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.5865968149234279,
+      "p95": 1.0,
+      "peak": 136
+    },
+    "html": "e815f3604b631b3d67720180f1bd4c5d4f9bbedb75b30b7fbfc1d9e7a1c59a04",
+    "png": "6c2e6550e4041d60cc48df691b86b4dac2e4971ea635f788ea163bf9edbde33d"
+  },
+  "original": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2209173,
+        2209173
+      ],
+      "sameRow": [
+        0,
+        2209173
+      ],
+      "up": [
+        2171974,
+        1482455
+      ],
+      "down": [
+        2171974,
+        2209173
+      ],
+      "r": [
+        2209173,
+        0
+      ],
+      "again": [
+        2209173,
+        2209173
+      ],
+      "double": [
+        2209173,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.19669477028347995,
+      "p95": 1.0,
+      "peak": 38
+    },
+    "html": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+    "png": "3a07600bdfe873981bc618f85fe78646900e54b45cc4b7ed5bae1a5615d6fdfb"
+  },
+  "prototype": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2208392,
+        2208392
+      ],
+      "sameRow": [
+        0,
+        2208392
+      ],
+      "up": [
+        2171088,
+        1480458
+      ],
+      "down": [
+        2171088,
+        2208392
+      ],
+      "r": [
+        2208392,
+        0
+      ],
+      "again": [
+        2208392,
+        2208392
+      ],
+      "double": [
+        2208392,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.20145507494297818,
+      "p95": 1.0,
+      "peak": 79
+    },
+    "html": "286dd463045125ca5fc77e17da9540a350954718e5338f7680027cc39f66bd2d",
+    "png": "8e7c9341515a7e113f78af5b7b20ac9b0dbfa70a1ca350a3abe31afd06f83fd2"
+  },
+  "disc": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2312210,
+        2312210
+      ],
+      "sameRow": [
+        2331213,
+        2255331
+      ],
+      "up": [
+        2277431,
+        1712403
+      ],
+      "down": [
+        2255971,
+        2278854
+      ],
+      "r": [
+        2278854,
+        0
+      ],
+      "again": [
+        2312210,
+        2312210
+      ],
+      "double": [
+        2312210,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.22052684099055067,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "ba404f7a717eb51fc108738499451e8411251961769801cc19ae94a571f5f6b5",
+    "png": "66a828ad31d19b1bb52aa5a8de843759b754ee0c2cd7f96d78959d1bf7920112"
+  },
+  "bilateral": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2311707,
+        2311707
+      ],
+      "sameRow": [
+        2330946,
+        2254853
+      ],
+      "up": [
+        2277110,
+        1710715
+      ],
+      "down": [
+        2255271,
+        2278272
+      ],
+      "r": [
+        2278272,
+        0
+      ],
+      "again": [
+        2311707,
+        2311707
+      ],
+      "double": [
+        2311707,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.22522095959595959,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "2a9467d1a1a3303bb4f490681f35d440726b13ec2a0ac5dd50b82ad0bce23ba6",
+    "png": "5c53d8c5dd1a417c8c9cfea2dd583713de7c0589dec3e5fb2943dc33e11dccb2"
+  },
+  "layers": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2319154,
+        2319154
+      ],
+      "sameRow": [
+        2334874,
+        2271748
+      ],
+      "up": [
+        2290384,
+        1799717
+      ],
+      "down": [
+        2272737,
+        2291809
+      ],
+      "r": [
+        2291809,
+        0
+      ],
+      "again": [
+        2319154,
+        2319154
+      ],
+      "double": [
+        2319154,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.261119257086999,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "61d4b7328dfcf8050b0f68c705817e9291ef5df084d67608988bfd26977bbeaf",
+    "png": "c735421d6a566707eaa9d0d4d5bccb75f4208eda068d5dfb19d7336bfcffdb04"
+  },
+  "disc-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2306795,
+        2306795
+      ],
+      "sameRow": [
+        2328814,
+        2243463
+      ],
+      "up": [
+        2267823,
+        1658647
+      ],
+      "down": [
+        2243400,
+        2269156
+      ],
+      "r": [
+        2269156,
+        0
+      ],
+      "again": [
+        2306795,
+        2306795
+      ],
+      "double": [
+        2306795,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.200273908439231,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "ca29bbb039d58f850d668a51ffb129dd18a8c780807400a5a441ebb34d34f6bf",
+    "png": "1dbcd7d80bdb793f5cf2a66d2d84bd0727d52b4afb9c304d705ee2d027a61634"
+  },
+  "disc-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2304770,
+        2304770
+      ],
+      "sameRow": [
+        2328139,
+        2238264
+      ],
+      "up": [
+        2264616,
+        1636981
+      ],
+      "down": [
+        2239307,
+        2265687
+      ],
+      "r": [
+        2265687,
+        0
+      ],
+      "again": [
+        2304770,
+        2304770
+      ],
+      "double": [
+        2304770,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.19388949983708048,
+      "p95": 1.0,
+      "peak": 111
+    },
+    "html": "c6fe9d2308c97a545fba768955bf049b866d577a5bf479fe8d00a78b8fa17362",
+    "png": "fe7dd961403facb422608b107d28d4f44c7ebdc7fa948b397dcc5eeab3a10994"
+  },
+  "closest-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": [
+      1016,
+      1008,
+      true,
+      3031,
+      1704
+    ],
+    "events": {
+      "tap": [
+        2296053,
+        2296053
+      ],
+      "sameRow": [
+        2324632,
+        2207377
+      ],
+      "up": [
+        2240993,
+        1544652
+      ],
+      "down": [
+        2213612,
+        2246135
+      ],
+      "r": [
+        2246135,
+        0
+      ],
+      "again": [
+        2296053,
+        2296053
+      ],
+      "double": [
+        2296053,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.1800922531769306,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "8cf57f60c7a29e9bb1bb1665a20a2a40a9036302be4be2e9b5884aa68646762d",
+    "png": "606fb177f0a05c9d72ddbef65077ffcafd81c96d1e20101b73f564ed5f1082e7"
+  },
+  "mixed-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": [
+      1016,
+      1008,
+      true,
+      3031,
+      1704
+    ],
+    "events": {
+      "tap": [
+        2296053,
+        2296053
+      ],
+      "sameRow": [
+        2324632,
+        2207378
+      ],
+      "up": [
+        2240996,
+        1544634
+      ],
+      "down": [
+        2213603,
+        2246131
+      ],
+      "r": [
+        2246131,
+        0
+      ],
+      "again": [
+        2296053,
+        2296053
+      ],
+      "double": [
+        2296053,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.18009734441186054,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "5e5e56c5aabc4d917550b9be9fba293d3618035f101731ab0a7db9ed3e4e5451",
+    "png": "28b91fce7b602241089ce6ae9d3888009fefe6e5da39140ac4c3eb8644501da2"
+  },
+  "silhouette-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2306673,
+        2306673
+      ],
+      "sameRow": [
+        2328329,
+        2244136
+      ],
+      "up": [
+        2268289,
+        1659052
+      ],
+      "down": [
+        2243221,
+        2268832
+      ],
+      "r": [
+        2268832,
+        0
+      ],
+      "again": [
+        2306673,
+        2306673
+      ],
+      "double": [
+        2306673,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.2001008064516129,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "80d71b0ff9f2e6a60b2f8f6fd5eb86f9ecb8ab775d376f8887cdfaee9b558e73",
+    "png": "690ae0134165684edd3e930c6094ecb96df8e7d99594419e45ca1c6507fcf714"
+  },
+  "masked-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2306132,
+        2306132
+      ],
+      "sameRow": [
+        2327474,
+        2243580
+      ],
+      "up": [
+        2267753,
+        1659279
+      ],
+      "down": [
+        2243226,
+        2268839
+      ],
+      "r": [
+        2268839,
+        0
+      ],
+      "again": [
+        2306132,
+        2306132
+      ],
+      "double": [
+        2306132,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.199907339524275,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "dc6ceef7a1f06217069f057fab58759820f1f510c481e4294c4f77acffe34ac0",
+    "png": "4eeaba0f622a8e2fd6fc551b5ace6c598be51f61b98095e65479cb0c070580e6"
+  },
+  "masked-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2304061,
+        2304061
+      ],
+      "sameRow": [
+        2326796,
+        2238263
+      ],
+      "up": [
+        2264470,
+        1637619
+      ],
+      "down": [
+        2239105,
+        2265388
+      ],
+      "r": [
+        2265388,
+        0
+      ],
+      "again": [
+        2304061,
+        2304061
+      ],
+      "double": [
+        2304061,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.19362475562072337,
+      "p95": 1.0,
+      "peak": 111
+    },
+    "html": "e4f11613ac6d1f7e57814af8fa0ef24ccfab7ee1a7c8c2f6d53f4372a2891c4e",
+    "png": "a5e96c7f405af46b202214465168eecbae7ab75c8fdfb51288846f4a08f68169"
+  },
+  "filtered-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": [
+      1016,
+      1008,
+      true,
+      3031,
+      1704
+    ],
+    "events": {
+      "tap": [
+        2296406,
+        2296406
+      ],
+      "sameRow": [
+        2323640,
+        2211052
+      ],
+      "up": [
+        2243832,
+        1551617
+      ],
+      "down": [
+        2215941,
+        2247487
+      ],
+      "r": [
+        2247487,
+        0
+      ],
+      "again": [
+        2296406,
+        2296406
+      ],
+      "double": [
+        2296406,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.17671167318344738,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "b7effa57c1d92905db1aafae51af8d766aa5dd5e504e9d8f4e64378a7f618a3f",
+    "png": "deeefd4acb8f97cbf5fe65cfad7e5a296e401c766848cfd8a45dcff7136d2955"
+  },
+  "bounded-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2306709,
+        2306709
+      ],
+      "sameRow": [
+        2328675,
+        2243526
+      ],
+      "up": [
+        2267863,
+        1658617
+      ],
+      "down": [
+        2243315,
+        2269013
+      ],
+      "r": [
+        2269013,
+        0
+      ],
+      "again": [
+        2306709,
+        2306709
+      ],
+      "double": [
+        2306709,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.20166890681003585,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "d489135f96619aca9bf0cc58a15b73f26a03a7a5e0e7f89682b32f4820e9573b",
+    "png": "2fb1910eb1bd683fdab0be55ae8b0ca6e296266f7f081be6f1b43bfa53ba69f5"
+  },
+  "bounded-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2304664,
+        2304664
+      ],
+      "sameRow": [
+        2328062,
+        2238330
+      ],
+      "up": [
+        2264619,
+        1636944
+      ],
+      "down": [
+        2239055,
+        2265602
+      ],
+      "r": [
+        2265602,
+        0
+      ],
+      "again": [
+        2304664,
+        2304664
+      ],
+      "double": [
+        2304664,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.19485683447376995,
+      "p95": 1.0,
+      "peak": 111
+    },
+    "html": "e68cd0fb9fc3b743f59e349a34edb0631bbb001895ddc418f0dfec985c003a1f",
+    "png": "e642d8638066932fa61e538d95b77703008c60a7ec1a65fcce9d8a2049b77d47"
+  },
+  "bounded_filter-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": [
+      1016,
+      1008,
+      true,
+      3031,
+      1704
+    ],
+    "events": {
+      "tap": [
+        2297130,
+        2297130
+      ],
+      "sameRow": [
+        2324941,
+        2210825
+      ],
+      "up": [
+        2243709,
+        1550979
+      ],
+      "down": [
+        2215986,
+        2247709
+      ],
+      "r": [
+        2247709,
+        0
+      ],
+      "again": [
+        2297130,
+        2297130
+      ],
+      "double": [
+        2297130,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.1788958129683936,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "8c9fc48fe1d7b1fabff1709af5016671f2c507fdd9dd70d7a7af15dde8c417c8",
+    "png": "17c45bcf49516c16c390cf95673dfe6fa66535a14cd441c64275c499b5528d37"
+  },
+  "combined-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2306709,
+        2306709
+      ],
+      "sameRow": [
+        2328675,
+        2243526
+      ],
+      "up": [
+        2267865,
+        1658600
+      ],
+      "down": [
+        2243314,
+        2269013
+      ],
+      "r": [
+        2269013,
+        0
+      ],
+      "again": [
+        2306709,
+        2306709
+      ],
+      "double": [
+        2306709,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.20163326816552624,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "8af584e57b056686fadf4d069d004ba6dc46548995e9e25d6598edfdc315eaef",
+    "png": "fa7a9dc1870f9a96f8d0cee16ab0d52695a9ff86cf05a1af833520ea87166c92"
+  },
+  "combined-64": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": null,
+    "events": {
+      "tap": [
+        2304664,
+        2304664
+      ],
+      "sameRow": [
+        2328062,
+        2238330
+      ],
+      "up": [
+        2264622,
+        1636931
+      ],
+      "down": [
+        2239055,
+        2265602
+      ],
+      "r": [
+        2265602,
+        0
+      ],
+      "again": [
+        2304664,
+        2304664
+      ],
+      "double": [
+        2304664,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.19482628706419028,
+      "p95": 1.0,
+      "peak": 111
+    },
+    "html": "31b9c1a948ca7a709087b6558683f1b96639c095ac24df449d99c7c65538bbbd",
+    "png": "be123dd3e54e12bd69f986bbb87ff77e03ec334f87c21c9b4600c3258e490848"
+  },
+  "combined_filter-52": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "complete": true,
+    "sizes": [
+      2048,
+      1152
+    ],
+    "cache": [
+      1016,
+      1008,
+      true,
+      3031,
+      1704
+    ],
+    "events": {
+      "tap": [
+        2297130,
+        2297130
+      ],
+      "sameRow": [
+        2324941,
+        2210825
+      ],
+      "up": [
+        2243711,
+        1550963
+      ],
+      "down": [
+        2215985,
+        2247709
+      ],
+      "r": [
+        2247709,
+        0
+      ],
+      "again": [
+        2297130,
+        2297130
+      ],
+      "double": [
+        2297130,
+        0
+      ]
+    },
+    "error": 0,
+    "lost": false,
+    "native_difference": {
+      "mae": 0.178860174323884,
+      "p95": 1.0,
+      "peak": 112
+    },
+    "html": "d2b2779bdde9e0e8feee17aff94a2734ef3f27a26b4ffc205aa04cd9be6212fa",
+    "png": "32acdc22b39c5c7ff32aa68d914fd63b8766ad2cdceb6a493e978a5d3b331831"
+  }
+}
