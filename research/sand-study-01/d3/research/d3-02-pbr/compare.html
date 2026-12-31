@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sand.js · Direct highlight comparison</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #eee9db; background: #17191b; font: 16px system-ui }
+header { display: flex; align-items: center; gap: 1em; flex-wrap: wrap; padding: 1em 2vw }
+b { color: #ffdc9c }
+select { border: 1px solid #777; padding: .45em; background: #282b2e; color: inherit; font: inherit }
+input { vertical-align: middle; accent-color: #ffdc9c }
+main { overflow: auto }
+figure { position: relative; margin: auto; width: min(100%,2048px); aspect-ratio: 16/9 }
+img { display: block; width: 100% }
+#trial { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--cut,50%)) }
+figure::after { content: ""; position: absolute; inset: 0 auto 0 var(--cut,50%); border-left: 1px solid #ffdc9c }
+body:has(#native:checked) figure { width: 2048px }
+footer { padding: 1em 2vw; color: #ccc }
+</style>
+<header>
+<b>Study 01 · Original on left</b>
+<label>Right
+<select id="choice">
+<option value="beck15">Beckmann 0.15</option>
+<option value="beckmann">Beckmann 0.13019</option>
+<option value="beck11">Beckmann 0.11</option>
+<option value="ggx">GGX 0.13019</option>
+<option value="ggx10">GGX 0.10</option>
+<option value="pair">Dual GGX</option>
+<option value="probe50">Probe 50%</option>
+<option value="probe100">Probe 100%</option>
+<option value="off">Glint off</option>
+</select></label>
+<label>Split <input id="split" type="range" min="0" max="100" value="50" step="0.1"></label>
+<label><input id="native" type="checkbox"> Native size</label>
+</header>
+<main>
+<figure>
+<img src="baseline.png" alt="Original low-sun scene">
+<img id="trial" src="beck15.png" alt="Selected highlight model">
+</figure>
+</main>
+<footer>Drag the split or use Home and End on the slider to switch full frames. Inspect the grain near pixel (1557, 384) at native size. All images use the same focus.</footer>
+<script>
+const choice = document.querySelector('#choice');
+const split = document.querySelector('#split');
+function show() {
+  document.querySelector('#trial').src = choice.value + '.png';
+  document.querySelector('figure').style.setProperty('--cut', split.value + '%');
+}
+choice.onchange = show;
+split.oninput = show;
+show();
+</script>
+</html>

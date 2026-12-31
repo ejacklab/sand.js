@@ -1,0 +1,411 @@
+{
+  "scope": {
+    "case": "decision",
+    "scene": "Study 01, dry low sun",
+    "goal": "Do any direct PBR treatments meet both image preferences, maintain hollow, field and focus, and improve physical behavior without new hot spots?",
+    "run": [
+      {
+        "id": "D3-02",
+        "why": "Do any direct PBR treatments meet both image preferences, maintain hollow, field and focus, and improve physical behavior without new hot spots?"
+      }
+    ]
+  },
+  "variants": {
+    "probe50": 0.5,
+    "probe100": 1.0,
+    "ggx": [
+      "ggx",
+      0.13018891098082386
+    ],
+    "beckmann": [
+      "beckmann",
+      0.13018891098082386
+    ],
+    "pair": [
+      "pair",
+      0.08,
+      0.24,
+      0.2998
+    ],
+    "ggx10": [
+      "ggx",
+      0.1
+    ],
+    "beck15": [
+      "beckmann",
+      0.15
+    ],
+    "beck11": [
+      "beckmann",
+      0.11
+    ]
+  },
+  "environment": {
+    "source": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+    "page": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+    "reference": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "hashes": {
+      "scene.cjs": "ae939e6ada26719f4fd8e60b8acb94adaed4e66af3a5a0bf2252a15e0f1594c7",
+      "replay.py": "1182fcfa896465ec3bb491b196e00fefefe88679e7881b0c8152736ef97ec19f",
+      "PROTOCOL.md": "5f14adcb77fa6ce842a88961fac0a52556bf821338e9a373752fc6a36a1ebc80",
+      "checks.py": "e0a7fba77822938410788ffa2b0407473e9ae1bb85cb5c5013ae7fbd229c8d06",
+      "capture.py": "9cd896d6e3b60aa08fc11cd40c73bcf877201e9c556d6c6e5fb9ff284a8516f5",
+      "common.py": "8919f33850018e04d7ff430dd35a2c1102728f1e97615f64185d25c1e9d85be0",
+      "d3_02_pbr.py": "82fa094cdaac5b345a684ca39b7029c782337906b515d1093db93cee14bb8c86",
+      "libEGL.so": "be6e4b347e447c379a11c4ce85f9f39dea29aed0d7411a302c372903556d7be9",
+      "libGLESv2.so": "87474f31914c08f0aca4df4638e4f4e28a107680df3f10c877bc53e3d63034c6",
+      "libvk_swiftshader.so": "97ac367377f95bc10b1afe7418c1768716ce66fe54af0d59e6e6b855b07df47f"
+    },
+    "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "node": "v24.22.3",
+    "numpy": "2.4.3",
+    "pillow": "12.2.0"
+  },
+  "results": {
+    "baseline": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        44083,
+        2206,
+        200
+      ],
+      "raw_any": 44083,
+      "rgb_sha": "d3edc35fb200433afcad7e8fe66dee2949dceb8c7adada366a0c4455b6b06fd9",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.019,
+      "clipped_pct": 0.0,
+      "detail": 12.71349,
+      "mae": 0.0,
+      "different": 0,
+      "clipped": 0,
+      "png": "baseline-947a154ba2909213.png",
+      "png_sha": "947a154ba29092136722c65e11231819e87cd4fba589905fdf98581d72bd5072",
+      "added": 0,
+      "removed": 0,
+      "js_sha": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+      "published_mae": 0.0,
+      "published_different": 0,
+      "spread": 7982,
+      "points": 1506,
+      "p999": 33.933,
+      "peak": 79.4804,
+      "spot_y": 106.7264,
+      "over64": 10
+    },
+    "off": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        36775,
+        321,
+        3
+      ],
+      "raw_any": 36775,
+      "rgb_sha": "6a1061319359391b5f2c166ebfb438d7a6132cfe024f86c5990bc41073cbabc0",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 116.873,
+      "clipped_pct": 0.0,
+      "detail": 12.54011,
+      "mae": 0.540368,
+      "different": 464904,
+      "clipped": 0,
+      "png": "off-a77aaec702027dc4.png",
+      "png_sha": "a77aaec702027dc4c2763a42c7124b8c9cb78078df45ebd73d1adcf00722ea02",
+      "added": 1,
+      "removed": 2,
+      "js_sha": "e9356e4d4948de3aef2593fff2a5232272546b5eefaee3922f340d1a001698e4",
+      "delta": "off.rgb.z",
+      "delta_sha": "8b4ce31aad83f1aa8e07875be65edc71d539ef024a9b750932fd89ace9431632"
+    },
+    "probe50": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        41342,
+        944,
+        32
+      ],
+      "raw_any": 41342,
+      "rgb_sha": "8a7a26532c9563460d5a47a8400bc4b956ad0b88a63a9ec43369ab81aa15154e",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.054,
+      "clipped_pct": 0.0,
+      "detail": 12.68692,
+      "mae": 0.205017,
+      "different": 549801,
+      "clipped": 0,
+      "spread": 8253,
+      "points": 1041,
+      "p999": 26.0052,
+      "peak": 68.5016,
+      "spot_y": 130.8852,
+      "over64": 2,
+      "png": "probe50-55d407cdeb5f4dad.png",
+      "png_sha": "55d407cdeb5f4dad3331a1536e29bcdf4de6ef15829d691c52b220c7341ef008",
+      "added": 12,
+      "removed": 1,
+      "js_sha": "98b549051bde3f0e9f852b76a84e8392a893959bee54f4d365f3616991fc9d3a",
+      "delta": "probe50.rgb.z",
+      "delta_sha": "c094054c7847795dc63780e2b3b6b2566051fbf8ae61b922655b6dfbcc426d82"
+    },
+    "probe100": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        38268,
+        395,
+        5
+      ],
+      "raw_any": 38268,
+      "rgb_sha": "b726ac63a31d443b9b1083b146546a3833478b02d389fc79e5523c3cce46a40a",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.077,
+      "clipped_pct": 0.0,
+      "detail": 12.65168,
+      "mae": 0.437133,
+      "different": 785621,
+      "clipped": 0,
+      "spread": 7964,
+      "points": 403,
+      "p999": 16.8689,
+      "peak": 50.815,
+      "spot_y": 148.0348,
+      "over64": 0,
+      "png": "probe100-80fe2f2eb4260a4f.png",
+      "png_sha": "80fe2f2eb4260a4f1121a84ca56c074e49d7c2500d84d6ee2c9ce467d818eaf8",
+      "added": 12,
+      "removed": 1,
+      "js_sha": "9c22c5072277c66b42a4d155dea2bf156c0594da001ac564eba815e6ed0ec77f",
+      "delta": "probe100.rgb.z",
+      "delta_sha": "b9f6418e248b08a6ddd6d094bc2ccf4d5cb29c7b4e3123b543ba50d37a345a73"
+    },
+    "ggx": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        38948,
+        347,
+        4
+      ],
+      "raw_any": 38948,
+      "rgb_sha": "7ef3091e6930bee955cda2c862e599e0993b7f43daacbe252046389f3bd956a2",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.127,
+      "clipped_pct": 0.0,
+      "detail": 12.69889,
+      "mae": 0.422049,
+      "different": 866007,
+      "clipped": 0,
+      "spread": 9203,
+      "points": 764,
+      "p999": 22.0774,
+      "peak": 86.6116,
+      "spot_y": 183.8314,
+      "over64": 5,
+      "png": "ggx-9e213c7e418bd24d.png",
+      "png_sha": "9e213c7e418bd24d5080beabdb4865d6b8c8f656d7a43c9f333c9455619dd03a",
+      "added": 22,
+      "removed": 2,
+      "js_sha": "70e899cbf0b7cc1bd28908379dede04290308a3fba8de5be4cba8fe49bc0e059",
+      "delta": "ggx.rgb.z",
+      "delta_sha": "6863bd68a0b605050cb221934a2f8a312910e81e2054a7190a8b8f2dfaff4d19"
+    },
+    "beckmann": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        39094,
+        353,
+        3
+      ],
+      "raw_any": 39094,
+      "rgb_sha": "e7f2ea2e49196fec15a02fb6d6ec14142a999800effc29b381da6190dc95c826",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 116.978,
+      "clipped_pct": 0.0,
+      "detail": 12.67281,
+      "mae": 0.324438,
+      "different": 405386,
+      "clipped": 0,
+      "spread": 6481,
+      "points": 1011,
+      "p999": 26.639,
+      "peak": 95.1142,
+      "spot_y": 192.334,
+      "over64": 11,
+      "png": "beckmann-30b7d38de1a2d69c.png",
+      "png_sha": "30b7d38de1a2d69c9418d56be6fdb93a48c0d9a2fb81e4185717eb823d328053",
+      "added": 26,
+      "removed": 2,
+      "js_sha": "0daddcbf095b7e9ea35affe8196fe990e25c3a08fc8c99899c7c975fd609ea95",
+      "delta": "beckmann.rgb.z",
+      "delta_sha": "71d9f76b950a15ef90b8de709fdad4f0d72c1b002732ca411846ed08e65015e8"
+    },
+    "pair": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        38829,
+        343,
+        4
+      ],
+      "raw_any": 38829,
+      "rgb_sha": "5f699d3b9904dfddace7e38b26e5fee97fc4ee922d8c1de1f3a7b880e34e65ef",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.229,
+      "clipped_pct": 0.0,
+      "detail": 12.7123,
+      "mae": 0.511372,
+      "different": 1119639,
+      "clipped": 0,
+      "spread": 11782,
+      "points": 495,
+      "p999": 18.2178,
+      "peak": 78.752,
+      "spot_y": 175.9718,
+      "over64": 1,
+      "png": "pair-203576f4172c2a3c.png",
+      "png_sha": "203576f4172c2a3c50683cb62bbca3d3d2a040af7857e5e3ba3d2585bd252466",
+      "added": 23,
+      "removed": 2,
+      "js_sha": "cb060274c3ddfb5f824249025faff4c2f5af5b48f43e52734d51c04384e72577",
+      "delta": "pair.rgb.z",
+      "delta_sha": "5c6e7448a449c10394a5dcdf05054dd66e5a1a3df13a1e77ab38267b9515e029"
+    },
+    "ggx10": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        39150,
+        397,
+        4
+      ],
+      "raw_any": 39150,
+      "rgb_sha": "75b53374a2895683283e8e8da6c942add770f25f5bd0d17379edb831e1bdeda4",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.06,
+      "clipped_pct": 0.0,
+      "detail": 12.67934,
+      "mae": 0.385021,
+      "different": 707954,
+      "clipped": 0,
+      "spread": 7126,
+      "points": 797,
+      "p999": 24.0184,
+      "peak": 101.4134,
+      "spot_y": 198.6332,
+      "over64": 10,
+      "png": "ggx10-b06401b160f2a764.png",
+      "png_sha": "b06401b160f2a764750255543514a71b84a0d4e4ef0b4a9e5b288ba445920f87",
+      "added": 22,
+      "removed": 2,
+      "js_sha": "0d18a4ea106394bd0d75b1a1e4864090a2cc0ecb8f21ae5d99489fdfc076790e",
+      "delta": "ggx10.rgb.z",
+      "delta_sha": "50f2de462d06b32abbf8f9e85f926230950dc328605c6214d90636345ca25ec1"
+    },
+    "beck15": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        38972,
+        338,
+        3
+      ],
+      "raw_any": 38972,
+      "rgb_sha": "dac60d91e50494050e4a2af40a84be296f2372f454d740a75e2ec891ef38496d",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 117.001,
+      "clipped_pct": 0.0,
+      "detail": 12.6871,
+      "mae": 0.322784,
+      "different": 405817,
+      "clipped": 0,
+      "spread": 7902,
+      "points": 1049,
+      "p999": 25.9371,
+      "peak": 85.5394,
+      "spot_y": 182.7592,
+      "over64": 5,
+      "png": "beck15-24c371b75074d26e.png",
+      "png_sha": "24c371b75074d26eebbecaee5e50d0597c8c465c3e3ae80826e507c8843beff5",
+      "added": 26,
+      "removed": 2,
+      "js_sha": "4780ea0e0a81f495fec378f3ec3a6118c8c60870075a944066a65cb75d17cae5",
+      "delta": "beck15.rgb.z",
+      "delta_sha": "8e50d9d1b41f6e48e6489fd39fe9333dd9268bfe77c8ee6240eca99d3f77395f"
+    },
+    "beck11": {
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "driver": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+      ],
+      "raw_ceiling": [
+        39267,
+        408,
+        3
+      ],
+      "raw_any": 39267,
+      "rgb_sha": "16d5d7b2fbd173e4eb29e69b489ff15b374c582da3ae69d76a33a4c2352b5302",
+      "hollow_mean": 33.549,
+      "hollow_std": 8.467,
+      "rim_mean": 116.955,
+      "clipped_pct": 0.0,
+      "detail": 12.6558,
+      "mae": 0.338891,
+      "different": 425373,
+      "clipped": 0,
+      "spread": 5128,
+      "points": 984,
+      "p999": 27.3846,
+      "peak": 103.9108,
+      "spot_y": 201.1306,
+      "over64": 20,
+      "png": "beck11-7a2f66d079737b59.png",
+      "png_sha": "7a2f66d079737b59ed28b844e63e7b62451b8bd90244a4c832c4bcf8981de7f3",
+      "added": 26,
+      "removed": 2,
+      "js_sha": "ea319a4f41182f7f75f9d8e4789bf2e17bf78c5ba546d402a0eacc4f2d0bb130",
+      "delta": "beck11.rgb.z",
+      "delta_sha": "f8410059a32d16ed7cea7a4aa4bad73e1e0bf82a0eba2f46a747b804a763721b"
+    }
+  }
+}
