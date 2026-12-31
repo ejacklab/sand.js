@@ -1,0 +1,52 @@
+{
+  "pbr": {
+    "effect_mae": 0.155386,
+    "response_difference": 0.060426,
+    "maximum": 3,
+    "above_8": 0,
+    "hashes": [
+      "a4cd636d7ff1f9cca3af3da331ef6279e4cb921019450a6a659ff1404b29689c",
+      "2d00bc732849abde1d275bb00965fd0252a8ea3982d672e7fb4c3bc9aac7c93e"
+    ]
+  },
+  "geometry": {
+    "effect_mae": 0.129583,
+    "response_difference": 0.186487,
+    "maximum": 11,
+    "above_8": 3,
+    "hashes": [
+      "4b3ab028a7a17b375b1e38c1fbaea5215376a87e89cdd79d6874574ef3f04df8",
+      "4be95e935bc389067dd894029b2dd57b8abc67efd2e28e06eb114bb2df9b0bf0"
+    ]
+  },
+  "glints": {
+    "effect_mae": 0.153801,
+    "response_difference": 0.076679,
+    "maximum": 2,
+    "above_8": 0,
+    "hashes": [
+      "0922c05cde95eaf25374276759e3b4b3ce6e8d33fee7530d577d3ef0d1f92301",
+      "44fe1d634fb33445351c2eebc9fec1c16f25e18d6186d6cbdbd99aa466325e0b"
+    ]
+  },
+  "ao": {
+    "effect_mae": 0.15465,
+    "response_difference": 0.184515,
+    "maximum": 2,
+    "above_8": 0,
+    "hashes": [
+      "777dd9f6eb6e298fbe2e416798c6f614ba839986df3f0ca60e55df08fe0f300d",
+      "513d107dc13b982bc1675ff35bf85340a6b9618bf4f0a9ad465df79ac79dc019"
+    ]
+  },
+  "sky": {
+    "effect_mae": 0.143532,
+    "response_difference": 0.176491,
+    "maximum": 3,
+    "above_8": 0,
+    "hashes": [
+      "2ba0d47f3d179d968e67b6d812343dd5025c246ab1aa2a7cd1eac3b5bb91d0cb",
+      "da5a630f64e16420c368994ede5b16d22279f6fb72b2fa6514cd0aee6b31c115"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "D3-07": {
+    "capture_s": 8.841,
+    "changed_pixels": 2057160,
+    "clipped_pct": 0.0,
+    "hollow_mean": 33.549,
+    "hollow_std": 8.467,
+    "html": "D3-07-4c240672bbb68317.html",
+    "png": "D3-07-ebd57d04ca1f20f0.png",
+    "png_sha": "ebd57d04ca1f20f00f9371429ccbc662fcdd065e296efc9f7f360de3da67e854",
+    "rgb_mae": 3.11686,
+    "rim_mean": 122.215,
+    "syntax": "ok"
+  },
+  "baseline": {
+    "capture_s": 8.294,
+    "clipped_pct": 0.0,
+    "hollow_mean": 33.549,
+    "hollow_std": 8.467,
+    "html": "baseline-39eaf890831e6722.html",
+    "png": "baseline-87082f648c85a6d7.png",
+    "png_sha": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "rim_mean": 117.019,
+    "syntax": "ok"
+  }
+}

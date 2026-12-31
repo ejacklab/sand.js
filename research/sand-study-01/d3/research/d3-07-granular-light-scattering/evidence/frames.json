@@ -1,0 +1,940 @@
+{
+  "browser": {
+    "off": {
+      "sha256": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+      "native_mae": 0.197823
+    },
+    "probe": {
+      "sha256": "ebd57d04ca1f20f00f9371429ccbc662fcdd065e296efc9f7f360de3da67e854",
+      "native_mae": 0.18499
+    }
+  },
+  "runs": {
+    "off": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              1104.18,
+              420.76
+            ],
+            [
+              1124.43,
+              321.3
+            ],
+            [
+              899.58,
+              337.95
+            ]
+          ],
+          "raw_clip": 44169,
+          "rgb": "c1eb18d1c47e485be1de207954793a1a1a6a7b4908107571ac7a02b8772df349",
+          "mean": 83.484703,
+          "shift": 0.0,
+          "rms": 7.030637,
+          "mae": 0.0,
+          "residual": 0.0,
+          "rim": 116.99321,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              348.94,
+              318.68
+            ]
+          ],
+          "raw_clip": 32319,
+          "rgb": "92bce4a370ec6cb95b98f388eb7a4ebe62daadce354a3544d240b8343a0934b8",
+          "mean": 109.603554,
+          "shift": 0.0,
+          "rms": 6.00334,
+          "mae": 0.0,
+          "residual": 0.0,
+          "rim": 80.050125,
+          "hollow": 116.098106,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              1056.16,
+              328.78
+            ]
+          ],
+          "raw_clip": 44169,
+          "rgb": "e2be33811e326aab90e2536b49aa06ea6467953d3919acd4ed0fdeac174b84fc",
+          "mean": 81.874451,
+          "shift": 0.0,
+          "rms": 10.001449,
+          "mae": 0.0,
+          "residual": 0.0,
+          "rim": 119.475929,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1692.44,
+              368.64
+            ]
+          ],
+          "raw_clip": 23054,
+          "rgb": "d71a52d854c9477661c96cab1cc84f633e67adf9b7ff3480d9a5e415e839ec0d",
+          "mean": 91.467911,
+          "shift": 0.0,
+          "rms": 9.829921,
+          "mae": 0.0,
+          "residual": 0.0,
+          "rim": 53.883675,
+          "hollow": 120.139587,
+          "clip_pct": 0.0
+        }
+      }
+    },
+    "probe": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "0e47289c5486a590b894e028785ac124683d4ec95507a9f6ab17be3f21474c0f",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              1026.47,
+              404.09
+            ],
+            [
+              960.9,
+              319.42
+            ],
+            [
+              920.25,
+              323.75
+            ]
+          ],
+          "raw_clip": 44293,
+          "rgb": "bace0f5a67b9625caa0732b23542e50d93210a6cd53176465920da24e1d54ce0",
+          "mean": 86.347649,
+          "shift": 2.862923,
+          "rms": 6.507262,
+          "mae": 2.852079,
+          "residual": 2.365813,
+          "rim": 122.187843,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "study50": {
+          "draw_ms": [
+            [
+              937.13,
+              329.07
+            ]
+          ],
+          "raw_clip": 44229,
+          "rgb": "27ea648c19dc29f4f0a836532a6093ddc7e3de5a03a962bd9274f73e4f44c7f1",
+          "mean": 84.975212,
+          "shift": 1.490498,
+          "rms": 6.722749,
+          "mae": 1.492805,
+          "residual": 1.259557,
+          "rim": 119.785408,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              350.9,
+              327.59
+            ]
+          ],
+          "raw_clip": 32377,
+          "rgb": "0c8ddec2d98c079286da5393822e4cf75e07c5ca4d906070487f2db188c69e96",
+          "mean": 114.772301,
+          "shift": 5.168735,
+          "rms": 5.601715,
+          "mae": 5.129893,
+          "residual": 6.200089,
+          "rim": 82.705254,
+          "hollow": 119.17691,
+          "clip_pct": 0.0
+        },
+        "near50": {
+          "draw_ms": [
+            [
+              346.39,
+              312.58
+            ]
+          ],
+          "raw_clip": 32351,
+          "rgb": "0a88acce98012c7cebb47b0722fe12ab353640d3ed00b5ed508e223e372f1646",
+          "mean": 112.420692,
+          "shift": 2.817129,
+          "rms": 5.738951,
+          "mae": 2.824187,
+          "residual": 3.420173,
+          "rim": 81.448128,
+          "hollow": 117.747017,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              954.56,
+              350.58
+            ]
+          ],
+          "raw_clip": 44293,
+          "rgb": "a9e22dbecbf1782b19a34dc5e463ee9ccd720a60ed738f84f3b84786d1d13680",
+          "mean": 84.993797,
+          "shift": 3.119348,
+          "rms": 9.31815,
+          "mae": 3.126984,
+          "residual": 3.176949,
+          "rim": 124.2351,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "mid50": {
+          "draw_ms": [
+            [
+              1138.09,
+              330.15
+            ]
+          ],
+          "raw_clip": 44229,
+          "rgb": "77f58dadfe3dffed2bebcd105e57bdea3b4a605be6b60c15f260114e3428782b",
+          "mean": 83.523331,
+          "shift": 1.648877,
+          "rms": 9.578494,
+          "mae": 1.664859,
+          "residual": 1.712402,
+          "rim": 121.996803,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1438.75,
+              319.32
+            ]
+          ],
+          "raw_clip": 23139,
+          "rgb": "54afdd9e369e2a6ff4130c4579ad17e0f5efa768675f2cdfacfec0050360f157",
+          "mean": 94.469841,
+          "shift": 3.001929,
+          "rms": 9.008123,
+          "mae": 2.966493,
+          "residual": 2.042144,
+          "rim": 54.900017,
+          "hollow": 124.427765,
+          "clip_pct": 0.0
+        },
+        "far50": {
+          "draw_ms": [
+            [
+              1139.24,
+              338.78
+            ]
+          ],
+          "raw_clip": 23096,
+          "rgb": "da2012b0fb6186ed9352d05d68f9372c1bac6bea58239097e4c68b8d095d1141",
+          "mean": 93.033508,
+          "shift": 1.565609,
+          "rms": 9.358469,
+          "mae": 1.554408,
+          "residual": 1.105086,
+          "rim": 54.411392,
+          "hollow": 122.383072,
+          "clip_pct": 0.0
+        }
+      }
+    },
+    "inside": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              1150.56,
+              391.22
+            ],
+            [
+              1112.03,
+              320.31
+            ],
+            [
+              1204.21,
+              421.07
+            ]
+          ],
+          "raw_clip": 38778,
+          "rgb": "a7e912a1e902870dcaae2e223fa63db4f7bc60e391e51b49c60e8c48aa180120",
+          "mean": 83.341423,
+          "shift": -0.143303,
+          "rms": 6.858598,
+          "mae": 0.379744,
+          "residual": 0.432079,
+          "rim": 116.808113,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "study50": {
+          "draw_ms": [
+            [
+              1175.62,
+              335.52
+            ]
+          ],
+          "raw_clip": 41454,
+          "rgb": "c1b23f66bcaeecc7a8772c2e8a3063746866e054cb1fe81e7ce7f42274577549",
+          "mean": 83.415398,
+          "shift": -0.069303,
+          "rms": 6.943919,
+          "mae": 0.193975,
+          "residual": 0.230048,
+          "rim": 116.909523,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              369.81,
+              313.58
+            ]
+          ],
+          "raw_clip": 27715,
+          "rgb": "8c2615f61c4279f933308a520fe1b13a44575ab058c57f783aa3314781108633",
+          "mean": 109.613594,
+          "shift": 0.010032,
+          "rms": 5.814351,
+          "mae": 1.061487,
+          "residual": 1.066393,
+          "rim": 80.046547,
+          "hollow": 115.95594,
+          "clip_pct": 0.0
+        },
+        "near50": {
+          "draw_ms": [
+            [
+              408.35,
+              338.92
+            ]
+          ],
+          "raw_clip": 29946,
+          "rgb": "2b5916178295234be0233c52f18235683a486895f6b246d072cda71ca789427d",
+          "mean": 109.614723,
+          "shift": 0.011156,
+          "rms": 5.905299,
+          "mae": 0.534699,
+          "residual": 0.539497,
+          "rim": 80.054085,
+          "hollow": 116.033844,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              1074.84,
+              331.02
+            ]
+          ],
+          "raw_clip": 38778,
+          "rgb": "2e11737c71c34b4a2fb99678a1985eb2cd92dc9cdf9b990a21b18a5d2107f7fa",
+          "mean": 81.793602,
+          "shift": -0.080845,
+          "rms": 9.728882,
+          "mae": 0.468861,
+          "residual": 0.499766,
+          "rim": 119.195076,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "mid50": {
+          "draw_ms": [
+            [
+              1074.92,
+              319.1
+            ]
+          ],
+          "raw_clip": 41454,
+          "rgb": "82b2a0946baa862b48ab27d52f6e58b359e910b2caeb92421dd7e23617cb6a54",
+          "mean": 81.837105,
+          "shift": -0.037337,
+          "rms": 9.862561,
+          "mae": 0.239819,
+          "residual": 0.259006,
+          "rim": 119.342743,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1244.73,
+              320.2
+            ]
+          ],
+          "raw_clip": 20204,
+          "rgb": "6af302525b591cb28e8d7f4fa6ec2c281e494ec6d190a7786221ae004a7f6be1",
+          "mean": 91.289131,
+          "shift": -0.178773,
+          "rms": 9.616185,
+          "mae": 0.391184,
+          "residual": 0.433924,
+          "rim": 53.848671,
+          "hollow": 119.843018,
+          "clip_pct": 0.0
+        },
+        "far50": {
+          "draw_ms": [
+            [
+              1264.88,
+              308.06
+            ]
+          ],
+          "raw_clip": 21656,
+          "rgb": "8c42b2939637913232887c2c72fd91271a49975d32a3788d82ff1875d9e15ad6",
+          "mean": 91.379974,
+          "shift": -0.087936,
+          "rms": 9.721572,
+          "mae": 0.202488,
+          "residual": 0.241983,
+          "rim": 53.868309,
+          "hollow": 119.997498,
+          "clip_pct": 0.0
+        }
+      },
+      "bake": {
+        "generation_ms": 2166.3049619999997,
+        "bake_ms": 919.0025660000001,
+        "peak_KiB": 317540,
+        "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+        "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+        "map": "86546821fa8b2e2e56dd5a3313cd3f2635e6bb7a1c0480fc1916886544d92dcc"
+      }
+    },
+    "bounce": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              844.32,
+              396.1
+            ],
+            [
+              1272.68,
+              315.19
+            ],
+            [
+              1205.42,
+              316.78
+            ]
+          ],
+          "raw_clip": 43670,
+          "rgb": "4d7223b677c2d9f41b3fa80e7e232af6f38c8254d3f704abfaa9a9ceada0954f",
+          "mean": 83.482903,
+          "shift": -0.001817,
+          "rms": 7.005252,
+          "mae": 0.053274,
+          "residual": 0.055615,
+          "rim": 116.999352,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "study50": {
+          "draw_ms": [
+            [
+              1177.64,
+              323.71
+            ]
+          ],
+          "raw_clip": 43925,
+          "rgb": "e3beda14499f3e9515e7bbe991188a6bd2e265a86380f36ec20b1877ba0c386d",
+          "mean": 83.484238,
+          "shift": -0.000486,
+          "rms": 7.017927,
+          "mae": 0.028917,
+          "residual": 0.03015,
+          "rim": 116.99604,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              385.48,
+              316.39
+            ]
+          ],
+          "raw_clip": 31894,
+          "rgb": "447db3f9a454816720cd200a23b776321cdafe3452cd702d19867310673174b9",
+          "mean": 109.643829,
+          "shift": 0.040268,
+          "rms": 5.975593,
+          "mae": 0.154685,
+          "residual": 0.1833,
+          "rim": 80.056488,
+          "hollow": 116.101921,
+          "clip_pct": 0.0
+        },
+        "near50": {
+          "draw_ms": [
+            [
+              404.1,
+              321.5
+            ]
+          ],
+          "raw_clip": 32101,
+          "rgb": "6d605f4334c2b63b8f822bfe3d9443c434a33a97416f4b25912ca08c6ad7d91c",
+          "mean": 109.624405,
+          "shift": 0.020846,
+          "rms": 5.989382,
+          "mae": 0.078245,
+          "residual": 0.095223,
+          "rim": 80.054253,
+          "hollow": 116.100639,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              1240.16,
+              338.17
+            ]
+          ],
+          "raw_clip": 43670,
+          "rgb": "96bc967080d74efa01461f07c51c44655ba3989e8d0a4d9da1afb04542199565",
+          "mean": 81.882607,
+          "shift": 0.008171,
+          "rms": 9.959694,
+          "mae": 0.069059,
+          "residual": 0.076598,
+          "rim": 119.464363,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "mid50": {
+          "draw_ms": [
+            [
+              1296.66,
+              339.32
+            ]
+          ],
+          "raw_clip": 43925,
+          "rgb": "84538f812b760388df9194c864e13bcd6f181a3babaeedd6c395928488de1257",
+          "mean": 81.87841,
+          "shift": 0.00396,
+          "rms": 9.980577,
+          "mae": 0.036195,
+          "residual": 0.040235,
+          "rim": 119.466522,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1628.56,
+              343.34
+            ]
+          ],
+          "raw_clip": 22778,
+          "rgb": "82e37aa62746ae69cf96de5162643f06416cd69022d605fe87be9c0db7764dd4",
+          "mean": 91.464355,
+          "shift": -0.003553,
+          "rms": 9.798708,
+          "mae": 0.057055,
+          "residual": 0.061524,
+          "rim": 53.879002,
+          "hollow": 120.129242,
+          "clip_pct": 0.0
+        },
+        "far50": {
+          "draw_ms": [
+            [
+              1407.44,
+              327.77
+            ]
+          ],
+          "raw_clip": 22923,
+          "rgb": "c4c8014fb1bcfa0142bc8f222f556d86e9c5ce30edf7a6a427d70a4c07aeaf1b",
+          "mean": 91.466637,
+          "shift": -0.001273,
+          "rms": 9.814155,
+          "mae": 0.032347,
+          "residual": 0.034531,
+          "rim": 53.880859,
+          "hollow": 120.135658,
+          "clip_pct": 0.0
+        }
+      },
+      "bake": {
+        "generation_ms": 2154.024297,
+        "bake_ms": 1392.9532869999998,
+        "peak_KiB": 317400,
+        "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+        "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+        "map": "b5e5410617bf47ebfd6bfe35836d58bff03a6cdff08024ce88d8a114a2c05cd9"
+      }
+    },
+    "walk": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              1102.72,
+              363.72
+            ],
+            [
+              1004.93,
+              318.06
+            ],
+            [
+              1086.39,
+              318.25
+            ]
+          ],
+          "raw_clip": 43671,
+          "rgb": "91f457f22e122f3e2528f09196a01f1886846949b4a1d47a6206a68fcefac12d",
+          "mean": 83.482109,
+          "shift": -0.002602,
+          "rms": 7.005467,
+          "mae": 0.052891,
+          "residual": 0.055902,
+          "rim": 116.997437,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "study50": {
+          "draw_ms": [
+            [
+              1414.55,
+              362.5
+            ]
+          ],
+          "raw_clip": 43924,
+          "rgb": "b17b1ebdb667286531c7293043d070d65548f7d4e6f5bde38b0bc628883858c3",
+          "mean": 83.483826,
+          "shift": -0.00089,
+          "rms": 7.01798,
+          "mae": 0.028672,
+          "residual": 0.030281,
+          "rim": 116.995552,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              751.6,
+              316.02
+            ]
+          ],
+          "raw_clip": 31894,
+          "rgb": "0ae28fcc28c0e14effd19d112fb7bcda1fd545b6c0e2ddbd738a701ac1338b1c",
+          "mean": 109.641632,
+          "shift": 0.038071,
+          "rms": 5.975826,
+          "mae": 0.152665,
+          "residual": 0.179944,
+          "rim": 80.055122,
+          "hollow": 116.099609,
+          "clip_pct": 0.0
+        },
+        "near50": {
+          "draw_ms": [
+            [
+              405.92,
+              321.41
+            ]
+          ],
+          "raw_clip": 32102,
+          "rgb": "f25021ea62381bb3865e5b902236446592b10e19b995fe9c5e10a8b4f27d6061",
+          "mean": 109.623314,
+          "shift": 0.019727,
+          "rms": 5.989468,
+          "mae": 0.077249,
+          "residual": 0.093369,
+          "rim": 80.053726,
+          "hollow": 116.099709,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              1129.42,
+              329.53
+            ]
+          ],
+          "raw_clip": 43671,
+          "rgb": "a27718bf05f027362b478fa0fd2242d821a19948e7bf8abc7793f494bff30357",
+          "mean": 81.881706,
+          "shift": 0.007248,
+          "rms": 9.960058,
+          "mae": 0.068372,
+          "residual": 0.07519,
+          "rim": 119.463089,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "mid50": {
+          "draw_ms": [
+            [
+              1234.02,
+              315.02
+            ]
+          ],
+          "raw_clip": 43924,
+          "rgb": "4d70ad2ae480f3f9d6bcf40f262a6936e4b24068439561e14a102bce2a89e3af",
+          "mean": 81.877975,
+          "shift": 0.00354,
+          "rms": 9.980731,
+          "mae": 0.03584,
+          "residual": 0.03954,
+          "rim": 119.466179,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1209.27,
+              310.93
+            ]
+          ],
+          "raw_clip": 22775,
+          "rgb": "96315f12029fef76e5601861f98e7da042e0aaaaa2ee507e0593f12d8d8abdde",
+          "mean": 91.463326,
+          "shift": -0.004574,
+          "rms": 9.799005,
+          "mae": 0.056667,
+          "residual": 0.062048,
+          "rim": 53.878731,
+          "hollow": 120.127922,
+          "clip_pct": 0.0
+        },
+        "far50": {
+          "draw_ms": [
+            [
+              1437.42,
+              315.12
+            ]
+          ],
+          "raw_clip": 22923,
+          "rgb": "f1a298f9a8f3c1c577783a57d4de1a830145d20cb0b76061dd3686d9c84e551c",
+          "mean": 91.466118,
+          "shift": -0.001781,
+          "rms": 9.814257,
+          "mae": 0.032123,
+          "residual": 0.034774,
+          "rim": 53.880638,
+          "hollow": 120.134865,
+          "clip_pct": 0.0
+        }
+      },
+      "bake": {
+        "generation_ms": 2100.5727880000004,
+        "bake_ms": 4318.098743,
+        "peak_KiB": 412608,
+        "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+        "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+        "map": "dfa740fbc3be70502307eba32fe8bb3971c644fb211d96345c9bb8df42ec1147"
+      }
+    },
+    "dense": {
+      "driver": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      ],
+      "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "frames": {
+        "study": {
+          "draw_ms": [
+            [
+              1107.84,
+              388.14
+            ],
+            [
+              1230.54,
+              386.7
+            ],
+            [
+              1386.33,
+              348.8
+            ]
+          ],
+          "raw_clip": 42774,
+          "rgb": "32a6d50a8b81b744b08dadd498a2e659c061327ad139e4a1203900a89157b9ab",
+          "mean": 83.461494,
+          "shift": -0.023211,
+          "rms": 6.963683,
+          "mae": 0.130873,
+          "residual": 0.147691,
+          "rim": 116.980347,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "study50": {
+          "draw_ms": [
+            [
+              1142.61,
+              341.84
+            ]
+          ],
+          "raw_clip": 43479,
+          "rgb": "668673155adf099321c6f0cb753eecaf4029e1f380af3d04ae04404181aba074",
+          "mean": 83.473145,
+          "shift": -0.011557,
+          "rms": 6.996463,
+          "mae": 0.069802,
+          "residual": 0.080118,
+          "rim": 116.986382,
+          "hollow": 33.552921,
+          "clip_pct": 0.0
+        },
+        "near": {
+          "draw_ms": [
+            [
+              371.53,
+              323.37
+            ]
+          ],
+          "raw_clip": 31198,
+          "rgb": "060bb4ad7542f46bae57b76c260484f825ba6731c72882a1b03381791afe685e",
+          "mean": 109.666702,
+          "shift": 0.063132,
+          "rms": 5.923109,
+          "mae": 0.416105,
+          "residual": 0.454901,
+          "rim": 80.047577,
+          "hollow": 116.087334,
+          "clip_pct": 0.0
+        },
+        "near50": {
+          "draw_ms": [
+            [
+              376.55,
+              448.42
+            ]
+          ],
+          "raw_clip": 31746,
+          "rgb": "67cd061dc0893e14d78327520d086f29914cec17f0dd6769647babaff521ed6b",
+          "mean": 109.636948,
+          "shift": 0.033379,
+          "rms": 5.962371,
+          "mae": 0.21034,
+          "residual": 0.234092,
+          "rim": 80.048607,
+          "hollow": 116.091454,
+          "clip_pct": 0.0
+        },
+        "mid": {
+          "draw_ms": [
+            [
+              1240.13,
+              341.25
+            ]
+          ],
+          "raw_clip": 42774,
+          "rgb": "22c5027a62e98f911c5cfaf963041390837215cc41c02b27700fe60363b7f7fc",
+          "mean": 81.87664,
+          "shift": 0.002189,
+          "rms": 9.886453,
+          "mae": 0.174443,
+          "residual": 0.17742,
+          "rim": 119.426247,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "mid50": {
+          "draw_ms": [
+            [
+              1258.38,
+              375.09
+            ]
+          ],
+          "raw_clip": 43479,
+          "rgb": "415668e045c2ccfbe8670034866197b76f550ea5c39db388f94c64316797b1bc",
+          "mean": 81.87571,
+          "shift": 0.001254,
+          "rms": 9.943452,
+          "mae": 0.090586,
+          "residual": 0.092617,
+          "rim": 119.449165,
+          "hollow": 33.691509,
+          "clip_pct": 0.0
+        },
+        "far": {
+          "draw_ms": [
+            [
+              1254.71,
+              453.12
+            ]
+          ],
+          "raw_clip": 22263,
+          "rgb": "69de16d132a68003ca99b5a507469330a2517506e254ee85ad6ce52fde90d1b1",
+          "mean": 91.437706,
+          "shift": -0.030201,
+          "rms": 9.748721,
+          "mae": 0.133677,
+          "residual": 0.154596,
+          "rim": 53.869308,
+          "hollow": 120.0812,
+          "clip_pct": 0.0
+        },
+        "far50": {
+          "draw_ms": [
+            [
+              1404.04,
+              337.94
+            ]
+          ],
+          "raw_clip": 22658,
+          "rgb": "dee008c32dba154d7454551a426eea7af71f9d29784c6b7244e522d15ecd301a",
+          "mean": 91.452744,
+          "shift": -0.01516,
+          "rms": 9.788978,
+          "mae": 0.074392,
+          "residual": 0.087651,
+          "rim": 53.875362,
+          "hollow": 120.106911,
+          "clip_pct": 0.0
+        }
+      },
+      "bake": {
+        "generation_ms": 2175.1385,
+        "bake_ms": 4669.937468,
+        "peak_KiB": 317424,
+        "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+        "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+        "map": "62ec039dc320c22e4b0253059018a0e20cae5a29ffd68eec89e9f0b1c98312a0"
+      }
+    }
+  }
+}

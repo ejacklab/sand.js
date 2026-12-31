@@ -1,0 +1,104 @@
+{
+  "0.5": {
+    "inside": {
+      "generation_ms": 1917.4700209999999,
+      "bake_ms": 652.7272490000003,
+      "peak_KiB": 272244,
+      "top": "e04143a40fa7d5362e9dcd55708c2c7948da0236146b3aff13e9212dd82b8e17",
+      "tint": "268d5ac5d9a01c7abef2d789432d9bde01db6c74e10cfb28474f415b48ae23e6",
+      "map": "17c2cb6b0558b2ebbaf46d85ec7bcb07c36b9a33e44f2f502e9375777303f5f9"
+    },
+    "bounce": {
+      "generation_ms": 1992.796281,
+      "bake_ms": 1431.079833,
+      "peak_KiB": 273756,
+      "top": "e04143a40fa7d5362e9dcd55708c2c7948da0236146b3aff13e9212dd82b8e17",
+      "tint": "268d5ac5d9a01c7abef2d789432d9bde01db6c74e10cfb28474f415b48ae23e6",
+      "map": "265a3749d419922e849307f531ab0b09448e79e955de246a4c0f93fc8880afef"
+    },
+    "walk": {
+      "generation_ms": 1830.8916510000001,
+      "bake_ms": 4089.9850159999996,
+      "peak_KiB": 412180,
+      "top": "e04143a40fa7d5362e9dcd55708c2c7948da0236146b3aff13e9212dd82b8e17",
+      "tint": "268d5ac5d9a01c7abef2d789432d9bde01db6c74e10cfb28474f415b48ae23e6",
+      "map": "77adc240796dce782e0759926f0b29cefc0a088f8603803540eac26833fe20bc"
+    },
+    "dense": {
+      "generation_ms": 2316.458384,
+      "bake_ms": 3912.368818,
+      "peak_KiB": 303760,
+      "top": "e04143a40fa7d5362e9dcd55708c2c7948da0236146b3aff13e9212dd82b8e17",
+      "tint": "268d5ac5d9a01c7abef2d789432d9bde01db6c74e10cfb28474f415b48ae23e6",
+      "map": "1c02d5ce05e849d88e0dd567fcd6401cd74ee5ab112d098614e8f4785cb2da2d"
+    }
+  },
+  "1": {
+    "inside": {
+      "generation_ms": 2283.707148,
+      "bake_ms": 1156.0614770000002,
+      "peak_KiB": 303760,
+      "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+      "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+      "map": "86546821fa8b2e2e56dd5a3313cd3f2635e6bb7a1c0480fc1916886544d92dcc"
+    },
+    "bounce": {
+      "generation_ms": 2508.362209,
+      "bake_ms": 1478.98443,
+      "peak_KiB": 303760,
+      "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+      "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+      "map": "b5e5410617bf47ebfd6bfe35836d58bff03a6cdff08024ce88d8a114a2c05cd9"
+    },
+    "walk": {
+      "generation_ms": 2142.685267,
+      "bake_ms": 5676.884824,
+      "peak_KiB": 410452,
+      "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+      "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+      "map": "dfa740fbc3be70502307eba32fe8bb3971c644fb211d96345c9bb8df42ec1147"
+    },
+    "dense": {
+      "generation_ms": 2358.529607,
+      "bake_ms": 4855.441296,
+      "peak_KiB": 303760,
+      "top": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+      "tint": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+      "map": "62ec039dc320c22e4b0253059018a0e20cae5a29ffd68eec89e9f0b1c98312a0"
+    }
+  },
+  "1.5": {
+    "inside": {
+      "generation_ms": 2531.054488,
+      "bake_ms": 1087.0796809999997,
+      "peak_KiB": 303760,
+      "top": "2ae74a4941baa7bc0c8a9765b96753535beff1377764aa5c2e3ae78e18c39488",
+      "tint": "94416e00beb26d23dbf864164a4e24ec01e2f0a746bf125a77002ae0494f75e2",
+      "map": "77004ea4e6da938e5c2945d11a0d8ca0d695ab98002e928985b4df0aaef5f382"
+    },
+    "bounce": {
+      "generation_ms": 2662.9877290000004,
+      "bake_ms": 1612.149159,
+      "peak_KiB": 303888,
+      "top": "2ae74a4941baa7bc0c8a9765b96753535beff1377764aa5c2e3ae78e18c39488",
+      "tint": "94416e00beb26d23dbf864164a4e24ec01e2f0a746bf125a77002ae0494f75e2",
+      "map": "9151932a7b5c903cab6c8ec997964174f7b009253c46755d372fe4feaaa0adc0"
+    },
+    "walk": {
+      "generation_ms": 2558.118979,
+      "bake_ms": 4222.906215999999,
+      "peak_KiB": 412440,
+      "top": "2ae74a4941baa7bc0c8a9765b96753535beff1377764aa5c2e3ae78e18c39488",
+      "tint": "94416e00beb26d23dbf864164a4e24ec01e2f0a746bf125a77002ae0494f75e2",
+      "map": "078b059b5942d012df7438a82d9f855c4c5a68d71153f64d237d3e9c19c2e124"
+    },
+    "dense": {
+      "generation_ms": 2630.8487920000002,
+      "bake_ms": 5335.406917,
+      "peak_KiB": 303888,
+      "top": "2ae74a4941baa7bc0c8a9765b96753535beff1377764aa5c2e3ae78e18c39488",
+      "tint": "94416e00beb26d23dbf864164a4e24ec01e2f0a746bf125a77002ae0494f75e2",
+      "map": "6a42b63afe07a4404084ac15a3a96450198b2192c7b4c0a2221f37b24801010d"
+    }
+  }
+}
