@@ -61,7 +61,15 @@ The browser summary retains the original two result objects. The corrected image
 - The cache regression exercises real SRR with a lightweight checker body, testing reuse and separate invalidation for changed shader code, lens bytes and probe transformation. Full render jobs also replayed from checkpoints. The [fixtures](FIXTURES.md) reproduced byte for byte in a separate state. Independent review recomputed array errors and image metrics. The independent .75 numerical prediction agreed with native pixels at the reported precision.
 - The shipped probe failed the attachment test. A first FLOAT read failed with GL_INVALID_OPERATION. Querying the component type and using the correct read format exposed normalized RGBA8. The first knee attempt in [first-web.json](evidence/first-web.json) checked framebuffer completeness alone. The supported label there describes an extension report. It did not guarantee half precision. To inspect this failure use the unmodified module or the supplied readback script. The final integrated path checks all three conditions and uses 1016 only for this pinned Three.js implementation. Prefer the public constant from a full engine build.
 - An early display invocation ran before its lens input existed, a diagnostic page declared a duplicate local variable and a test import picked a similarly named file from 02. Sequencing, block scope and distinct local filenames resolved those harness failures. No failed read or stale frame is used for the final rankings.
-- All 13 shared workflow tests and eight HDR tests passed. They check frozen source, zero-strength semantics, known values and faults, monotonicity, screen means, target type, error bounds and SRR identities. All seven generated scripts passed Node syntax and targeted ESLint checks for undefined names, redeclarations and unreachable code. Samples from the actual lens matched float64 predictions within one display code. A common error in both formulas could escape detection. Study 01 provides no calibrated mineral reflectance, photographic match or display metadata.
+- All 13 shared workflow tests and 12 HDR tests passed. They check frozen source, zero-strength semantics, known values and faults, monotonicity, screen means, target type, error bounds and SRR identities. All seven generated scripts passed Node syntax and targeted ESLint checks for undefined names, redeclarations and unreachable code. Samples from the actual lens matched float64 predictions within one display code. A common error in both formulas could escape detection. Study 01 provides no calibrated mineral reflectance, photographic match or display metadata.
+
+## Verification when building reports
+
+Both [measurements](measure_hdr.py) and [comparison images](plates.py) read the SRR record for each job. They check its checksum, job name and filename, then decode the exact bytes verified against its output digests. Curve records must reference the same lens data and byte control. The full browser probe must use strength one and the recorded baseline. All six browser images are verified, including the forced fallback. The four capability results must also agree with the saved SRR records.
+
+Repeated runs can write multiple summaries for the same jobs. Reports ignore summary timestamps and stray PNGs. If a job has missing or competing records, inspect the output directory and rerun in fresh state. A failed input check leaves existing reports untouched.
+
+During merge review, the full replay reproduced all seven WebP files. Two substitutions in scratch copies reproduced the original reporting errors. Replacing `partial/high.png` with `probe/high.png` hid 2,477 clipped pixels. Replacing `validated/forced.png` with `validated/supported.png` left a stale zero-change result despite 1,991,089 different pixels. Both reporting commands now reject both swaps before publishing any output. Four regression tests cover frame and lens substitutions, changed records, mixed inputs, ambiguous records and inconsistent capability data.
 
 ## Attribution
 
@@ -72,5 +80,7 @@ The browser summary retains the original two result objects. The corrected image
 | /root/implementation | GPT-6 | Unknown | Implemented and smoke-tested the initial GLSL and NumPy operators, documented conventions |
 | /root/representation | Unknown | Unknown | Built and reproduced the independent numerical storage and lens fixtures |
 | /root/review | Unknown | Unknown | Independently reviewed actual crops and SRR evidence, recomputed key numbers and verified the corrected browser result |
+
+Codex performed the merge review, added the report checks and regression tests, and verified the replay. The original rendering code and research evidence remain unchanged.
 
 See [independent findings](REVIEW.md) for the reviewer's verdict. No execution metadata beyond observed measurements and available identifiers was inferred.

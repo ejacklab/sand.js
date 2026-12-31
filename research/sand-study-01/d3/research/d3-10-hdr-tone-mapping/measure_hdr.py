@@ -1,4 +1,5 @@
 """Keep linear and displayed measurements separate."""
+from io import BytesIO
 import json
 import sys
 from pathlib import Path
@@ -7,6 +8,8 @@ import numpy as np
 from PIL import Image
 from operators import tone
 from storage import FORMATS
+from checks import verified
+from srr.checkpoints import digest, read_record
 
 Y=np.array([.2126,.7152,.0722],dtype='f')
 REGIONS={'focus':(770,275,1278,405),'blur':(770,864,1278,1010),
@@ -14,12 +17,59 @@ REGIONS={'focus':(770,275,1278,405),'blur':(770,864,1278,1010),
 CURVES=['original','probe','reinhard','aces','agx','knee','partial']
 
 
-def rgb(p):
-    return np.asarray(Image.open(p).convert('RGB'),dtype='f')
+def checkpoint(folder, name):
+    """Use the SRR job itself. Replays can create multiple summaries of one job."""
+    paths = list(folder.glob(f'{name}-????????????????.json'))
+    if len(paths) != 1:
+        raise ValueError(f'Expected one SRR record for {name} in {folder}, found {len(paths)}')
+    record = read_record(paths[0])
+    inputs = record['inputs']
+    if inputs['check'] != name or paths[0].name != f'{name}-{digest(inputs)[:16]}.json':
+        raise ValueError(f'Wrong SRR record for {name}')
+    return inputs['observations'], record['result']
 
 
-def record(path):
-    return json.loads((path/'stats.json').read_text())
+def native(root, name, filename):
+    """Decode only the bytes whose digest matched the recorded output."""
+    obs, outputs = checkpoint(root, name)
+    if name in CURVES:
+        _, plain = checkpoint(root, 'plain')
+        if obs['effective'][1:] != [plain['linear-lens.npy'], plain['byte.png']]:
+            raise ValueError(f'{name} used different lens or control data')
+    return BytesIO(verified(root/name/filename, outputs[filename]))
+
+
+def browser_inputs(root):
+    data, frames = {}, {}
+    for name in ('baseline', 'D3-10'):
+        obs, result = checkpoint(root/'browser', name)
+        if 'png_sha' not in result or result['png'] != f"{name}-{result['png_sha'][:16]}.png":
+            raise ValueError(f'Expected a rendered frame for {name}')
+        if name == 'D3-10':
+            baseline = data['baseline']
+            reference = dict(file=baseline['png'], sha=baseline['png_sha'])
+            if obs['amount'] != 1 or obs['reference'] != reference:
+                raise ValueError('Wrong D3-10 strength or baseline')
+        frames[name] = verified(root/'browser'/result['png'], result['png_sha'])
+        data[name] = result
+
+    folder = root/'validated'
+    validated = {}
+    for name in ('supported', 'forced', 'knee', 'probe'):
+        _, result = checkpoint(folder, name)
+        frames[name] = verified(folder/(name+'.png'), result['png'])
+        validated[name] = result
+    if validated != json.loads((folder/'capability.json').read_text()):
+        raise ValueError('Capability results disagree with SRR')
+    # Preserve the shared workflow's sorted control fields in browser.json.
+    data = {key: dict(sorted(row.items())) for key, row in sorted(data.items())}
+    data.update(validated)
+    return data, frames
+
+
+def rgb(stream):
+    with Image.open(stream) as image:
+        return np.asarray(image.convert('RGB'), dtype='f')
 
 
 def display(a):
@@ -44,22 +94,21 @@ def radiance(x,reference):
 
 def storage(root):
     out={}
-    ref={k:np.load(root/'plain'/('float-'+k+'.npy'))[:,:,:3] for k in ['raw','lens']}
+    control={k:np.load(native(root,'plain','float-'+k+'.npy')) for k in ['raw','lens']}
+    ref={k:v[:,:,:3] for k,v in control.items()}
     for scene in ['plain','beck','glints']:
-        p=root/scene
-        row=out[scene]=record(p)
+        row=out[scene]=json.load(native(root,scene,'stats.json'))
         comparison=ref if scene=='plain' else {
-            k:np.load(p/('linear-'+k+'.npy'))[:,:,:3] for k in ['raw','lens']}
+            k:np.load(native(root,scene,'linear-'+k+'.npy'))[:,:,:3] for k in ['raw','lens']}
         for name,r in row['runs'].items():
             for stage,x in comparison.items():
-                data=np.load(p/(name+'-'+stage+'.npy'))
+                data=np.load(native(root,scene,name+'-'+stage+'.npy'))
                 r[stage]=radiance(data[:,:,:3],x)
                 if stage=='raw':
                     r['over_byte']=int((x.max(2)>1/.45).sum())
                     r['over_wide']=int((x.max(2)>1/.1125).sum())
-                    r['alpha_max_error_vs_float']=float(abs(data[:,:,3]-np.load(
-                        root/'plain/float-raw.npy',mmap_mode='r')[:,:,3]).max())
-            r['display']=display(rgb(p/(name+'.png')))
+                    r['alpha_max_error_vs_float']=float(abs(data[:,:,3]-control['raw'][:,:,3]).max())
+            r['display']=display(rgb(native(root,scene,name+'.png')))
     return out
 
 
@@ -68,14 +117,14 @@ def chroma(c):
 
 
 def curves(root):
-    a=np.load(root/'plain/linear-lens.npy')[:,:,:3]
+    a=np.load(native(root,'plain','linear-lens.npy'))[:,:,:3]
     bright=a.max(2)>1
     ref=a[bright]
     out={}
     for name in CURVES:
-        row=out[name]=record(root/name)
+        row=out[name]=json.load(native(root,name,'stats.json'))
         for tag,s in row.items():
-            image=rgb(root/name/(tag+'.png'))
+            image=rgb(native(root,name,tag+'.png'))
             s.update(display(image))
             values=tone(name,ref*2**s['ev'])
             s['bright_count']=len(values)
@@ -95,17 +144,20 @@ def curves(root):
 
 
 def browser(root):
-    summary=max((root/'browser').glob('summary-hdr-control-*.json'),key=lambda p:p.stat().st_mtime_ns)
-    data={k:v['result'] for k,v in json.loads(summary.read_text())['evidence'].items()}
-    data.update(json.loads((root/'validated/capability.json').read_text()))
-    for key,path in [('baseline','plain/byte.png'),('D3-10','plain/probe.png'),('supported','partial/fixed.png'),('probe','probe/fixed.png'),('knee','knee/fixed.png')]:
-        src=(root/'browser'/data[key]['png']) if key in ('baseline','D3-10') else root/'validated'/(key+'.png')
-        data[key]['native_mae']=float(abs(rgb(src)-rgb(root/path)).mean())
+    data, frames = browser_inputs(root)
+    pairs = [('baseline', 'plain', 'byte'), ('D3-10', 'plain', 'probe'),
+             ('supported', 'partial', 'fixed'), ('probe', 'probe', 'fixed'),
+             ('knee', 'knee', 'fixed')]
+    for key, name, frame in pairs:
+        src = rgb(BytesIO(frames[key]))
+        reference = rgb(native(root, name, frame+'.png'))
+        data[key]['native_mae'] = float(abs(src-reference).mean())
     return data
 
 
 if __name__=='__main__':
     root,out=map(Path,sys.argv[1:3])
+    reports = {fn.__name__:fn(root) for fn in (browser, curves, storage)}
     out.mkdir(exist_ok=True,parents=True)
-    for fn in (curves,storage,browser):
-        (out/(fn.__name__+'.json')).write_text(json.dumps(fn(root),indent=2,allow_nan=False))
+    for name, report in reports.items():
+        (out/(name+'.json')).write_text(json.dumps(report,indent=2,allow_nan=False))

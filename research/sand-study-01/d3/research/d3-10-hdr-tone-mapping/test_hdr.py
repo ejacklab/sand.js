@@ -14,7 +14,7 @@ from capture import sha
 from browser import script
 from operators import tone
 from hdr import observation
-from measure_hdr import CURVES
+from measure_hdr import CURVES, native, browser_inputs
 import fixtures
 
 
@@ -121,6 +121,83 @@ class Controls(unittest.TestCase):
                 with patch.object(d3_10_hdr,'apply',return_value='changed module'):
                     self.assertFalse(check('plain'))
                 self.assertEqual(draw.call_count,5)
+
+
+class ReportInputs(unittest.TestCase):
+    """Run real SRR checkpoints with small stand-ins for the renderer outputs."""
+
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+
+    def save(self, folder, name, result, **obs):
+        with patch.object(job, 'check', return_value=result):
+            return run_group(folder, {name: (job, obs)})[name].path
+
+    def test_changed_highlight_image_and_lens(self):
+        plain = {'linear-lens.npy': sha(b'lens'), 'byte.png': sha(b'control')}
+        self.save(self.root, 'plain', plain)
+        (self.root/'partial').mkdir()
+        image = self.root/'partial/high.png'
+        image.write_bytes(b'partial')
+        self.save(self.root, 'partial', {'high.png': job.digest(image)},
+                  effective=['shader', *plain.values()])
+        self.assertEqual(native(self.root, 'partial', 'high.png').read(), b'partial')
+        image.write_bytes(b'full')
+        with self.assertRaisesRegex(ValueError, 'Artifact mismatch.*high.png'):
+            native(self.root, 'partial', 'high.png')
+        (self.root/'plain').mkdir()
+        (self.root/'plain/linear-lens.npy').write_bytes(b'swapped')
+        with self.assertRaisesRegex(ValueError, 'Artifact mismatch.*linear-lens'):
+            native(self.root, 'plain', 'linear-lens.npy')
+
+    def test_mixed_runs_and_ambiguous_records(self):
+        plain = {'linear-lens.npy': sha(b'lens'), 'byte.png': sha(b'control')}
+        self.save(self.root, 'plain', plain)
+        self.save(self.root, 'partial', {}, effective=['shader', sha(b'other'), plain['byte.png']])
+        with self.assertRaisesRegex(ValueError, 'different lens'):
+            native(self.root, 'partial', 'high.png')
+        self.save(self.root, 'plain', plain, version=2)
+        with self.assertRaisesRegex(ValueError, 'Expected one SRR record'):
+            native(self.root, 'plain', 'byte.png')
+
+    def test_checkpoint_result_changed(self):
+        path = self.save(self.root, 'plain', {'byte.png': sha(b'original')})
+        data = json.loads(path.read_text())
+        data['result']['byte.png'] = sha(b'changed')
+        path.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, 'Saved evidence changed'):
+            native(self.root, 'plain', 'byte.png')
+
+    def test_browser_uses_recorded_frames_including_forced(self):
+        folder = self.root/'browser'
+        reference = None
+        for name in ('baseline', 'D3-10'):
+            digest = sha(name.encode())
+            filename = f'{name}-{digest[:16]}.png'
+            self.save(folder, name, dict(png=filename, png_sha=digest),
+                      reference=reference, amount=1)
+            (folder/filename).write_bytes(name.encode())
+            reference = dict(file=filename, sha=digest)
+        (folder/'baseline-stray.png').write_bytes(b'unrelated')
+        validated = self.root/'validated'
+        results = {}
+        for name in ('supported', 'forced', 'knee', 'probe'):
+            results[name] = dict(png=sha(name.encode()))
+            self.save(validated, name, results[name])
+            (validated/(name+'.png')).write_bytes(name.encode())
+        summary = validated/'capability.json'
+        summary.write_text(json.dumps(results))
+        _, frames = browser_inputs(self.root)
+        self.assertEqual(frames['baseline'], b'baseline')
+        summary.write_text('{}')
+        with self.assertRaisesRegex(ValueError, 'Capability results'):
+            browser_inputs(self.root)
+        summary.write_text(json.dumps(results))
+        (validated/'forced.png').write_bytes(frames['supported'])
+        with self.assertRaisesRegex(ValueError, 'Artifact mismatch.*forced.png'):
+            browser_inputs(self.root)
 
 
 if __name__=='__main__':
