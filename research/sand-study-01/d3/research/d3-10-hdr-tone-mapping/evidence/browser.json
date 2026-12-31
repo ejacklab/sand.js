@@ -1,0 +1,71 @@
+{
+  "D3-10": {
+    "capture_s": 21.373,
+    "changed_pixels": 2146004,
+    "clipped_pct": 0.0,
+    "hollow_mean": 33.551,
+    "hollow_std": 8.402,
+    "html": "D3-10-4f0f63ee0f88d67f.html",
+    "png": "D3-10-83b72913685702ef.png",
+    "png_sha": "83b72913685702ef10585fecc40e5e323a227e77d7d5abcef85c231e6d203cba",
+    "rgb_mae": 2.91285,
+    "rim_mean": 111.302,
+    "syntax": "ok",
+    "native_mae": 1.1489423513412476
+  },
+  "baseline": {
+    "capture_s": 23.861,
+    "clipped_pct": 0.0,
+    "hollow_mean": 33.549,
+    "hollow_std": 8.467,
+    "html": "baseline-39eaf890831e6722.html",
+    "png": "baseline-87082f648c85a6d7.png",
+    "png_sha": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "rim_mean": 117.019,
+    "syntax": "ok",
+    "native_mae": 0.1978234201669693
+  },
+  "supported": {
+    "png": "6b94f648ede35d2cf9ee8025d40344f37ddd1c9e2e7e9f7c26bb13610392e322",
+    "seconds": 27.972,
+    "hollow_mean": 33.557,
+    "hollow_std": 8.439,
+    "rim_mean": 115.276,
+    "clipped_pct": 0.0,
+    "changed_pixels": 1991089,
+    "rgb_mae": 1.38716,
+    "native_mae": 0.16183923184871674
+  },
+  "forced": {
+    "png": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "seconds": 17.568,
+    "hollow_mean": 33.549,
+    "hollow_std": 8.467,
+    "rim_mean": 117.019,
+    "clipped_pct": 0.0,
+    "changed_pixels": 0,
+    "rgb_mae": 0.0
+  },
+  "knee": {
+    "png": "8dbe098bf651b85f5b0852f879314453aa7fd5726250ec23fef0661e6c9e4991",
+    "seconds": 16.567,
+    "hollow_mean": 33.556,
+    "hollow_std": 8.438,
+    "rim_mean": 114.033,
+    "clipped_pct": 0.0,
+    "changed_pixels": 2108113,
+    "rgb_mae": 2.70834,
+    "native_mae": 0.16704785823822021
+  },
+  "probe": {
+    "png": "a5703a5b78c35758bffef2b13716fd21725ed11ce2e595e30654b7f9733dfcc1",
+    "seconds": 15.198,
+    "hollow_mean": 33.54,
+    "hollow_std": 8.427,
+    "rim_mean": 114.118,
+    "clipped_pct": 0.0,
+    "changed_pixels": 2078146,
+    "rgb_mae": 1.94653,
+    "native_mae": 0.15841688215732574
+  }
+}

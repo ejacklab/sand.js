@@ -1,0 +1,22 @@
+{
+  "supported": {
+    "png": "1e305e97fa552b798f8f267d85322358c46ce2ca37d0637dc13718a61a6b160f",
+    "seconds": 13.771,
+    "hollow_mean": 33.568,
+    "hollow_std": 8.413,
+    "rim_mean": 112.762,
+    "clipped_pct": 0.0,
+    "changed_pixels": 2169235,
+    "rgb_mae": 2.41211
+  },
+  "forced": {
+    "png": "87082f648c85a6d7f7cbb000a40d4e177685457ec3d4e0ee841c6cd0bcb74277",
+    "seconds": 13.808,
+    "hollow_mean": 33.549,
+    "hollow_std": 8.467,
+    "rim_mean": 117.019,
+    "clipped_pct": 0.0,
+    "changed_pixels": 0,
+    "rgb_mae": 0.0
+  }
+}
