@@ -1,0 +1,124 @@
+{
+  "cos_view": [
+    1.0,
+    0.5,
+    0.2,
+    0.05
+  ],
+  "fresnel": [
+    0.04575776308774948,
+    1.0,
+    0.10640282183885574,
+    0.09641791880130768
+  ],
+  "results": {
+    "baseline": {
+      "integral": [
+        1.2351714,
+        0.6169317,
+        0.2375709,
+        0.0814235
+      ],
+      "max_reciprocity_error": 0.998047,
+      "back_light": 0.6221181154251099,
+      "back_view": 0.6221181154251099,
+      "max_grid_delta": 0.0005045
+    },
+    "probe50": {
+      "integral": [
+        0.6373995,
+        0.3438978,
+        0.2648139,
+        0.2721122
+      ],
+      "max_reciprocity_error": 0.988858,
+      "back_light": 0.31105905771255493,
+      "back_view": 0.31105905771255493,
+      "max_grid_delta": 0.0022142
+    },
+    "probe100": {
+      "integral": [
+        0.0396276,
+        0.0708639,
+        0.2920568,
+        0.4628008
+      ],
+      "max_reciprocity_error": 2.4321e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 0.004429
+    },
+    "ggx": {
+      "integral": [
+        0.0449737,
+        0.0893275,
+        0.2124867,
+        0.3110206
+      ],
+      "max_reciprocity_error": 2.75649e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 3.72e-05
+    },
+    "beckmann": {
+      "integral": [
+        0.0457614,
+        0.0985858,
+        0.2709805,
+        0.4545495
+      ],
+      "max_reciprocity_error": 2.74313e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 1.84e-05
+    },
+    "pair": {
+      "integral": [
+        0.0434716,
+        0.080197,
+        0.1811256,
+        0.2659817
+      ],
+      "max_reciprocity_error": 2.74788e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 0.0002547
+    },
+    "ggx10": {
+      "integral": [
+        0.045298,
+        0.0927709,
+        0.2431948,
+        0.3598073
+      ],
+      "max_reciprocity_error": 2.75644e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 0.0001481
+    },
+    "beck15": {
+      "integral": [
+        0.0457713,
+        0.0982659,
+        0.2551322,
+        0.4265353
+      ],
+      "max_reciprocity_error": 2.7363e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 1.04e-05
+    },
+    "beck11": {
+      "integral": [
+        0.0457507,
+        0.0983317,
+        0.2889751,
+        0.4858227
+      ],
+      "max_reciprocity_error": 2.75806e-05,
+      "back_light": 0.0,
+      "back_view": 0.0,
+      "max_grid_delta": 3.65e-05
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "case": "controls",
+    "question": "Does the shipped GGX probe preserve distinct dry highlights at half or full strength?",
+    "models": [
+      "probe50",
+      "probe100"
+    ]
+  },
+  {
+    "case": "slopes",
+    "question": "Can equal-peak quartz GGX, Beckmann or a mix keep pronounced grains without more spread than the original? The full probe lost 1103 points.",
+    "models": [
+      "ggx",
+      "beckmann",
+      "pair"
+    ]
+  },
+  {
+    "case": "widths",
+    "question": "Can narrowing GGX from 0.13019 reduce 9203 spread pixels (original estimate 9020), or broadening Beckmann calm its 95.1-code peak, while retaining at least 753 pronounced pixels?",
+    "models": [
+      "ggx10",
+      "beck15"
+    ]
+  },
+  {
+    "case": "challenge",
+    "question": "Independent reviewer proposed a narrower Beckmann. Does 0.11 recover more pronounced pixels than 0.13019 without higher spread or new hot spots?",
+    "models": [
+      "beckmann",
+      "beck11",
+      "beck15"
+    ]
+  },
+  {
+    "case": "decision",
+    "question": "Do any direct PBR treatments meet both image preferences, maintain hollow, field and focus, and improve physical behavior without new hot spots?",
+    "models": [
+      "probe50",
+      "probe100",
+      "ggx",
+      "beckmann",
+      "pair",
+      "ggx10",
+      "beck15",
+      "beck11"
+    ]
+  }
+]
