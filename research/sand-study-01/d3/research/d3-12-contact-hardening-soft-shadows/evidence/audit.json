@@ -1,0 +1,26 @@
+{
+ "adaptive_fraction": 0.4968353271484375,
+ "inputs": {
+  "metrics.json": "fe96a6ade62a7e3a0cd30f7a7a11fbc9cdb584e4bcfb1b7a07fab696654be8f0",
+  "samples.npy": "58d427353a2fd51287e499235eaaf5dfd7ff1b6ff567a1e38fef30ad69121333",
+  "walls.json": "eea21aa4f7f27b3c310897426dcb5d60d5f1e32f98228ce4cffe0fb17fed3427"
+ },
+ "manifest": "31d0b2726e8b75074a3aa9eefb12bcc4f71b0c1aaead447e8218f93019242f76",
+ "relative_to_disk5": {
+  "adaptive": {
+   "mae": 4.33929108112352e-06,
+   "max": 0.3503798842430115,
+   "over_tenth": 71
+  },
+  "center": {
+   "mae": 0.0008163079619407654,
+   "max": 0.5797387957572937,
+   "over_tenth": 9485
+  }
+ },
+ "rgb_sha256": {
+  "disk5": "4abae056c941cea9dbd6821208fd23e11ce149432ab78e4ac644c700f3ff94b7",
+  "original": "d3edc35fb200433afcad7e8fe66dee2949dceb8c7adada366a0c4455b6b06fd9",
+  "probe": "e87588280827221c0597c452e5c5c409a50573c24389757286acdf8c71010360"
+ }
+}

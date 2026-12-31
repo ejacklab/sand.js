@@ -1,0 +1,5 @@
+{
+ "case":"half-edge","scene":"Original Study 01 at sunset",
+ "goal":"Check whether a partial probe preserves the original shadow strips.",
+ "run":[{"id":"D3-12","amount":0.5,"why":"Determine whether the shift in the steepest lower pair occurs already at half strength."}]
+}
