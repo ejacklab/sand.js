@@ -1,0 +1,23 @@
+{
+  "0.25": {
+    "count": 797,
+    "frame_sha256": "96c4df30c7f87107d0a6bf7faea04dfaa3878551de17062ed6cfa94d9f9a5c57",
+    "max_error": 42,
+    "shader_sha256": "a62533b1bc24f482ba6c4ab933eacc89a0c721fb2cdd30c708aefdcb8e9c0ed8",
+    "smooth_mae": 5.731911334169803
+  },
+  "0.4": {
+    "count": 15771,
+    "frame_sha256": "ef1016878707a968795da693573561c2dcc0a5044927d6233f32d6cbdfafd7a7",
+    "max_error": 27,
+    "shader_sha256": "a62533b1bc24f482ba6c4ab933eacc89a0c721fb2cdd30c708aefdcb8e9c0ed8",
+    "smooth_mae": 0.9383678904318052
+  },
+  "0.65": {
+    "count": 46891,
+    "frame_sha256": "cb9d45d96d048df5e4674158635b67c314a008b2e9db727e6c07414c622cb09a",
+    "max_error": 14,
+    "shader_sha256": "a62533b1bc24f482ba6c4ab933eacc89a0c721fb2cdd30c708aefdcb8e9c0ed8",
+    "smooth_mae": 0.10933157037953267
+  }
+}
