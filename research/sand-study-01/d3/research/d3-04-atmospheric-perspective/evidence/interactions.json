@@ -1,0 +1,220 @@
+{
+  "environment": {
+    "source": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+    "page": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+    "python": "3.12.3",
+    "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "node": "v24.22.3",
+    "packages": {
+      "numpy": "2.4.3",
+      "pillow": "12.2.0"
+    },
+    "libraries": {
+      "libEGL.so": "be6e4b347e447c379a11c4ce85f9f39dea29aed0d7411a302c372903556d7be9",
+      "libGLESv2.so": "87474f31914c08f0aca4df4638e4f4e28a107680df3f10c877bc53e3d63034c6",
+      "libvk_swiftshader.so": "97ac367377f95bc10b1afe7418c1768716ce66fe54af0d59e6e6b855b07df47f"
+    },
+    "helpers": {
+      "research/d3-04-atmospheric-perspective/render.py": "63d70d99c1c776b9545750699280f0f042a214114c0e9caf2a64e1cd73996143",
+      "research/d3-04-atmospheric-perspective/terrain.py": "735d0c9bba848bc8a32ee82eda766065023e166301b6812d19102667db14f111",
+      "research/d3-04-atmospheric-perspective/scene.cjs": "b6137920e9a80b408182f3b95959d0dd85a2e65f3c97cee2249c9c032c6f7400",
+      "research/d3-04-atmospheric-perspective/dune.vert": "7a0f17bac1a7263a5d5b0b23e5092f0fda9b33946205e96994ec5c6b31c5f38f",
+      "research/d3-04-atmospheric-perspective/dune.frag": "a84658787eb43e4fdf3abd2cf6d18cb7aec6a791e0a6d1b6a570325763b447af",
+      "research/d3-04-atmospheric-perspective/PROTOCOL.md": "160a3b716496e20c3ad314e8b290607d05111a9a3155ff8e82b61795b6439489",
+      "research/d3-04-atmospheric-perspective/setup04.py": "02d49aaed7866b9c043d1538260be550c2d2374153bb506480acb0f309f2a5dc",
+      "capture.py": "9cd896d6e3b60aa08fc11cd40c73bcf877201e9c556d6c6e5fb9ff284a8516f5",
+      "checks.py": "e0a7fba77822938410788ffa2b0407473e9ae1bb85cb5c5013ae7fbd229c8d06",
+      "experiment.py": "c5c68f989c0d81544d333132f8dece30a60b60afdd8a435ec4e2461cb223259e",
+      "modules/common.py": "8919f33850018e04d7ff430dd35a2c1102728f1e97615f64185d25c1e9d85be0",
+      "modules/d3_04_atmosphere.py": "922c97103f6195815a39b4515a2b8a2ec1a2d8723602bb29608216a750066e92",
+      "modules/d3_01_volumetric.py": "410e4db8fe5fb82606ca536fa6b853d7f77ee0328cda2efe1d10e4d8d6b55c7f",
+      "modules/d3_05_dof.py": "a22cf682389f00a9e6b0ab3023396ae330726e2505476795817b59bf39cbdd91",
+      "research/d3-02-pbr/replay.py": "1182fcfa896465ec3bb491b196e00fefefe88679e7881b0c8152736ef97ec19f",
+      "research/d3-02-pbr/scene.cjs": "ae939e6ada26719f4fd8e60b8acb94adaed4e66af3a5a0bf2252a15e0f1594c7"
+    }
+  },
+  "driver": [
+    "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+    "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+  ],
+  "wave": "interactions",
+  "packet": "review-interactions-639c17cc888eb7d3.md",
+  "results": {
+    "study-normal-clear": {
+      "rim": 117.018616,
+      "hollow": 33.548797,
+      "contrast": 83.469819,
+      "std": 8.466508,
+      "bank": {
+        "detail": 6.60167,
+        "mae": 0.0
+      },
+      "foreground": {
+        "detail": 2.598013,
+        "mae": 0.0
+      },
+      "shell": {
+        "detail": 8.513361,
+        "mae": 0.0
+      },
+      "rgb_sha": "d3edc35fb200433afcad7e8fe66dee2949dceb8c7adada366a0c4455b6b06fd9",
+      "files": {
+        "study-normal-clear.png": "947a154ba29092136722c65e11231819e87cd4fba589905fdf98581d72bd5072",
+        "clear-raw.png": "8a41d71395866f65289b069041ff6749807092e91319db57a1174c9f28dd274e"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+      "capture_s": 6.088,
+      "mae": 0.0,
+      "changed": 0,
+      "clip_pct": 0.0,
+      "added": 0
+    },
+    "study-normal-probe50": {
+      "rim": 119.417132,
+      "hollow": 50.400557,
+      "contrast": 69.016574,
+      "std": 4.892882,
+      "bank": {
+        "detail": 5.679369,
+        "mae": 10.442719
+      },
+      "foreground": {
+        "detail": 2.495444,
+        "mae": 1.336609
+      },
+      "shell": {
+        "detail": 7.521514,
+        "mae": 3.705889
+      },
+      "rgb_sha": "5c8ef8ffc5ec2421f968edcc955a93f9c3c383d960cac61aca78ca5de227dae5",
+      "files": {
+        "study-normal-probe50.png": "fafb3f48241d3b5320f860fdf298831e92df3d785681526f0d6b46e9838b5a3f",
+        "probe50-raw.png": "b0d7abd78ea346fbea429da7831c73b201ad52ff4f1c0e2298264a4255ff8922"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "c0bc8cf4f5e404c55fe602d6e802cc09918e077397975bbfd5788a4b041858ef",
+      "capture_s": 6.341,
+      "mae": 3.482468,
+      "changed": 2321254,
+      "clip_pct": 0.0,
+      "added": 3
+    },
+    "study-dust-clear": {
+      "rim": 117.009519,
+      "hollow": 36.748757,
+      "contrast": 80.260761,
+      "std": 7.190995,
+      "bank": {
+        "detail": 6.359589,
+        "mae": 0.0
+      },
+      "foreground": {
+        "detail": 2.561691,
+        "mae": 0.0
+      },
+      "shell": {
+        "detail": 8.376705,
+        "mae": 0.0
+      },
+      "rgb_sha": "62f1c88ce0c06a0f84f885406eb0bbee9ee9904785865ccb5f6eb932111547e5",
+      "files": {
+        "study-dust-clear.png": "44f1e569180ba34d561f427d21175a678553fe580430e05646366fd65b2bbf83"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "aa91dd02f708835df3c5e40520ddab92e1c91900278bd1a7cf3208dd55885d44",
+      "capture_s": 13.648,
+      "mae": 0.0,
+      "changed": 0,
+      "clip_pct": 0.0,
+      "added": 0
+    },
+    "study-dust-probe50": {
+      "rim": 119.358367,
+      "hollow": 52.140271,
+      "contrast": 67.218096,
+      "std": 4.438297,
+      "bank": {
+        "detail": 5.581634,
+        "mae": 9.364286
+      },
+      "foreground": {
+        "detail": 2.461452,
+        "mae": 1.333578
+      },
+      "shell": {
+        "detail": 7.404111,
+        "mae": 3.688111
+      },
+      "rgb_sha": "470f2deed19347cec581bd5eea69efcf89d5735dfb64dde67a625f4231339395",
+      "files": {
+        "study-dust-probe50.png": "3b4e4787e7d4c0f3fe40ff69fbb9cd9f6cb549ba0d92afe2c9dfe9f17f079c47"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "b162e3384e18e8629597140cae12aee1239f2bb8c1c33404f9f7fe0ba86f0820",
+      "capture_s": 10.457,
+      "mae": 3.377752,
+      "changed": 2322302,
+      "clip_pct": 0.0,
+      "added": 3
+    },
+    "study-lens-clear": {
+      "rim": 116.888491,
+      "hollow": 33.548797,
+      "contrast": 83.339693,
+      "std": 8.466508,
+      "bank": {
+        "detail": 6.616983,
+        "mae": 0.0
+      },
+      "foreground": {
+        "detail": 2.598392,
+        "mae": 0.0
+      },
+      "shell": {
+        "detail": 8.513955,
+        "mae": 0.0
+      },
+      "rgb_sha": "f1a5fac87bec2ab3732cc5befaaec823bacf84e5e35e4004aeb6d87de5f8832f",
+      "files": {
+        "study-lens-clear.png": "5113add47d517b1ec78d44c0e09785049dd3607fed59634ba018770078047202"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "85cbe74075ba0fac82b3858e887ad09c6eecd16c8e080c421d65ac9d144b1785",
+      "capture_s": 7.664,
+      "mae": 0.0,
+      "changed": 0,
+      "clip_pct": 0.0,
+      "added": 0
+    },
+    "study-lens-probe50": {
+      "rim": 119.305584,
+      "hollow": 50.400557,
+      "contrast": 68.905027,
+      "std": 4.892882,
+      "bank": {
+        "detail": 5.693598,
+        "mae": 10.455815
+      },
+      "foreground": {
+        "detail": 2.495338,
+        "mae": 1.336391
+      },
+      "shell": {
+        "detail": 7.52191,
+        "mae": 3.705889
+      },
+      "rgb_sha": "c701fcdd1207e84e771091fb1be6c93a9a52319ea2254724b8ba5459380e0f1c",
+      "files": {
+        "study-lens-probe50.png": "624fce40137c9e304abf33c0e77321b39f365b590ce8c43492504972435ba8fa"
+      },
+      "scene_sha": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+      "script_sha": "25e1805046e54dce30c6b882111495fb4b8ad431f19182c932ccda20500918cf",
+      "capture_s": 8.805,
+      "mae": 3.484083,
+      "changed": 2321143,
+      "clip_pct": 0.0,
+      "added": 3
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "environment": {
+    "source": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4",
+    "page": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+    "python": "3.12.3",
+    "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "node": "v24.22.3",
+    "packages": {
+      "numpy": "2.4.3",
+      "pillow": "12.2.0"
+    },
+    "libraries": {
+      "libEGL.so": "be6e4b347e447c379a11c4ce85f9f39dea29aed0d7411a302c372903556d7be9",
+      "libGLESv2.so": "87474f31914c08f0aca4df4638e4f4e28a107680df3f10c877bc53e3d63034c6",
+      "libvk_swiftshader.so": "97ac367377f95bc10b1afe7418c1768716ce66fe54af0d59e6e6b855b07df47f"
+    },
+    "helpers": {
+      "research/d3-04-atmospheric-perspective/render.py": "63d70d99c1c776b9545750699280f0f042a214114c0e9caf2a64e1cd73996143",
+      "research/d3-04-atmospheric-perspective/terrain.py": "735d0c9bba848bc8a32ee82eda766065023e166301b6812d19102667db14f111",
+      "research/d3-04-atmospheric-perspective/scene.cjs": "b6137920e9a80b408182f3b95959d0dd85a2e65f3c97cee2249c9c032c6f7400",
+      "research/d3-04-atmospheric-perspective/dune.vert": "7a0f17bac1a7263a5d5b0b23e5092f0fda9b33946205e96994ec5c6b31c5f38f",
+      "research/d3-04-atmospheric-perspective/dune.frag": "a84658787eb43e4fdf3abd2cf6d18cb7aec6a791e0a6d1b6a570325763b447af",
+      "research/d3-04-atmospheric-perspective/PROTOCOL.md": "160a3b716496e20c3ad314e8b290607d05111a9a3155ff8e82b61795b6439489",
+      "research/d3-04-atmospheric-perspective/setup04.py": "02d49aaed7866b9c043d1538260be550c2d2374153bb506480acb0f309f2a5dc",
+      "capture.py": "9cd896d6e3b60aa08fc11cd40c73bcf877201e9c556d6c6e5fb9ff284a8516f5",
+      "checks.py": "e0a7fba77822938410788ffa2b0407473e9ae1bb85cb5c5013ae7fbd229c8d06",
+      "experiment.py": "c5c68f989c0d81544d333132f8dece30a60b60afdd8a435ec4e2461cb223259e",
+      "modules/common.py": "8919f33850018e04d7ff430dd35a2c1102728f1e97615f64185d25c1e9d85be0",
+      "modules/d3_04_atmosphere.py": "922c97103f6195815a39b4515a2b8a2ec1a2d8723602bb29608216a750066e92",
+      "modules/d3_01_volumetric.py": "410e4db8fe5fb82606ca536fa6b853d7f77ee0328cda2efe1d10e4d8d6b55c7f",
+      "modules/d3_05_dof.py": "a22cf682389f00a9e6b0ab3023396ae330726e2505476795817b59bf39cbdd91",
+      "research/d3-02-pbr/replay.py": "1182fcfa896465ec3bb491b196e00fefefe88679e7881b0c8152736ef97ec19f",
+      "research/d3-02-pbr/scene.cjs": "ae939e6ada26719f4fd8e60b8acb94adaed4e66af3a5a0bf2252a15e0f1594c7"
+    }
+  },
+  "driver": [
+    "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+    "OpenGL ES 3.1 (ANGLE 2.1.27045 git hash: 1c0f91aaa60a)"
+  ],
+  "wave": "refine",
+  "packet": "review-refine-5986e9f02bc42b42.md",
+  "results": {
+    "dunes-normal-clear": {
+      "near": {
+        "n": 517400,
+        "m": 87.252525,
+        "detail": 3.964954,
+        "mean_rgb": [
+          182.5851,
+          129.8463,
+          82.6888
+        ],
+        "mae": 0.0
+      },
+      "middle": {
+        "n": 392718,
+        "m": 758.884766,
+        "detail": 1.520559,
+        "mean_rgb": [
+          136.92,
+          95.1198,
+          65.3858
+        ],
+        "mae": 0.0
+      },
+      "far": {
+        "n": 59823,
+        "m": 3312.90918,
+        "detail": 3.772069,
+        "mean_rgb": [
+          126.7865,
+          88.6719,
+          62.4252
+        ],
+        "mae": 0.0
+      },
+      "ridge": {
+        "n": 4166,
+        "mean_abs": 26.297068,
+        "signed": 19.896763
+      },
+      "skyline": {
+        "n": 1536,
+        "mean_abs": 48.09437,
+        "signed": -48.046275
+      },
+      "rgb_sha": "0222c4c7df866ef5d886f97b51f4017b72ccb1591bd714319f6b0549a8c96e0e",
+      "files": {
+        "dunes-normal-clear.png": "f50d26449697fb9017c25210789271b67672c6894a89efeb2e573322c78af2cf",
+        "distance.npy": "374ba7e9059572b901f0f13ebe74a4d53c407776b6426c6a0cddae7b75c50223"
+      },
+      "scene_sha": "33005059d55af308df162523ea6e0a8545aef7e149898f7d988dd8674f861270",
+      "script_sha": "a84658787eb43e4fdf3abd2cf6d18cb7aec6a791e0a6d1b6a570325763b447af",
+      "capture_s": 4.699,
+      "mae": 0.0,
+      "changed": 0,
+      "clip_pct": 0.0,
+      "added": 0
+    },
+    "dunes-normal-layer": {
+      "near": {
+        "n": 517400,
+        "m": 87.252525,
+        "detail": 3.922812,
+        "mean_rgb": [
+          182.3908,
+          130.0183,
+          83.8373
+        ],
+        "mae": 0.505921
+      },
+      "middle": {
+        "n": 392718,
+        "m": 758.884766,
+        "detail": 1.269848,
+        "mean_rgb": [
+          138.522,
+          102.0318,
+          80.1518
+        ],
+        "mae": 8.108884
+      },
+      "far": {
+        "n": 59823,
+        "m": 3312.90918,
+        "detail": 2.193095,
+        "mean_rgb": [
+          134.437,
+          109.8196,
+          99.6858
+        ],
+        "mae": 22.835387
+      },
+      "ridge": {
+        "n": 4166,
+        "mean_abs": 18.950967,
+        "signed": 13.236962
+      },
+      "skyline": {
+        "n": 1536,
+        "mean_abs": 36.828919,
+        "signed": -36.808973
+      },
+      "rgb_sha": "f9cd32225872d741880dc28ba701642c860d5837fbae5369292cc51df5e5d0ae",
+      "files": {
+        "dunes-normal-layer.png": "cbfb4f1c48047557f939a23a7452d39a43860d394933d9ea2e5c74be23ebafff"
+      },
+      "scene_sha": "33005059d55af308df162523ea6e0a8545aef7e149898f7d988dd8674f861270",
+      "script_sha": "7a0ae659070b22a79a5e52ca0c467609e8bfab7640ea33b952e60f17f8c9852a",
+      "capture_s": 2.792,
+      "mae": 4.89033,
+      "changed": 1015210,
+      "clip_pct": 0.0,
+      "added": 6
+    },
+    "dunes-normal-directional": {
+      "near": {
+        "n": 517400,
+        "m": 87.252525,
+        "detail": 3.918569,
+        "mean_rgb": [
+          182.3964,
+          130.0484,
+          84.1359
+        ],
+        "mae": 0.614318
+      },
+      "middle": {
+        "n": 392718,
+        "m": 758.884766,
+        "detail": 1.247591,
+        "mean_rgb": [
+          138.8962,
+          102.7988,
+          82.7817
+        ],
+        "mae": 9.364606
+      },
+      "far": {
+        "n": 59823,
+        "m": 3312.90918,
+        "detail": 1.875581,
+        "mean_rgb": [
+          140.3701,
+          117.417,
+          110.0546
+        ],
+        "mae": 30.365166
+      },
+      "ridge": {
+        "n": 4166,
+        "mean_abs": 17.695099,
+        "signed": 11.819003
+      },
+      "skyline": {
+        "n": 1536,
+        "mean_abs": 32.135993,
+        "signed": -32.118487
+      },
+      "rgb_sha": "197f072993d2ab48dd7cea6625ab95e395501293696229d9d7f69c236e07727c",
+      "files": {
+        "dunes-normal-directional.png": "ca604a20e80d523b773eef585ace96f4e050fe6f1b0d99185333c912f835cfed"
+      },
+      "scene_sha": "33005059d55af308df162523ea6e0a8545aef7e149898f7d988dd8674f861270",
+      "script_sha": "43ab3f8d9fc28393ffd3944b1848e099610b798c59823da79c4c808e7b780c65",
+      "capture_s": 2.705,
+      "mae": 5.839441,
+      "changed": 1039372,
+      "clip_pct": 0.0,
+      "added": 15
+    },
+    "dunes-normal-angled": {
+      "near": {
+        "n": 517400,
+        "m": 87.252525,
+        "detail": 3.922478,
+        "mean_rgb": [
+          182.3964,
+          130.0334,
+          83.8602
+        ],
+        "mae": 0.517498
+      },
+      "middle": {
+        "n": 392718,
+        "m": 758.884766,
+        "detail": 1.256638,
+        "mean_rgb": [
+          138.9131,
+          102.4941,
+          80.5284
+        ],
+        "mae": 8.520358
+      },
+      "far": {
+        "n": 59823,
+        "m": 3312.90918,
+        "detail": 1.941231,
+        "mean_rgb": [
+          140.2939,
+          116.1624,
+          104.4257
+        ],
+        "mae": 28.042743
+      },
+      "ridge": {
+        "n": 4166,
+        "mean_abs": 17.975917,
+        "signed": 12.090606
+      },
+      "skyline": {
+        "n": 1536,
+        "mean_abs": 33.339777,
+        "signed": -33.323595
+      },
+      "rgb_sha": "3567be70bc007dc0a25615ecd545349cf2c698942e3a1a05b73a9389834d3327",
+      "files": {
+        "dunes-normal-angled.png": "f37f87dfd09c0c49778d552592c641e1567d2787a3a73daed08dae6a57b05826"
+      },
+      "scene_sha": "33005059d55af308df162523ea6e0a8545aef7e149898f7d988dd8674f861270",
+      "script_sha": "acc52ff816dce0ab09329e6b67c384df51b5366cf70b333edb794333fc891311",
+      "capture_s": 1.332,
+      "mae": 5.327742,
+      "changed": 1013253,
+      "clip_pct": 0.0,
+      "added": 12
+    },
+    "dunes-normal-four": {
+      "near": {
+        "n": 517400,
+        "m": 87.252525,
+        "detail": 3.918555,
+        "mean_rgb": [
+          182.3963,
+          130.0484,
+          84.1361
+        ],
+        "mae": 0.614383
+      },
+      "middle": {
+        "n": 392718,
+        "m": 758.884766,
+        "detail": 1.247363,
+        "mean_rgb": [
+          138.8976,
+          102.8062,
+          82.7967
+        ],
+        "mae": 9.373123
+      },
+      "far": {
+        "n": 59823,
+        "m": 3312.90918,
+        "detail": 1.874895,
+        "mean_rgb": [
+          140.3749,
+          117.4263,
+          110.067
+        ],
+        "mae": 30.374276
+      },
+      "ridge": {
+        "n": 4166,
+        "mean_abs": 17.688544,
+        "signed": 11.812392
+      },
+      "skyline": {
+        "n": 1536,
+        "mean_abs": 32.115392,
+        "signed": -32.098162
+      },
+      "rgb_sha": "7efa836e0953c8b6805fd68de6fc37b4091321bee293f2c6e096ef52c34a7b82",
+      "files": {
+        "dunes-normal-four.png": "879a530041e00ee74c449d63d7d5e727fabd580ed99c898d9cab9562626fd609"
+      },
+      "scene_sha": "33005059d55af308df162523ea6e0a8545aef7e149898f7d988dd8674f861270",
+      "script_sha": "2809eac065822b8d0ff000ea1e9b1ef12b1025fb8d12aa13bb7e500106606768",
+      "capture_s": 1.379,
+      "mae": 5.842756,
+      "changed": 1039379,
+      "clip_pct": 0.0,
+      "added": 15
+    }
+  }
+}

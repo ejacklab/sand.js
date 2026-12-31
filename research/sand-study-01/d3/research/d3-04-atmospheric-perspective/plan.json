@@ -1,0 +1,6 @@
+{
+  "case": "air-scale",
+  "scene": "Dry Study 01 in low sun with uncalibrated units",
+  "goal": "Preserve bank texture and hollow separation while investigating distance cues.",
+  "run": [{"id": "D3-04", "amount": 0.5, "why": "Measure the stock distance onset and its color veil before assigning physical units."}]
+}

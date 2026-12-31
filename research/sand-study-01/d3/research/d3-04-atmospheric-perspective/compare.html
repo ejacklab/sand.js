@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sand.js · D3-04 · Compare the dunes</title>
+<style>
+:root { color-scheme:dark; --ink:#faf0df; --sand:#ffbf81; --rule:#49433d }
+* { box-sizing:border-box }
+body { background:#191b1e; color:var(--ink); margin:0; font:15px/1.45 system-ui,sans-serif }
+main { width:min(1584px,100%); margin:auto; padding:1.2rem clamp(12px,3vw,24px) }
+header,section,footer,.bar { display:flex; align-items:center; flex-wrap:wrap; gap:12px 24px; justify-content:space-between }
+header { border-bottom:1px solid var(--rule); padding-bottom:.85rem }
+p,h1 { margin:0 }
+h1 { font:normal clamp(1.6rem,4vw,2.6rem)/1.25 Georgia,serif }
+small,footer { color:#cfc5b8; font-size:.85rem }
+small { letter-spacing:.12em; color:var(--sand) }
+select,button { border:1px solid #676057; background:#25272b; border-radius:6px; padding:9px 12px; font:inherit; color:var(--ink) }
+button { cursor:pointer }
+button:hover,button[aria-pressed=true] { border-color:var(--sand); color:var(--sand) }
+section { padding:1rem 0; gap:10px }
+section label { flex:1 1 260px; display:grid; gap:4px }
+.label { font-weight:600; color:var(--sand) }
+output { font-size:.87rem; font-variant-numeric:tabular-nums; color:#d5cab9 }
+#scroll { overflow:auto; background:#24272b }
+#field { position:relative; aspect-ratio:16/9; --edge:50% }
+#field.full { width:1536px }
+img { display:block; width:100%; height:100%; position:absolute; inset:0 }
+#before { clip-path:inset(0 calc(100% - var(--edge)) 0 0) }
+#field::after { content:""; position:absolute; left:var(--edge); height:100%; border-left:1px solid white; pointer-events:none; transform:translateX(-1px) }
+#field.edge::after { display:none }
+#field:not(.full) { cursor:col-resize; touch-action:pan-y }
+.bar { margin:12px 0; gap:12px }
+input { accent-color:var(--sand); cursor:ew-resize; flex:1; min-width:120px }
+footer { border-top:1px solid var(--rule); padding-top:.7rem }
+a { color:var(--sand) }
+#error { color:var(--sand) }
+@media(max-width:660px){ section label { flex-basis:100% } section button { margin:auto } }
+</style>
+<main>
+  <header>
+    <div><small>SAND.JS &nbsp; / &nbsp; D3-04</small><h1>How far away is the next ridge?</h1></div>
+    <button id="zoom" aria-pressed="false">Native size</button>
+  </header>
+  <section aria-label="Choose two renders">
+    <label><span class="label">Left</span><select id="left"></select><output id="leftDetail"></output></label>
+    <button id="swap">Swap sides</button>
+    <label><span class="label">Right</span><select id="right"></select><output id="rightDetail"></output></label>
+  </section>
+  <p id="error" role="alert" hidden>Could not load a frame. Keep this file beside its evidence folder.</p>
+  <div id="scroll"><div id="field">
+    <img id="after" alt="Right render" width="1536" height="864">
+    <img id="before" alt="Left render" width="1536" height="864">
+  </div></div>
+  <div class="bar">
+    <button id="showRight">All right</button>
+    <input id="split" type="range" min="0" max="100" value="50" aria-label="Percent of left image visible">
+    <button id="showLeft">All left</button>
+  </div>
+  <footer>
+    <p>Drag the divider or use the slider. At native size, scroll to inspect the crests.</p>
+    <p>Detail retained relative to clear air, below 200 m and from 2.5 km. The km settings are optical ranges.</p>
+    <p>Same sun, seed and camera · 1536 × 864 · Lossless captures</p>
+    <p><a href="evidence/close.webp">Close-up</a> &nbsp; <a href="evidence/interaction.webp">Dust and focus</a> &nbsp; <a href="evidence/weather.webp">Weather</a></p>
+  </footer>
+  <noscript>Enable JavaScript for the slider or <a href="evidence/landscape.webp">view the fixed comparisons</a>.</noscript>
+</main>
+<script>
+'use strict';
+const frames = [
+  ['clear','Clear air',100,100],
+  ['probe50','Prototype · 50%',100,98.57],
+  ['probe100','Prototype · 100%',100,97.37],
+  ['uniform','A · Uniform · 15 km',97.91,33.84],
+  ['layer','B · Height · 15 km',98.94,58.14],
+  ['angled','B1 · Height and sun · 15 km',98.93,51.46],
+  ['one','C1 · One step · 15 km',98.83,49.78],
+  ['directional','C2 · Two steps · 15 km',98.83,49.72],
+  ['four','C4 · Four steps · 15 km',98.83,49.70],
+  ['angled5','B1 · Height and sun · 5 km',96.86,22.30],
+  ['one5','C1 · One step · 5 km',96.78,21.90],
+  ['directional5','C2 · Two steps · 5 km',96.77,21.80],
+  ['uniform50','A · Uniform · 50 km',99.35,65.91],
+  ['angled50','B1 · Height and sun · 50 km',99.66,78.47],
+  ['one50','C1 · One step · 50 km',99.56,74.77],
+  ['directional50','C2 · Two steps · 50 km',99.56,74.72]
+];
+const get = id => document.getElementById(id);
+const left = get('left'), right = get('right'), field = get('field'), split = get('split');
+function refresh() {
+  get('error').hidden = true;
+  for (const [choice,img] of [[left,get('before')],[right,get('after')]]) {
+    const [key,label,near,far] = frames[choice.selectedIndex];
+    img.onerror = () => { get('error').hidden = false; };
+    img.alt = label + ' on the dunes';
+    img.src = 'evidence/' + key + '.webp';
+    get(choice.id+'Detail').textContent = 'Near ' + near.toFixed(2) + '%  ·  Far ' + far.toFixed(2) + '%';
+  }
+}
+for (const choice of [left,right]) {
+  for (const [key,label] of frames) choice.add(new Option(label,key));
+  choice.onchange = refresh;
+}
+left.value = 'clear';
+right.value = 'one';
+refresh();
+function divide(amount) {
+  split.value = Math.max(0,Math.min(100,Math.round(amount)));
+  field.style.setProperty('--edge',split.value+'%');
+  field.classList.toggle('edge',+split.value===0 || +split.value===100);
+}
+get('swap').onclick = () => { [left.value,right.value] = [right.value,left.value]; refresh(); };
+get('showLeft').onclick = () => divide(100);
+get('showRight').onclick = () => divide(0);
+split.oninput = () => divide(+split.value);
+get('zoom').onclick = () => get('zoom').setAttribute('aria-pressed',String(field.classList.toggle('full')));
+function move(e) {
+  const box = field.getBoundingClientRect();
+  divide((e.clientX-box.left)*100/box.width);
+}
+field.onpointerdown = e => {
+  if (!field.classList.contains('full')) { field.setPointerCapture(e.pointerId); move(e); }
+};
+field.onpointermove = e => { if (field.hasPointerCapture(e.pointerId)) move(e); };
+</script>
+</html>
