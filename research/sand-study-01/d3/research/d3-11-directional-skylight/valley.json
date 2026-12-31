@@ -1,0 +1,1 @@
+{"case":"valley-mask","scene":"Study 01 locked","goal":"Preserve blur and field while retaining the stronger angular response.","run":[{"id":"D3-11","amount":0.75,"why":"The .50 result still lost foreground contrast. Within the gate, AO p90 in H was .36 but foreground p10 was .65. Fade the adjustment across .45 to .70. Repeat the identical mask on the direction-free control."}]}

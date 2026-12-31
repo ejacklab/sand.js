@@ -1,0 +1,1 @@
+{"case":"sky-models","scene":"Study 01 locked","goal":"Protect grains that face away from the sun on lit terrain. Compare angular responses at one strength.","run":[{"id":"D3-11","amount":0.55,"why":"The pilot lost field contrast. Gate the extra term by the shadow map instead of the direct cosine."}]}

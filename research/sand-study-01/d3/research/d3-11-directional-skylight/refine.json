@@ -1,0 +1,1 @@
+{"case":"redistribution","scene":"Study 01 locked","goal":"Test whether angular redistribution can exceed matched brightness.","run":[{"id":"D3-11","amount":0.75,"why":"Additive SH failed the matched gain. Replace three quarters of the masked base sky by strong second-order angular lighting, retaining its AO exponent."}]}

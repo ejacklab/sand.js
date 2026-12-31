@@ -1,0 +1,22 @@
+{
+  "metrics.json": "7264986248e615e4e9e1f1c468a4d783281e5e28394636b7bdda2449fa95e7ee",
+  "pilot.webp": "c6c379fd7284402a73c1abacf7fbca083bc1a3b131dfb889ae4b7bf475e5da16",
+  "pilot-delta.webp": "a9f598d99f5c499fd02ebca83a486de21057b4e1999fa487c7062b3e5e13bcde",
+  "mask.webp": "1d4bfcd9eae075d1766b48e86576826d59a91afc8f304cdde1aaf83fdb052a9b",
+  "gradient.webp": "6fe249cab8ddc8919d3f9ba9cca97c95c6d8bdcb6c49a6f8479c7635c34124b1",
+  "gradient-delta.webp": "2ca717747d312a6a813c371eeb7c77fcac9c5654f1f7408cbcd157d55759c6f6",
+  "horizon-delta.webp": "e8073917cc2b2c98b5dbebab4ef466a94326540ad9869cd4bfb7b66616834dc5",
+  "balanced.webp": "2020d7f73104c22640de65b383cef637e1ac4beb626afdb476fe9c3ba6c6ac52",
+  "soft.webp": "c9c6f10ade34bbb6c181206e20aaf2669031a67c3c3a9c250a30c730fb6288b7",
+  "soft-delta.webp": "e5a6026eef614b9919602866f8d354177cd2afbb1cdd95045afe3cdc5322193a",
+  "softMatch.webp": "111d8eac869ddadf3c78509d0bc4a6142404f72c2763417ed25d038526110034",
+  "softMatch-delta.webp": "4c362051f8c818c34e740c21ba1735243dd608e1c3e0efb160d925637457b759",
+  "valley.webp": "f3cb398c065549a940cffc02e336bd434d6ae2b54d99c10a719bbd4bffdd090a",
+  "valley-delta.webp": "a4ade15760af99951185b9bd3402bc3e454161979c18242f8dd603f26dd13525",
+  "valleyMatch.webp": "e11ea9e862e4318f9fbac1b9a1e38d68b62f14183d51a9be1b4e044f8ad12b39",
+  "valleyMatch-delta.webp": "4f3cd3f81fafb09eb4ef5544cb8db503a90f8ea25e2e16f1ee474011aa089707",
+  "crops.webp": "bc93e9485285ee5c6b29213e8bb3104182d85125c4ef22b12b0b98a4a28dca74",
+  "initial.json": "202e6d97fdd10f48cc8503ae6d6f2eef2396b613403bfa7d632b0c4e4be29181",
+  "final.json": "87d8f363c4588cbde8ee69ccb566b7b68051bac9ec9679760401fd9f447c0bd9",
+  "RESULTS.md": "60788d1bf2c5733ffcfc19eac8a0ec6da2c1c0261257e54a7f40cd2589f2d744"
+}

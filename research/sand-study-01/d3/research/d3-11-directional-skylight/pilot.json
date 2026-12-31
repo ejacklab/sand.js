@@ -1,0 +1,17 @@
+{
+  "case": "hollow-fill",
+  "scene": "Study 01, dry sand under low warm sunlight. The photo shows cool shadows in a deep impression.",
+  "goal": "Can we reveal more grain in the central shadow and preserve the bright rim?",
+  "run": [
+    {"id": "D3-11", "amount": 0.55, "why": "The shadow interior is the first concern. Try directional sky fill while keeping the sun and geometry fixed."}
+  ],
+  "skip": {
+    "D3-03": "No standing water is visible.",
+    "D3-01": "No visible dust shafts justify changing the air.",
+    "D3-04": "This close-up has no distant horizon."
+  },
+  "defer": {
+    "D3-09": "Revisit if the hollow looks flat after the fill test.",
+    "D3-12": "Test shadow transitions separately once the interior response is measured."
+  }
+}
