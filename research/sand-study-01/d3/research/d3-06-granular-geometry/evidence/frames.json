@@ -1,0 +1,2695 @@
+{
+  "original_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "2b20658ffa746ed842312a6ee2fee68d97d630fb1a7334f9c7dde3ca293fea74",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1848.301,
+          1726.844,
+          1070.27
+        ],
+        "lens_ms": [
+          422.996,
+          417.199,
+          320.637
+        ],
+        "raw_ceiling": 44169,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 83.484715,
+        "center_rms": 7.030637,
+        "center_clip_pct": 0.0,
+        "rim": 116.993219,
+        "hollow": 33.552922,
+        "hollow_sd": 8.472682,
+        "browser_mae": 0.197823
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          630.041
+        ],
+        "lens_ms": [
+          415.578
+        ],
+        "raw_ceiling": 32319,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 109.603564,
+        "center_rms": 6.00334,
+        "center_clip_pct": 0.0,
+        "rim": 80.050127,
+        "hollow": 116.09811,
+        "hollow_sd": 37.152153
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2237.475
+        ],
+        "lens_ms": [
+          736.796
+        ],
+        "raw_ceiling": 44169,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 81.87445,
+        "center_rms": 10.001449,
+        "center_clip_pct": 0.0,
+        "rim": 119.475929,
+        "hollow": 33.69151,
+        "hollow_sd": 8.044807
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2120.373
+        ],
+        "lens_ms": [
+          377.851
+        ],
+        "raw_ceiling": 23054,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 91.467907,
+        "center_rms": 9.82992,
+        "center_clip_pct": 0.0,
+        "rim": 53.883675,
+        "hollow": 120.139585,
+        "hollow_sd": 27.604624
+      }
+    },
+    "sha256": {
+      "draws.json": "ef525f7a22349bd836c630be89cdd5b1cb1a1931639b7165642bbcb9eea22625",
+      "study.png": "f4192592f1409fbb4c93a9de91cc0d8626123256c179f9114c6d7f7bc74ad415",
+      "near.png": "a634de50cb0e1e9a503c8d12eebf7d3116c8693a93654e8140ebb1e05a068951",
+      "mid.png": "4f6b791d73a9bbc4f02936601873a75a8ec84d17bbb7f952123565f4b2bad803",
+      "far.png": "c2e49efa91a842eab65f65e744f7a8e454fc9c497de6c32e82c5252442097330"
+    },
+    "script": "dc012aba3c399202cea1c1706d35805b472e32c019d2d6375c5d6524ef7972b4"
+  },
+  "probe_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "2f98bfc986342b277926fd37b2843a0aa57efcca2ddbc6653ea3538aabd3812b",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1146.456,
+          1793.032,
+          1837.113
+        ],
+        "lens_ms": [
+          448.472,
+          532.995,
+          529.946
+        ],
+        "raw_ceiling": 42118,
+        "rgb_mae": 3.108583,
+        "center_rgb_mae": 2.750078,
+        "center_mean": 85.382169,
+        "center_rms": 6.62691,
+        "center_clip_pct": 0.0,
+        "rim": 120.391489,
+        "hollow": 33.62478,
+        "hollow_sd": 8.419095,
+        "browser_mae": 0.187054
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          949.537
+        ],
+        "lens_ms": [
+          682.09
+        ],
+        "raw_ceiling": 29496,
+        "rgb_mae": 4.900917,
+        "center_rgb_mae": 6.48738,
+        "center_mean": 113.218716,
+        "center_rms": 5.650383,
+        "center_clip_pct": 0.0,
+        "rim": 81.096365,
+        "hollow": 120.269351,
+        "hollow_sd": 35.933162
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2266.527
+        ],
+        "lens_ms": [
+          468.358
+        ],
+        "raw_ceiling": 42118,
+        "rgb_mae": 3.228636,
+        "center_rgb_mae": 3.373149,
+        "center_mean": 83.853786,
+        "center_rms": 9.437957,
+        "center_clip_pct": 0.0,
+        "rim": 122.731301,
+        "hollow": 33.753578,
+        "hollow_sd": 7.9932
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          3071.463
+        ],
+        "lens_ms": [
+          1038.277
+        ],
+        "raw_ceiling": 22031,
+        "rgb_mae": 1.409192,
+        "center_rgb_mae": 2.992487,
+        "center_mean": 93.710797,
+        "center_rms": 9.339426,
+        "center_clip_pct": 0.0,
+        "rim": 54.474216,
+        "hollow": 123.603415,
+        "hollow_sd": 27.965531
+      }
+    },
+    "sha256": {
+      "draws.json": "f5070cba699f26f79d0e8e7b0a63327cf2e4dffd7db5b84113ef2de37cc86bfe",
+      "study.png": "e1e2b0e5ec4c8c63bab30523d7cb214e2fa43f31d9d151755b3d88cb5e5b2948",
+      "near.png": "389bf5289805147dd754d26b6f97da593155ebe2ca29db16bc7201243be3f26c",
+      "mid.png": "74492eec54b7656ba0321f31842274840e51a7be1704d177403f620512955f05",
+      "far.png": "813319d4872cb8049967eae7fe1ac09c9af17ed9fd5f5c4436e961923713ef85"
+    },
+    "script": "d3f3d9f95bc46ff1dee32a4a051c43e934edbe802fba5374d0c179fb5812877f"
+  },
+  "shape_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "9014d540dae9c933fa5f54350b833975d8a7cf05a469708bbdd4456dc72e4b3a",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1905.554,
+          1543.568,
+          1412.86
+        ],
+        "lens_ms": [
+          669.823,
+          337.786,
+          341.658
+        ],
+        "raw_ceiling": 41544,
+        "rgb_mae": 3.285587,
+        "center_rgb_mae": 2.960021,
+        "center_mean": 85.324319,
+        "center_rms": 6.658156,
+        "center_clip_pct": 0.0,
+        "rim": 120.469983,
+        "hollow": 33.613922,
+        "hollow_sd": 8.394493
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          441.242
+        ],
+        "lens_ms": [
+          281.026
+        ],
+        "raw_ceiling": 29542,
+        "rgb_mae": 5.384963,
+        "center_rgb_mae": 6.951049,
+        "center_mean": 113.230141,
+        "center_rms": 5.695835,
+        "center_clip_pct": 0.0,
+        "rim": 80.389757,
+        "hollow": 120.337063,
+        "hollow_sd": 36.115467
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2328.941
+        ],
+        "lens_ms": [
+          542.506
+        ],
+        "raw_ceiling": 41544,
+        "rgb_mae": 3.449979,
+        "center_rgb_mae": 3.66313,
+        "center_mean": 83.814547,
+        "center_rms": 9.467707,
+        "center_clip_pct": 0.0,
+        "rim": 122.767577,
+        "hollow": 33.747513,
+        "hollow_sd": 7.972574
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          3340.171
+        ],
+        "lens_ms": [
+          1088.985
+        ],
+        "raw_ceiling": 21511,
+        "rgb_mae": 1.434433,
+        "center_rgb_mae": 3.108422,
+        "center_mean": 93.642736,
+        "center_rms": 9.319104,
+        "center_clip_pct": 0.0,
+        "rim": 54.614403,
+        "hollow": 123.500431,
+        "hollow_sd": 27.767009
+      }
+    },
+    "sha256": {
+      "draws.json": "3a7f9baf49d4c9107f99d85d1fc5435dfe045b5795b5b36cd973d6ad49a7b6e2",
+      "study.png": "f995df1ebf85b0f6e8152af21c374d3dc85aa4c66a58a46be83d53350216c55f",
+      "near.png": "8df4f7bd04de308b07f08ede67288fe0bf72450e9c221c5d8dce5a9a2fbc0a3d",
+      "mid.png": "a2d426aba0d307c4bbf371ceeea1a6541fa2a4d9a765852ea996faeeb8de3eb5",
+      "far.png": "e42c6abfc6d7798631589618702343af9f072d5b9829d873674a98b52a2b7214"
+    },
+    "script": "25f92ac5e753860a2a110563d521085d334dac746fe29bb4d495c6535999918a"
+  },
+  "sort_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "f3215fb033214e8b5cbbedaf7b498ac6f79b9143d8bf40a1b7b2e3bf71970f17",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          3288.803,
+          1526.37,
+          1200.843
+        ],
+        "lens_ms": [
+          667.733,
+          352.642,
+          388.324
+        ],
+        "raw_ceiling": 41432,
+        "rgb_mae": 12.830215,
+        "center_rgb_mae": 12.570369,
+        "center_mean": 84.201336,
+        "center_rms": 6.958623,
+        "center_clip_pct": 0.0,
+        "rim": 117.094696,
+        "hollow": 33.544658,
+        "hollow_sd": 8.46997
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          583.409
+        ],
+        "lens_ms": [
+          410.603
+        ],
+        "raw_ceiling": 33432,
+        "rgb_mae": 19.713205,
+        "center_rgb_mae": 28.594438,
+        "center_mean": 115.36826,
+        "center_rms": 5.890969,
+        "center_clip_pct": 0.0,
+        "rim": 74.573742,
+        "hollow": 118.976386,
+        "hollow_sd": 39.521691
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1492.783
+        ],
+        "lens_ms": [
+          509.151
+        ],
+        "raw_ceiling": 41432,
+        "rgb_mae": 13.731496,
+        "center_rgb_mae": 14.683821,
+        "center_mean": 82.637229,
+        "center_rms": 9.904046,
+        "center_clip_pct": 0.0,
+        "rim": 119.228043,
+        "hollow": 33.6861,
+        "hollow_sd": 8.016099
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1608.236
+        ],
+        "lens_ms": [
+          327.83
+        ],
+        "raw_ceiling": 21863,
+        "rgb_mae": 4.478938,
+        "center_rgb_mae": 11.093812,
+        "center_mean": 92.212847,
+        "center_rms": 9.659951,
+        "center_clip_pct": 0.0,
+        "rim": 54.057722,
+        "hollow": 121.804097,
+        "hollow_sd": 27.968758
+      }
+    },
+    "sha256": {
+      "draws.json": "2dc8f72260f3c32a0a90bde60dd50ebf87c793088be734211b3b2b1f1c46d04a",
+      "study.png": "497a6ba0780f019e1214287efb6b8674dc2acbf432b716966f037d499ebdfb7e",
+      "near.png": "526d37dfbd63d7aaa0e239c15676a4b1f14e190c63dd908226248b2af3c6a386",
+      "mid.png": "b99480201b037a24a803ebcab8e45952ac71afda1b121466ad5d585d5ffadd40",
+      "far.png": "fe7d4b12d2a23c04be6aac780115dfe21bdcd44ee04589dfa934604f380aa665"
+    },
+    "script": "175a8621ecc39f0e680cebaf6d43a6eaa5f184077e70f059b3946af6c128d559"
+  },
+  "space_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "4c5042ea59b1da033c471f2d1a7ba22fffe98b611f580178418b275656d61509",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1707.79,
+          2154.25,
+          2080.14
+        ],
+        "lens_ms": [
+          547.313,
+          557.305,
+          354.74
+        ],
+        "raw_ceiling": 44396,
+        "rgb_mae": 7.326802,
+        "center_rgb_mae": 7.35142,
+        "center_mean": 83.449538,
+        "center_rms": 7.055232,
+        "center_clip_pct": 0.0,
+        "rim": 117.786383,
+        "hollow": 33.573996,
+        "hollow_sd": 8.468436
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          725.079
+        ],
+        "lens_ms": [
+          436.255
+        ],
+        "raw_ceiling": 33179,
+        "rgb_mae": 12.993698,
+        "center_rgb_mae": 16.676703,
+        "center_mean": 109.797661,
+        "center_rms": 6.040521,
+        "center_clip_pct": 0.0,
+        "rim": 80.236448,
+        "hollow": 116.570686,
+        "hollow_sd": 37.772001
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1228.849
+        ],
+        "lens_ms": [
+          422.377
+        ],
+        "raw_ceiling": 44396,
+        "rgb_mae": 8.090216,
+        "center_rgb_mae": 9.409439,
+        "center_mean": 81.824746,
+        "center_rms": 10.058306,
+        "center_clip_pct": 0.0,
+        "rim": 120.262287,
+        "hollow": 33.722895,
+        "hollow_sd": 8.016625
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2253.496
+        ],
+        "lens_ms": [
+          926.608
+        ],
+        "raw_ceiling": 23146,
+        "rgb_mae": 2.33679,
+        "center_rgb_mae": 6.216241,
+        "center_mean": 91.551324,
+        "center_rms": 9.868514,
+        "center_clip_pct": 0.0,
+        "rim": 53.860773,
+        "hollow": 120.495516,
+        "hollow_sd": 27.772969
+      }
+    },
+    "sha256": {
+      "draws.json": "5ca4e90b1cf10c5bf0d4c2c3577a6f325e1693ca495b35e35d9cd5399dbedef5",
+      "study.png": "61694a68fdfe3f1eba2f6fde6ae5cf9ad9783649f5baf41defffad4688d14d6c",
+      "near.png": "16c70bde4a25528d48dcb96ec9ca6e54b945353ec2ce40f99e05dcc221f28730",
+      "mid.png": "e7b205bdb0690637acbd50add071abdfde2d143ffacd50f4bdbf7cbcbab1e7d0",
+      "far.png": "cc5b9c2a2ed4cf977df59c0e8d888cf5f6c667640130067ff0910802a2077cad"
+    },
+    "script": "7542da6d49c52b08d6b1b4f687067e7012a0e1eb5ec23581d36fcf44a2be5528"
+  },
+  "indexed_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "d7db48192ece17376fbe9187cdfa560d79dd02f0d41015ae81c73e738bd3a2b7",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1809.001,
+          2366.579,
+          1373.32
+        ],
+        "lens_ms": [
+          922.277,
+          484.74,
+          424.166
+        ],
+        "raw_ceiling": 43871,
+        "rgb_mae": 9.126097,
+        "center_rgb_mae": 8.705773,
+        "center_mean": 83.65402,
+        "center_rms": 7.035728,
+        "center_clip_pct": 0.0,
+        "rim": 118.301063,
+        "hollow": 33.510981,
+        "hollow_sd": 8.22809
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          540.759
+        ],
+        "lens_ms": [
+          290.909
+        ],
+        "raw_ceiling": 34717,
+        "rgb_mae": 13.243702,
+        "center_rgb_mae": 17.429868,
+        "center_mean": 112.408269,
+        "center_rms": 5.873679,
+        "center_clip_pct": 0.0,
+        "rim": 75.121283,
+        "hollow": 117.077418,
+        "hollow_sd": 38.580857
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          885.695
+        ],
+        "lens_ms": [
+          218.638
+        ],
+        "raw_ceiling": 43871,
+        "rgb_mae": 9.709834,
+        "center_rgb_mae": 10.006398,
+        "center_mean": 82.051616,
+        "center_rms": 9.971766,
+        "center_clip_pct": 0.0,
+        "rim": 120.671456,
+        "hollow": 33.644834,
+        "hollow_sd": 7.799347
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1803.051
+        ],
+        "lens_ms": [
+          405.741
+        ],
+        "raw_ceiling": 22720,
+        "rgb_mae": 3.265187,
+        "center_rgb_mae": 7.959254,
+        "center_mean": 91.712967,
+        "center_rms": 9.786213,
+        "center_clip_pct": 0.0,
+        "rim": 54.118548,
+        "hollow": 120.963522,
+        "hollow_sd": 27.989396
+      }
+    },
+    "sha256": {
+      "draws.json": "87530a5d20f4967ed7255021fb1f3438e6d4fbceff6be505d2e58529d02731be",
+      "study.png": "c48d30372c1b5bb23928f5c01f88f5448b2ca13fe942657f8abba43e1cca1a28",
+      "near.png": "dd3851ae53d18b007c8e534fce2df0f83d35eb870488ccd2349ce8720c767157",
+      "mid.png": "3a42c5efcbb726cdfeca960b427b8d45299e49ef714a35c9a051c92bbf0c74f8",
+      "far.png": "76205348112400cb6b424a735b4cf425a138df80103adfd66b7fc91c8f36265c"
+    },
+    "script": "c055791196a179b2605425a4ddbfc812e02491c43ab288f78f8f5a3e2735673d"
+  },
+  "mixed_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "1456a58eb76bc9138c834b6f1849bc809ed60017201043d2869e10a35c30f567",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1309.901,
+          1106.142,
+          917.794
+        ],
+        "lens_ms": [
+          282.356,
+          236.392,
+          253.132
+        ],
+        "raw_ceiling": 42595,
+        "rgb_mae": 2.388293,
+        "center_rgb_mae": 2.169725,
+        "center_mean": 84.689192,
+        "center_rms": 6.791263,
+        "center_clip_pct": 0.0,
+        "rim": 119.489428,
+        "hollow": 33.603436,
+        "hollow_sd": 8.447759
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          482.293
+        ],
+        "lens_ms": [
+          289.265
+        ],
+        "raw_ceiling": 29780,
+        "rgb_mae": 3.539616,
+        "center_rgb_mae": 4.549118,
+        "center_mean": 111.816802,
+        "center_rms": 5.889013,
+        "center_clip_pct": 0.0,
+        "rim": 81.660082,
+        "hollow": 118.638699,
+        "hollow_sd": 35.935186
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1270.479
+        ],
+        "lens_ms": [
+          296.054
+        ],
+        "raw_ceiling": 42595,
+        "rgb_mae": 2.506475,
+        "center_rgb_mae": 2.582519,
+        "center_mean": 83.143373,
+        "center_rms": 9.688503,
+        "center_clip_pct": 0.0,
+        "rim": 121.895186,
+        "hollow": 33.737688,
+        "hollow_sd": 8.023946
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1388.618
+        ],
+        "lens_ms": [
+          290.965
+        ],
+        "raw_ceiling": 22212,
+        "rgb_mae": 1.02571,
+        "center_rgb_mae": 2.23414,
+        "center_mean": 92.853626,
+        "center_rms": 9.49937,
+        "center_clip_pct": 0.0,
+        "rim": 54.333081,
+        "hollow": 122.167594,
+        "hollow_sd": 27.770899
+      }
+    },
+    "sha256": {
+      "draws.json": "08835318a454f52eadd51469eb8354822dd2ac4a36c7dec9aceea1d2daf363e2",
+      "study.png": "a5dcbd38a2469f086ce2ccc476fd810522dde021b2b94f19f094f1a7be334a68",
+      "near.png": "341f28f5559960ae4f777ee8f898683aaf672fdd3b2c409056aa118637d752c2",
+      "mid.png": "1b9fac99751f87b908b201935011691ec6b08c721fb493556386fcf88c39d24f",
+      "far.png": "0811941d2a77c3fddc4aa1fd4400098b62ebde16585f0d36cb6e055b9f6220c1"
+    },
+    "script": "ed298fb77783649bb2c33fa659b57f0d048068970256d9aaf8e07df5e5bb2244"
+  },
+  "partial_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "8838f3f94fa82ce59770d65b4d78d01a9d0a327bb8fa23dfc429795f2bb97050",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1100.609,
+          1104.329,
+          1813.795
+        ],
+        "lens_ms": [
+          292.197,
+          340.051,
+          658.728
+        ],
+        "raw_ceiling": 42954,
+        "rgb_mae": 9.196102,
+        "center_rgb_mae": 8.880594,
+        "center_mean": 83.535007,
+        "center_rms": 7.001946,
+        "center_clip_pct": 0.0,
+        "rim": 116.719215,
+        "hollow": 33.576226,
+        "hollow_sd": 8.458087
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          653.953
+        ],
+        "lens_ms": [
+          484.268
+        ],
+        "raw_ceiling": 30678,
+        "rgb_mae": 13.340027,
+        "center_rgb_mae": 17.716561,
+        "center_mean": 111.000163,
+        "center_rms": 5.898401,
+        "center_clip_pct": 0.0,
+        "rim": 74.123417,
+        "hollow": 117.931633,
+        "hollow_sd": 39.175154
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          1937.933
+        ],
+        "lens_ms": [
+          619.791
+        ],
+        "raw_ceiling": 42954,
+        "rgb_mae": 9.77304,
+        "center_rgb_mae": 10.194711,
+        "center_mean": 81.94154,
+        "center_rms": 9.981511,
+        "center_clip_pct": 0.0,
+        "rim": 118.940765,
+        "hollow": 33.714075,
+        "hollow_sd": 8.016775
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2226.664
+        ],
+        "lens_ms": [
+          675.58
+        ],
+        "raw_ceiling": 22649,
+        "rgb_mae": 3.278029,
+        "center_rgb_mae": 8.037379,
+        "center_mean": 91.651688,
+        "center_rms": 9.823476,
+        "center_clip_pct": 0.0,
+        "rim": 53.91753,
+        "hollow": 120.707727,
+        "hollow_sd": 28.112672
+      }
+    },
+    "sha256": {
+      "draws.json": "069cb9850f7bb2ff3e5421ad8756997ed9c01db0fce44e3707fdedbfee01cb01",
+      "study.png": "b718e58d9d2395f3cdf9dd87999c68be7401fdfc7ef14997b62cf2b8b4a8a393",
+      "near.png": "42aba92bf9f30476590bc8d22eb1a9238ae4fa39b95a69a94e644a64d415215b",
+      "mid.png": "54487d1ebb6a838918240dc1b94e896a4cad0cfffbc348fd1ed6bf7b5a668d88",
+      "far.png": "23582b30a558bfb9bd262f8af63d43c6dc9c5be99410f7a70d169b279efe7d69"
+    },
+    "script": "2d631dcdce47b4c465f32f0f2dff4069d609ba20e802166e87204704b51a5dd3"
+  },
+  "combined_83704216": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "e92ba498fd3f60d3be5f71a353ddd25ceba0e9dd3628bafa740f54a80640df8f",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [
+          1610.534,
+          1581.101,
+          1634.559
+        ],
+        "lens_ms": [
+          482.166,
+          501.347,
+          341.081
+        ],
+        "raw_ceiling": 42804,
+        "rgb_mae": 7.801717,
+        "center_rgb_mae": 7.805044,
+        "center_mean": 84.673106,
+        "center_rms": 6.816509,
+        "center_clip_pct": 0.0,
+        "rim": 120.243279,
+        "hollow": 33.622176,
+        "hollow_sd": 8.46974
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          576.005
+        ],
+        "lens_ms": [
+          316.375
+        ],
+        "raw_ceiling": 29977,
+        "rgb_mae": 14.12959,
+        "center_rgb_mae": 18.129862,
+        "center_mean": 111.906994,
+        "center_rms": 5.912733,
+        "center_clip_pct": 0.0,
+        "rim": 81.663833,
+        "hollow": 118.997141,
+        "hollow_sd": 36.629729
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2024.744
+        ],
+        "lens_ms": [
+          459.106
+        ],
+        "raw_ceiling": 42804,
+        "rgb_mae": 8.592641,
+        "center_rgb_mae": 10.047352,
+        "center_mean": 83.111008,
+        "center_rms": 9.741433,
+        "center_clip_pct": 0.0,
+        "rim": 122.641065,
+        "hollow": 33.772503,
+        "hollow_sd": 8.016838
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [
+          2576.005
+        ],
+        "lens_ms": [
+          541.845
+        ],
+        "raw_ceiling": 22118,
+        "rgb_mae": 2.568212,
+        "center_rgb_mae": 6.656593,
+        "center_mean": 92.966008,
+        "center_rms": 9.532238,
+        "center_clip_pct": 0.0,
+        "rim": 54.348047,
+        "hollow": 122.388959,
+        "hollow_sd": 27.952115
+      }
+    },
+    "sha256": {
+      "draws.json": "9de736b09d5c461158011face6ba581852c45220306c3fbcb0833e9c4f8fb9a0",
+      "study.png": "d5cca12abedff18c1c3abf17c2dc5a5531e93594576bb93d2d7f496e677bcd6d",
+      "near.png": "6c3f56a5a1cb13f2af6ac09ea258f01e868d3e730baf333cb3146ccad3f0024a",
+      "mid.png": "8eca6e065680f33a56298b5b5e26444312eb3361f92583d1765528cd3ece67dc",
+      "far.png": "88530a0ea7d425527ee518951583da3d30d1df43e3fad9ee799c3b7262f0bcb9"
+    },
+    "script": "ebc81e3fbcdf7b1ca8336857a4fb5dcc259ee8f61ce0dfb17dfb9e09356d0724"
+  },
+  "original_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "c205dbdfec21e0b29c994580f30581c2231bd7838d770f55a36f4da9d5e01e67",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50433,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 85.567876,
+        "center_rms": 7.491749,
+        "center_clip_pct": 0.0,
+        "rim": 89.277855,
+        "hollow": 30.755464,
+        "hollow_sd": 9.149395
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 51556,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 103.404631,
+        "center_rms": 5.891456,
+        "center_clip_pct": 0.0,
+        "rim": 104.216576,
+        "hollow": 107.061168,
+        "hollow_sd": 36.036228
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50433,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 83.747856,
+        "center_rms": 10.628222,
+        "center_clip_pct": 0.0,
+        "rim": 91.016299,
+        "hollow": 30.875433,
+        "hollow_sd": 8.853884
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22415,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 92.857398,
+        "center_rms": 10.287199,
+        "center_clip_pct": 0.0,
+        "rim": 56.741431,
+        "hollow": 121.202808,
+        "hollow_sd": 24.751924
+      }
+    },
+    "sha256": {
+      "draws.json": "c1c0bdc9e5a5ad7caff613978b4028a823223e07279cd6fa4ac21835a49d2b60",
+      "study.png": "d20a1ba8dd13c9b7474f4085de0b6a27ab2fbe275d446e8adf842358c6f0bac9",
+      "near.png": "0d2eddfe2a91d49b6d911bd0687757fa4d8f96be714a6d84f15318bd6e7a3b27",
+      "mid.png": "a41ac756bd59571ee15d68810c6d6c65e8f1fed4f1709c2cada6bf26a01ca41f",
+      "far.png": "44516161663fcfed269c88749470850d3232fc3d63a1cbb17c0095248b1d443a"
+    },
+    "script": "b71991881c59672cc8eb08a6e2bcfdd5ceff5436e0318c28ab183667365c2065"
+  },
+  "probe_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "fb57f91c4a08e48b9d7ccd617388af514a9617980f06dc3d918dc66b1283c47a",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48715,
+        "rgb_mae": 3.163391,
+        "center_rgb_mae": 2.85418,
+        "center_mean": 87.541083,
+        "center_rms": 7.080394,
+        "center_clip_pct": 0.0,
+        "rim": 91.606681,
+        "hollow": 30.794305,
+        "hollow_sd": 9.11393
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 52882,
+        "rgb_mae": 5.067623,
+        "center_rgb_mae": 6.491415,
+        "center_mean": 106.817577,
+        "center_rms": 5.66509,
+        "center_clip_pct": 0.0,
+        "rim": 107.613858,
+        "hollow": 109.737961,
+        "hollow_sd": 34.914307
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48715,
+        "rgb_mae": 3.30914,
+        "center_rgb_mae": 3.546739,
+        "center_mean": 85.802346,
+        "center_rms": 10.046794,
+        "center_clip_pct": 0.0,
+        "rim": 93.28472,
+        "hollow": 30.910766,
+        "hollow_sd": 8.813241
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21314,
+        "rgb_mae": 1.410827,
+        "center_rgb_mae": 3.070552,
+        "center_mean": 95.179539,
+        "center_rms": 9.777079,
+        "center_clip_pct": 0.0,
+        "rim": 57.632112,
+        "hollow": 124.546238,
+        "hollow_sd": 24.840141
+      }
+    },
+    "sha256": {
+      "draws.json": "39e07ff0ddee2268c202a514c2235ae73e82a6e9ea0d4a7409c7a36ea32b6b28",
+      "study.png": "7787bb6578ee3df4e47721714b22fea8fb8792d751e110717ece722e65970fd4",
+      "near.png": "4c5f9e991330a14c511219dc1bf12608537660ed1b7010a84165d178a4fb7dc1",
+      "mid.png": "57776aa753e9ace93a6b18cba7c8f9132d8e320b8fcefe240ae75f4364d0dc49",
+      "far.png": "a4843b4b279c36b0d1707ac6572d4b09be9665de6809214d83b741b541d5739d"
+    },
+    "script": "46f64e78d1349ce156d37f6ad1bedbbfeb2f8d77445e63d49ec87dfe9cf49fe3"
+  },
+  "shape_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "84c19c3ab21223bc90cd077431e33321e46127bbc5600d79ef4d930845c7d207",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47839,
+        "rgb_mae": 3.336394,
+        "center_rgb_mae": 3.099398,
+        "center_mean": 87.488907,
+        "center_rms": 7.045947,
+        "center_clip_pct": 0.0,
+        "rim": 91.371205,
+        "hollow": 30.835433,
+        "hollow_sd": 9.112933
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49284,
+        "rgb_mae": 5.596322,
+        "center_rgb_mae": 7.333633,
+        "center_mean": 106.965556,
+        "center_rms": 5.638301,
+        "center_clip_pct": 0.0,
+        "rim": 107.305762,
+        "hollow": 110.605417,
+        "hollow_sd": 35.389161
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47839,
+        "rgb_mae": 3.531203,
+        "center_rgb_mae": 3.870568,
+        "center_mean": 85.769392,
+        "center_rms": 10.031644,
+        "center_clip_pct": 0.0,
+        "rim": 93.020499,
+        "hollow": 30.951626,
+        "hollow_sd": 8.812823
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 20827,
+        "rgb_mae": 1.431355,
+        "center_rgb_mae": 3.188948,
+        "center_mean": 95.095446,
+        "center_rms": 9.739834,
+        "center_clip_pct": 0.0,
+        "rim": 57.609208,
+        "hollow": 124.548679,
+        "hollow_sd": 24.86901
+      }
+    },
+    "sha256": {
+      "draws.json": "7f4c04226b20e4ca6b36d1753ab59dbc689e3ddd91e17d072bf280e2d39beae3",
+      "study.png": "b33bc80acf0482c0ba8ed713028d72e598a02ff82fcc10771f7b3251e205fc0b",
+      "near.png": "9e29a400fbf4a93bc543da89b01f6e78dbd17aee118048d32e4a2498bec5b21a",
+      "mid.png": "64cf1e10367f5df547b0a1926a891d43e1356bf2f9a5b544235280d6db2ef569",
+      "far.png": "7fd38f032bcefe18c38dacaf9e6e6357856f2327bc52e17dc97bf6f260a9bea3"
+    },
+    "script": "b6f7aff0656851a7223051fe5b38345a0bbe3d2206ce92e9f1fbc182f106f294"
+  },
+  "sort_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "cd76d573bb0880d3f128cdc98ae69121c7e5affc5900e446f74180460824686e",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46106,
+        "rgb_mae": 12.981719,
+        "center_rgb_mae": 13.015714,
+        "center_mean": 86.465704,
+        "center_rms": 7.263258,
+        "center_clip_pct": 0.0,
+        "rim": 88.777449,
+        "hollow": 30.63676,
+        "hollow_sd": 8.83157
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48468,
+        "rgb_mae": 19.532504,
+        "center_rgb_mae": 27.067251,
+        "center_mean": 107.086032,
+        "center_rms": 5.636463,
+        "center_clip_pct": 0.0,
+        "rim": 108.114496,
+        "hollow": 113.324107,
+        "hollow_sd": 37.273663
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46106,
+        "rgb_mae": 13.969344,
+        "center_rgb_mae": 15.196641,
+        "center_mean": 84.728368,
+        "center_rms": 10.391025,
+        "center_clip_pct": 0.0,
+        "rim": 90.634214,
+        "hollow": 30.754391,
+        "hollow_sd": 8.50817
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 20816,
+        "rgb_mae": 4.490917,
+        "center_rgb_mae": 11.340165,
+        "center_mean": 93.576436,
+        "center_rms": 9.971522,
+        "center_clip_pct": 0.0,
+        "rim": 57.072742,
+        "hollow": 124.076129,
+        "hollow_sd": 25.196562
+      }
+    },
+    "sha256": {
+      "draws.json": "9adc5045a71b49dfd7b63c7e3d797fb017cd1dfa5e2fa65b0ef51d3bcf0ea559",
+      "study.png": "94fbf1aa9127cdbc897705b666cf577c5fc2f3ba80088b4afaba6b628ab0d1c6",
+      "near.png": "9ecdb68294bedd787211343e45019def16d449ff26a3d1379bf7504bbb66dea1",
+      "mid.png": "b07a884884095a1487047d7640846f354bf493c5bfd8dcfa527d85ade35474f3",
+      "far.png": "9ed85dca7e7f0e98080804d0614e42bda11098f8c7163efef35da3b2e151992f"
+    },
+    "script": "e838b3423356eac8170006707b68d24b6f310a1665aa5311b78cdb58a640a091"
+  },
+  "space_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "64518f25f4cae0684610bbd6fcb3dbe6187b5ce841184ae37e44d0a3ebc30d73",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50807,
+        "rgb_mae": 7.400654,
+        "center_rgb_mae": 7.746735,
+        "center_mean": 85.673854,
+        "center_rms": 7.530786,
+        "center_clip_pct": 0.0,
+        "rim": 90.176629,
+        "hollow": 30.721215,
+        "hollow_sd": 9.168531
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 52868,
+        "rgb_mae": 13.215319,
+        "center_rgb_mae": 16.309237,
+        "center_mean": 103.811874,
+        "center_rms": 5.932443,
+        "center_clip_pct": 0.0,
+        "rim": 102.7281,
+        "hollow": 108.397246,
+        "hollow_sd": 39.965774
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50807,
+        "rgb_mae": 8.238286,
+        "center_rgb_mae": 9.954934,
+        "center_mean": 83.852452,
+        "center_rms": 10.697269,
+        "center_clip_pct": 0.0,
+        "rim": 91.877851,
+        "hollow": 30.845762,
+        "hollow_sd": 8.861941
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22594,
+        "rgb_mae": 2.333695,
+        "center_rgb_mae": 6.317126,
+        "center_mean": 92.953852,
+        "center_rms": 10.332461,
+        "center_clip_pct": 0.0,
+        "rim": 56.564839,
+        "hollow": 121.204227,
+        "hollow_sd": 24.691719
+      }
+    },
+    "sha256": {
+      "draws.json": "656993b83e59be694a80a8a64d1e4d7e86e14dd3dc6813508dddb69d4c1a919e",
+      "study.png": "e3e40135216a5296a1d262bb5537415106d358754900c54fcc8e471e36eb3f0e",
+      "near.png": "e26968448a6248bdb760c51fa8455f536846c843c6711684dbbf3511b28698e5",
+      "mid.png": "ab8ac338da09fd59114551512c3bf3dce5f8b66b4a99acc203aa3a702c89b76d",
+      "far.png": "50280a11020b7f7fb7876aa1a3f39cc8b45fb15bb0d2eb3b9ac65fe60baafe0c"
+    },
+    "script": "6e1fa504c8334f88708ee05b42f396a23211daa52e472d8f4f600b8e1f324a3c"
+  },
+  "indexed_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "b069eddaa6592baa5c0ea768a3a740bdc7fa706dcfa790ad6692cc75a75f6620",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48913,
+        "rgb_mae": 9.303944,
+        "center_rgb_mae": 8.925464,
+        "center_mean": 85.993183,
+        "center_rms": 7.407457,
+        "center_clip_pct": 0.0,
+        "rim": 88.925399,
+        "hollow": 30.72873,
+        "hollow_sd": 9.261359
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50619,
+        "rgb_mae": 12.744402,
+        "center_rgb_mae": 16.534212,
+        "center_mean": 103.373581,
+        "center_rms": 5.662722,
+        "center_clip_pct": 0.0,
+        "rim": 109.753315,
+        "hollow": 110.377253,
+        "hollow_sd": 38.461017
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48913,
+        "rgb_mae": 9.93324,
+        "center_rgb_mae": 10.217676,
+        "center_mean": 84.221405,
+        "center_rms": 10.565007,
+        "center_clip_pct": 0.0,
+        "rim": 90.766273,
+        "hollow": 30.849105,
+        "hollow_sd": 8.961688
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21786,
+        "rgb_mae": 3.280526,
+        "center_rgb_mae": 8.19749,
+        "center_mean": 93.129652,
+        "center_rms": 10.175018,
+        "center_clip_pct": 0.0,
+        "rim": 57.03092,
+        "hollow": 122.110351,
+        "hollow_sd": 25.376998
+      }
+    },
+    "sha256": {
+      "draws.json": "7da679e32be1b687f84a56859367a507609e8de58ab94e457eb08fae302a3dcc",
+      "study.png": "77acf2cc89211efdae8f0bf30ac3db000a1d3e514496387e3cdd4957494e0f42",
+      "near.png": "413af7833d39dcd53b46e1600c69a430b0b2b2d15463578a5788601ba629b179",
+      "mid.png": "f29688a3cbb86fff9298621b50bd274aab1b1bf709b5e59ec94547ae254ff005",
+      "far.png": "ed5d98221e0b0e1ff8f8f9af0ad2ad72ff18008c4eb30a2a4a281b8936a8f043"
+    },
+    "script": "ec1fd8628c5eb9c1fc890ebf36aef5286d5f0e678c0c3b5199d011e319e5141a"
+  },
+  "mixed_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "9c81077deffd034c1cb61b63047d2ec101150163b4189e86dc7d5aaf2304c59e",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48566,
+        "rgb_mae": 2.403631,
+        "center_rgb_mae": 2.296043,
+        "center_mean": 86.800176,
+        "center_rms": 7.189862,
+        "center_clip_pct": 0.0,
+        "rim": 90.641944,
+        "hollow": 30.814301,
+        "hollow_sd": 9.140468
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 51191,
+        "rgb_mae": 3.748924,
+        "center_rgb_mae": 4.742683,
+        "center_mean": 105.57365,
+        "center_rms": 5.737068,
+        "center_clip_pct": 0.0,
+        "rim": 105.062438,
+        "hollow": 110.03228,
+        "hollow_sd": 35.509908
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48566,
+        "rgb_mae": 2.5381,
+        "center_rgb_mae": 2.766925,
+        "center_mean": 85.047587,
+        "center_rms": 10.246398,
+        "center_clip_pct": 0.0,
+        "rim": 92.283172,
+        "hollow": 30.932918,
+        "hollow_sd": 8.844852
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21488,
+        "rgb_mae": 1.016825,
+        "center_rgb_mae": 2.285823,
+        "center_mean": 94.311883,
+        "center_rms": 9.949948,
+        "center_clip_pct": 0.0,
+        "rim": 57.290565,
+        "hollow": 123.21701,
+        "hollow_sd": 24.802129
+      }
+    },
+    "sha256": {
+      "draws.json": "2e4522d5ac9abcc54091029da8f580acedb07af40fc148ebc15a7f113ac846b6",
+      "study.png": "db57a90917edf6403dac9be637035f434b728b63039908344cea0674c63dc16c",
+      "near.png": "38dc95ad359b6adea3d12f80347677ccde3c903c2a15e972eff97dbcd9f77b08",
+      "mid.png": "0f5dfd1381216aab946f09b1c5316a91da0a72f17663d4ff4337cfebfde4f172",
+      "far.png": "d5fe6797058974cfb9aa23e946f5a4b4cf42becc3ebd9e31de0ba40ae6bde88b"
+    },
+    "script": "4949ab51d739b35d4856ec8b0a671b42edacfccc84c122f126f62a065b1455f2"
+  },
+  "partial_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "e178b38ac0fa1cddeb690782abc5f019b8f0e3ac70efedf1d1352ffe69e5b914",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49392,
+        "rgb_mae": 9.317303,
+        "center_rgb_mae": 9.284381,
+        "center_mean": 85.96851,
+        "center_rms": 7.434321,
+        "center_clip_pct": 0.0,
+        "rim": 88.943427,
+        "hollow": 30.819135,
+        "hollow_sd": 9.267628
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 50545,
+        "rgb_mae": 13.707831,
+        "center_rgb_mae": 19.138633,
+        "center_mean": 105.333405,
+        "center_rms": 5.705199,
+        "center_clip_pct": 0.0,
+        "rim": 107.521745,
+        "hollow": 112.507947,
+        "hollow_sd": 39.619508
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49392,
+        "rgb_mae": 9.964552,
+        "center_rgb_mae": 10.612369,
+        "center_mean": 84.171755,
+        "center_rms": 10.592467,
+        "center_clip_pct": 0.0,
+        "rim": 90.808541,
+        "hollow": 30.941328,
+        "hollow_sd": 8.954861
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21974,
+        "rgb_mae": 3.292671,
+        "center_rgb_mae": 8.249165,
+        "center_mean": 93.215173,
+        "center_rms": 10.200324,
+        "center_clip_pct": 0.0,
+        "rim": 57.046945,
+        "hollow": 123.212436,
+        "hollow_sd": 25.4264
+      }
+    },
+    "sha256": {
+      "draws.json": "8052b4ad14d578aae2baf2f7f86740a5d8308fdfe2fb0bd6fb838efd6ae7fc0e",
+      "study.png": "13f898dcac4ff70afa280070e52c22bf31880fd8397954a6749dede2369ebd44",
+      "near.png": "0a44a5e4947289e4a08b134c20bce8ff7de43b8d505b4c690364f8e58eacd3c0",
+      "mid.png": "94320977b993f34251bb38dfe2da3c36fdacf9ccc4b51183f41d483973c9e44b",
+      "far.png": "35f19d1f5bf12ad8750d6d993b3ecf77d33295bbf2eb0f174fb7fb29b70e5e79"
+    },
+    "script": "d0033333300eef35600b47728a292f06a563d8c548e5565531f7fb75a4eb3d7b"
+  },
+  "combined_191713": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "bb358871a2ca2f9c2cc8854f62ec1c3cae92df99c4269865c343aeb9e8f04c62",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48895,
+        "rgb_mae": 7.882303,
+        "center_rgb_mae": 8.251815,
+        "center_mean": 86.909325,
+        "center_rms": 7.25595,
+        "center_clip_pct": 0.0,
+        "rim": 91.339473,
+        "hollow": 30.787474,
+        "hollow_sd": 9.152377
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 51518,
+        "rgb_mae": 14.404471,
+        "center_rgb_mae": 17.938836,
+        "center_mean": 105.922028,
+        "center_rms": 5.779671,
+        "center_clip_pct": 0.0,
+        "rim": 104.591571,
+        "hollow": 111.326268,
+        "hollow_sd": 39.34264
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48895,
+        "rgb_mae": 8.749348,
+        "center_rgb_mae": 10.652885,
+        "center_mean": 85.153966,
+        "center_rms": 10.341655,
+        "center_clip_pct": 0.0,
+        "rim": 92.952924,
+        "hollow": 30.908166,
+        "hollow_sd": 8.848776
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21645,
+        "rgb_mae": 2.569109,
+        "center_rgb_mae": 6.76675,
+        "center_mean": 94.402065,
+        "center_rms": 10.009459,
+        "center_clip_pct": 0.0,
+        "rim": 57.026871,
+        "hollow": 123.25547,
+        "hollow_sd": 24.755235
+      }
+    },
+    "sha256": {
+      "draws.json": "2094beb50ac11e49fc3d078d103f758d866357f2bb2b31a6bc68a30f3dbaf278",
+      "study.png": "becc566366d09c2457b2a88cc47f09e17acadbe255f3fe4442706a43bbe025c9",
+      "near.png": "2522b3140868f8ac5e85de9eba6f24896107f8967efb18610d3c11bb9c0aabe0",
+      "mid.png": "99f8c5782a4d0564f021c5950cd0aaabeea4b59529802eb0ab0578199b3d30d5",
+      "far.png": "0dce1a04bedfd07fac9bc8e73ef1c55cdee4bf7d701a1b5d611a188e1d213ddf"
+    },
+    "script": "717592c770a8d392d43008faee62f984a4118f45923a314c7e1038b40ba671c0"
+  },
+  "original_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "e9c3f62b1f57e32e2302885a63f25f00023cd91a68f7bdb8a79ee187a3b9c761",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48602,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 85.321433,
+        "center_rms": 7.311675,
+        "center_clip_pct": 0.0,
+        "rim": 105.755749,
+        "hollow": 33.230141,
+        "hollow_sd": 8.347824
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 44145,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 114.224989,
+        "center_rms": 6.248617,
+        "center_clip_pct": 0.0,
+        "rim": 56.66122,
+        "hollow": 115.949796,
+        "hollow_sd": 37.365579
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48602,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 83.538079,
+        "center_rms": 10.519735,
+        "center_clip_pct": 0.0,
+        "rim": 108.112889,
+        "hollow": 33.365321,
+        "hollow_sd": 7.942079
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 23245,
+        "rgb_mae": 0.0,
+        "center_rgb_mae": 0.0,
+        "center_mean": 90.843632,
+        "center_rms": 9.979406,
+        "center_clip_pct": 0.0,
+        "rim": 50.372569,
+        "hollow": 109.487447,
+        "hollow_sd": 24.677388
+      }
+    },
+    "sha256": {
+      "draws.json": "e292e9ea36fdeffd818a58dd0ea40557f98a1093c12a618563406d62e517a38f",
+      "study.png": "3f289568331977ea55fffcab971e39a8985597dfbd84a33cd7305f4084298153",
+      "near.png": "c1c45774ee17a9091f13c656db9dc8ad1638901db8809d480b166d183c565535",
+      "mid.png": "e868249a30737c89b76f9a438e0d774f470b7871e21672d752cc3c1624f190a3",
+      "far.png": "dc0ee3803692d8ea62495bc6bf9e06f43557a02fdda2dd73578ed099db77d918"
+    },
+    "script": "a3aee73aad2dccec1fde39d5f98941fbbc4c5253ff45e691686d638124e1adf1"
+  },
+  "probe_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "56c21c08ceba339e280fbe2fef961faa6b6966772fbf2ee1d862d4b46e487b18",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46621,
+        "rgb_mae": 3.13763,
+        "center_rgb_mae": 2.75728,
+        "center_mean": 87.214493,
+        "center_rms": 6.907608,
+        "center_clip_pct": 0.0,
+        "rim": 108.687401,
+        "hollow": 33.260929,
+        "hollow_sd": 8.250231
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 40116,
+        "rgb_mae": 4.999338,
+        "center_rgb_mae": 6.403573,
+        "center_mean": 117.865443,
+        "center_rms": 5.906395,
+        "center_clip_pct": 0.0,
+        "rim": 57.639734,
+        "hollow": 120.348582,
+        "hollow_sd": 35.733986
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46621,
+        "rgb_mae": 3.255437,
+        "center_rgb_mae": 3.420953,
+        "center_mean": 85.517822,
+        "center_rms": 9.965158,
+        "center_clip_pct": 0.0,
+        "rim": 110.925361,
+        "hollow": 33.396395,
+        "hollow_sd": 7.839083
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22234,
+        "rgb_mae": 1.404077,
+        "center_rgb_mae": 2.954579,
+        "center_mean": 93.038131,
+        "center_rms": 9.50526,
+        "center_clip_pct": 0.0,
+        "rim": 50.872951,
+        "hollow": 112.251951,
+        "hollow_sd": 25.168528
+      }
+    },
+    "sha256": {
+      "draws.json": "8a15fd43acda43dba3197214fd6dd95a343fa888ae6641b9c373f245889415f7",
+      "study.png": "0a5f7235ee224fd7a5a4780945f50a156a97ec2ea8dbce9f3337ff6250dd186c",
+      "near.png": "d12d050252baf6958f5256ec68a432a9430873374a7cf051e86a275dbe470d39",
+      "mid.png": "93231f3713f3294538fbfe62a0e90ce8d42716d8980b64eccb05bd0eadda8ea9",
+      "far.png": "53caa17f4c282a05c29cf7f1711baeb62c63e0f8203d4782064b1445e9c453b1"
+    },
+    "script": "1bb4833b11df6d437b80b18c6837130b37f4fc05c39017c2fbd463dc1d4bbec6"
+  },
+  "shape_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "41e216f23cb0b351f029978580885bd15e8abe9a68817e71241313a53668115a",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 45448,
+        "rgb_mae": 3.35198,
+        "center_rgb_mae": 3.024529,
+        "center_mean": 87.161342,
+        "center_rms": 6.902594,
+        "center_clip_pct": 0.0,
+        "rim": 108.509258,
+        "hollow": 33.310513,
+        "hollow_sd": 8.279115
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 39443,
+        "rgb_mae": 5.555169,
+        "center_rgb_mae": 7.42575,
+        "center_mean": 118.095062,
+        "center_rms": 5.902179,
+        "center_clip_pct": 0.0,
+        "rim": 57.883981,
+        "hollow": 121.003947,
+        "hollow_sd": 35.006278
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 45448,
+        "rgb_mae": 3.508286,
+        "center_rgb_mae": 3.762845,
+        "center_mean": 85.495491,
+        "center_rms": 9.952698,
+        "center_clip_pct": 0.0,
+        "rim": 110.742297,
+        "hollow": 33.443216,
+        "hollow_sd": 7.872998
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21895,
+        "rgb_mae": 1.436325,
+        "center_rgb_mae": 3.082785,
+        "center_mean": 93.006802,
+        "center_rms": 9.472924,
+        "center_clip_pct": 0.0,
+        "rim": 50.958441,
+        "hollow": 112.153822,
+        "hollow_sd": 25.148534
+      }
+    },
+    "sha256": {
+      "draws.json": "57bcd2e191024068d496c3ef7856069aa74db6bdd7a7fd3eae00551098dc1680",
+      "study.png": "45822d3d9e39c6a9cafd33aa824fc72d58db0b1c212f4aa81dc078b5e5736be3",
+      "near.png": "de57e6e90cf538aa52ac5ec7d362f6ba43631a2c386cd8dd0e8e959095e6aa8c",
+      "mid.png": "405ac5b85ae8846e07db61f5074222559d36e7f892cdf68fb97f3a25dd6ff86a",
+      "far.png": "2eccec88263dea6fd7157ac09be563544143344c9608df90d7ef18fff0b64b77"
+    },
+    "script": "8d7f48d00e2f276140d2bb2475d81b4fdf0f64716e3120fcb258c29c0b7e0319"
+  },
+  "sort_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "6374152c91570b120e37861d57d4ed051fc9cc34d796914d85c0813fbe1dc945",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46388,
+        "rgb_mae": 12.982037,
+        "center_rgb_mae": 13.027285,
+        "center_mean": 86.205364,
+        "center_rms": 7.012868,
+        "center_clip_pct": 0.0,
+        "rim": 106.079573,
+        "hollow": 33.538995,
+        "hollow_sd": 7.526629
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49773,
+        "rgb_mae": 19.477551,
+        "center_rgb_mae": 24.185778,
+        "center_mean": 115.695642,
+        "center_rms": 6.443938,
+        "center_clip_pct": 0.0,
+        "rim": 62.064205,
+        "hollow": 116.243505,
+        "hollow_sd": 36.562062
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46388,
+        "rgb_mae": 13.873713,
+        "center_rgb_mae": 15.314837,
+        "center_mean": 84.602129,
+        "center_rms": 10.208662,
+        "center_clip_pct": 0.0,
+        "rim": 108.232649,
+        "hollow": 33.650981,
+        "hollow_sd": 7.124443
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 21855,
+        "rgb_mae": 4.481698,
+        "center_rgb_mae": 11.113113,
+        "center_mean": 91.409576,
+        "center_rms": 9.612212,
+        "center_clip_pct": 0.0,
+        "rim": 50.66949,
+        "hollow": 109.452268,
+        "hollow_sd": 24.329538
+      }
+    },
+    "sha256": {
+      "draws.json": "6b61e38d3b4bdbac1eb287c345efb21c3b7f847aaf16e953a47ab6ba9beed7a3",
+      "study.png": "e12a1303249e93750ac5db379955834057b8b63dbe1c8586efa69b01a99449e0",
+      "near.png": "406a2781a369f1ed6ddce489af864469c613cefadf89dbbbb9fa95a34fd7c485",
+      "mid.png": "23cffb5587bcf88b8d363ebc3989d56f71ee8f7ca01e0412c9d676227fbc3207",
+      "far.png": "a4958e3343ecd09e1c8e3f8f9c5a47b4010015b42e34ab4526b124c936c5c143"
+    },
+    "script": "ce0e2b96065ef88488ca12b3eef176365ee16b51990fa29330851749ad351c57"
+  },
+  "space_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "194e8a8142a1e7f1808d588d753d52338d874054f665f4f38dc0e0ed4c1b6080",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49240,
+        "rgb_mae": 7.369998,
+        "center_rgb_mae": 7.551712,
+        "center_mean": 85.364421,
+        "center_rms": 7.359855,
+        "center_clip_pct": 0.0,
+        "rim": 105.851637,
+        "hollow": 33.220971,
+        "hollow_sd": 8.593106
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 43763,
+        "rgb_mae": 13.37686,
+        "center_rgb_mae": 17.925993,
+        "center_mean": 113.268397,
+        "center_rms": 6.2946,
+        "center_clip_pct": 0.0,
+        "rim": 55.871787,
+        "hollow": 116.45763,
+        "hollow_sd": 38.036184
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49240,
+        "rgb_mae": 8.10936,
+        "center_rgb_mae": 9.731521,
+        "center_mean": 83.565797,
+        "center_rms": 10.589087,
+        "center_clip_pct": 0.0,
+        "rim": 108.118582,
+        "hollow": 33.354376,
+        "hollow_sd": 8.173451
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 23317,
+        "rgb_mae": 2.337286,
+        "center_rgb_mae": 6.192047,
+        "center_mean": 90.955238,
+        "center_rms": 9.968845,
+        "center_clip_pct": 0.0,
+        "rim": 50.218761,
+        "hollow": 109.647511,
+        "hollow_sd": 24.769479
+      }
+    },
+    "sha256": {
+      "draws.json": "16201f8a85b3bc2e47a42899520804e5b35d85496421140d1f30d64299b3b3f7",
+      "study.png": "57abc3ecbf0f4f19b45c88114ba29b7a2f1893b2a6501cad9fb71d3881720d45",
+      "near.png": "d5a950b2e713b1030532d18c5653f7170d263d394521c3c8439c95d2668bb3d5",
+      "mid.png": "cc7b011992d3bf8f5d0cc02666d3a69c1a04a042d37e505d1b7e9e6fa48a722e",
+      "far.png": "adc3ceb5e38523e1cc3e5f154137d25382736016cd58d3974ca1de4e5104050a"
+    },
+    "script": "e942d42e41c59df6c911e2c9375da73f9b48315b594eefc1ae7aa109f06d0a1b"
+  },
+  "indexed_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "5d0a5a9c590e709f0b930ee6a757c2f4aac2e3b978a1081dc02f92c78eec9a25",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48215,
+        "rgb_mae": 9.22927,
+        "center_rgb_mae": 9.284704,
+        "center_mean": 85.691984,
+        "center_rms": 7.183859,
+        "center_clip_pct": 0.0,
+        "rim": 105.412199,
+        "hollow": 33.398989,
+        "hollow_sd": 7.774391
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 45764,
+        "rgb_mae": 13.550648,
+        "center_rgb_mae": 17.413803,
+        "center_mean": 114.4653,
+        "center_rms": 6.425944,
+        "center_clip_pct": 0.0,
+        "rim": 60.043105,
+        "hollow": 117.230304,
+        "hollow_sd": 36.798873
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 48215,
+        "rgb_mae": 9.796265,
+        "center_rgb_mae": 10.660607,
+        "center_mean": 83.975455,
+        "center_rms": 10.425937,
+        "center_clip_pct": 0.0,
+        "rim": 107.747781,
+        "hollow": 33.523136,
+        "hollow_sd": 7.372635
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22878,
+        "rgb_mae": 3.256888,
+        "center_rgb_mae": 7.918717,
+        "center_mean": 91.053465,
+        "center_rms": 9.858139,
+        "center_clip_pct": 0.0,
+        "rim": 50.467751,
+        "hollow": 109.397103,
+        "hollow_sd": 24.004662
+      }
+    },
+    "sha256": {
+      "draws.json": "7c2393a64b8a8958cd5f5476da19f91ad4f858f20a42fdd3933daf9091ab5fec",
+      "study.png": "be184577814f132e6f7184fb2612530fb4d1c8cbe27dd6bdbedc6f1f6fb8ddad",
+      "near.png": "9a302f8ecfcd2b73fb708ec91a0d9bf15a126277bb1cf821db49e52fb3991e32",
+      "mid.png": "4d492fb7bdedefa0b69c9b926988f5cf12abf2f993d89d2b7c13ea05a4cbc280",
+      "far.png": "b1d47045076046773ba4c5b4a2f8ae991d38e7d94eb5aebe7920f509c6c094e0"
+    },
+    "script": "111c24eaf638efa3943ca660cf043b47177e90dc17cbdff0d43e83f8461b1867"
+  },
+  "mixed_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "b1078f51130a12d23b842f2cff0da8032736861a1eaa815a6f01a72d07941d4a",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46665,
+        "rgb_mae": 2.410852,
+        "center_rgb_mae": 2.175414,
+        "center_mean": 86.449234,
+        "center_rms": 7.061906,
+        "center_clip_pct": 0.0,
+        "rim": 107.718531,
+        "hollow": 33.271185,
+        "hollow_sd": 8.277524
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 40737,
+        "rgb_mae": 3.674308,
+        "center_rgb_mae": 4.992494,
+        "center_mean": 116.662894,
+        "center_rms": 6.07091,
+        "center_clip_pct": 0.0,
+        "rim": 57.391666,
+        "hollow": 118.193369,
+        "hollow_sd": 36.561037
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 46665,
+        "rgb_mae": 2.525683,
+        "center_rgb_mae": 2.621497,
+        "center_mean": 84.746868,
+        "center_rms": 10.171769,
+        "center_clip_pct": 0.0,
+        "rim": 109.998005,
+        "hollow": 33.407401,
+        "hollow_sd": 7.872926
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22325,
+        "rgb_mae": 1.020684,
+        "center_rgb_mae": 2.225246,
+        "center_mean": 92.191828,
+        "center_rms": 9.644845,
+        "center_clip_pct": 0.0,
+        "rim": 50.73645,
+        "hollow": 111.076163,
+        "hollow_sd": 24.881443
+      }
+    },
+    "sha256": {
+      "draws.json": "45cb057d99f672ae3d1bfb69a52cf069f12e6431b492e2dc4724384e8b38edee",
+      "study.png": "df8cf6640fbdb85918590db66ed04fceb76bd8b6a25515469b9c704820d4743e",
+      "near.png": "0d457bf1f899a4908fb8da8cb6583260b7440fcd7dd49c7df6219a57ae20d237",
+      "mid.png": "5ac6d510b21f9ac49a38f95ccb4b4066150410a718001f599157f614e7778260",
+      "far.png": "2f00d410788d1f9b43034d48c41d40104064087f561af4eddfd8f642b6ba5efd"
+    },
+    "script": "39cb1b95a7c2d8f22b758ddd5a38222473908c5dc2d6a56006e56016e3b954e9"
+  },
+  "partial_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "00622fd5cff97e9ed8a7f9a25e5bf442ab6ccefb70b5f12465b45bbd6c4fde85",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47989,
+        "rgb_mae": 9.239386,
+        "center_rgb_mae": 9.170284,
+        "center_mean": 85.709091,
+        "center_rms": 7.200872,
+        "center_clip_pct": 0.0,
+        "rim": 105.69607,
+        "hollow": 33.504469,
+        "hollow_sd": 7.564611
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 49092,
+        "rgb_mae": 13.780447,
+        "center_rgb_mae": 17.430728,
+        "center_mean": 115.925446,
+        "center_rms": 6.410619,
+        "center_clip_pct": 0.0,
+        "rim": 60.046121,
+        "hollow": 114.949166,
+        "hollow_sd": 36.942889
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47989,
+        "rgb_mae": 9.823027,
+        "center_rgb_mae": 10.546199,
+        "center_mean": 84.026766,
+        "center_rms": 10.352866,
+        "center_clip_pct": 0.0,
+        "rim": 108.041789,
+        "hollow": 33.623527,
+        "hollow_sd": 7.149055
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22855,
+        "rgb_mae": 3.280219,
+        "center_rgb_mae": 7.905206,
+        "center_mean": 91.097936,
+        "center_rms": 9.845641,
+        "center_clip_pct": 0.0,
+        "rim": 50.387611,
+        "hollow": 108.515326,
+        "hollow_sd": 24.146358
+      }
+    },
+    "sha256": {
+      "draws.json": "159a47f1dc7a9468c900340e3c2d50840c08d00d249d17c045d11e8c95ea9f05",
+      "study.png": "bb26c47f63b54ac5200f5f6820829334862fc63300eb79f937900424f26759db",
+      "near.png": "c80f39814ddfdc11c3caea17dd2d1b5d8ccbde5141a42be734c3f03c7031c481",
+      "mid.png": "afb9727b84780eb40ab65590089377f9da7bed766093004d31e4c25700844e08",
+      "far.png": "3177cd81508270156cbe1b61484c42f2ea8dfc15f3d2ed7c05c68e1186f03f80"
+    },
+    "script": "e3fe768e325b2b67cbecfd68e030d0fa42bed28c933c3061378ded11503d8d9e"
+  },
+  "combined_426007": {
+    "driver": [
+      "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+    ],
+    "scene": "7d040f07e62da7d647539565747bfcc38e63da8b1571b27497e53a6fd2544a06",
+    "frames": {
+      "study": {
+        "eye": [
+          0,
+          2160,
+          4949.181750552307
+        ],
+        "focus": 0.5684404453263286,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47211,
+        "rgb_mae": 7.855866,
+        "center_rgb_mae": 8.009754,
+        "center_mean": 86.497518,
+        "center_rms": 7.098792,
+        "center_clip_pct": 0.0,
+        "rim": 107.61231,
+        "hollow": 33.272673,
+        "hollow_sd": 8.555568
+      },
+      "near": {
+        "eye": [
+          0.0,
+          440.0,
+          1008.1666528902848
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 40132,
+        "rgb_mae": 14.603841,
+        "center_rgb_mae": 19.441538,
+        "center_mean": 115.715219,
+        "center_rms": 6.110736,
+        "center_clip_pct": 0.0,
+        "rim": 56.448993,
+        "hollow": 118.419171,
+        "hollow_sd": 37.382802
+      },
+      "mid": {
+        "eye": [
+          0.0,
+          2160.0,
+          4949.181750552307
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 47211,
+        "rgb_mae": 8.622443,
+        "center_rgb_mae": 10.396489,
+        "center_mean": 84.782438,
+        "center_rms": 10.21824,
+        "center_clip_pct": 0.0,
+        "rim": 109.763093,
+        "hollow": 33.407319,
+        "hollow_sd": 8.13905
+      },
+      "far": {
+        "eye": [
+          0.0,
+          4320.0,
+          9898.363501104614
+        ],
+        "focus": 0.4528692970475959,
+        "terrain_ms": [],
+        "lens_ms": [],
+        "raw_ceiling": 22551,
+        "rgb_mae": 2.566153,
+        "center_rgb_mae": 6.633587,
+        "center_mean": 92.29856,
+        "center_rms": 9.628897,
+        "center_clip_pct": 0.0,
+        "rim": 50.530027,
+        "hollow": 111.209251,
+        "hollow_sd": 24.958925
+      }
+    },
+    "sha256": {
+      "draws.json": "13fac786ca644c56bf41dfd08ca19f1f54227eecc51b5af2ab334e1a536d91ec",
+      "study.png": "fd756366931086c159b43da3fa82f448d665052d84a524ac4b46e825e0e20d87",
+      "near.png": "b4f9fa705f21c4f5141d2dec255416755906043e2c24d07b2d9d0f3963a95d11",
+      "mid.png": "cb24c8f8bf3f0a9b8f1f1435cac918e5832ef4de48bcf35e6ad88bd5727016cd",
+      "far.png": "a8fe558f0b261d4151e5b80a92f69412df14bd677b93eef69cf38f2ad29bf1fd"
+    },
+    "script": "0d48872cc5b9d0313a77c3184689162e3b7f6ae927b0d179cf2fd2a6b6f8c5f5"
+  }
+}

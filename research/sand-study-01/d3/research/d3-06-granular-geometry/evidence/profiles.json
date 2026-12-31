@@ -1,0 +1,42 @@
+{
+  "original": {
+    "unique": 1,
+    "unchanged": 512,
+    "mean_relative_volume": 1.0,
+    "crown_p10_p50_p90": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "probe": {
+    "unique": 1,
+    "unchanged": 0,
+    "mean_relative_volume": 0.9417728781700134,
+    "crown_p10_p50_p90": [
+      0.8399999737739563,
+      0.8399999737739563,
+      0.8399999737739563
+    ]
+  },
+  "shape": {
+    "unique": 512,
+    "unchanged": 0,
+    "mean_relative_volume": 0.9344193935394287,
+    "crown_p10_p50_p90": [
+      0.7635294198989868,
+      0.864705890417099,
+      0.9414117932319641
+    ]
+  },
+  "mixed": {
+    "unique": 87,
+    "unchanged": 426,
+    "mean_relative_volume": 0.9883926510810852,
+    "crown_p10_p50_p90": [
+      0.8721411883831024,
+      1.0,
+      1.0
+    ]
+  }
+}

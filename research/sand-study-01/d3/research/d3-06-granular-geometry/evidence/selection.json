@@ -1,0 +1,47 @@
+{
+  "sort_83704216": {
+    "count": 247627,
+    "below": 148748,
+    "fraction": 0.6006937854111224
+  },
+  "partial_83704216": {
+    "count": 148748,
+    "below": 148748,
+    "fraction": 1
+  },
+  "indexed_83704216": {
+    "count": 148653,
+    "below": 89104,
+    "fraction": 0.5994093627441087
+  },
+  "sort_191713": {
+    "count": 247879,
+    "below": 148750,
+    "fraction": 0.6000911735161106
+  },
+  "partial_191713": {
+    "count": 148750,
+    "below": 148750,
+    "fraction": 1
+  },
+  "indexed_191713": {
+    "count": 148778,
+    "below": 89275,
+    "fraction": 0.6000551156757047
+  },
+  "sort_426007": {
+    "count": 248081,
+    "below": 149484,
+    "fraction": 0.6025612602335527
+  },
+  "partial_426007": {
+    "count": 149484,
+    "below": 149484,
+    "fraction": 1
+  },
+  "indexed_426007": {
+    "count": 149121,
+    "below": 89794,
+    "fraction": 0.60215529670536
+  }
+}

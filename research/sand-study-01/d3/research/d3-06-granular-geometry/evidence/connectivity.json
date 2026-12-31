@@ -1,0 +1,110 @@
+{
+  "original_83704216": {
+    "connected": 293806,
+    "fragmented": 28180
+  },
+  "probe_83704216": {
+    "connected": 270156,
+    "fragmented": 36621
+  },
+  "shape_83704216": {
+    "connected": 268073,
+    "fragmented": 37795
+  },
+  "sort_83704216": {
+    "connected": 292239,
+    "fragmented": 28241
+  },
+  "space_83704216": {
+    "connected": 322200,
+    "fragmented": 27406
+  },
+  "mixed_83704216": {
+    "connected": 288281,
+    "fragmented": 33495
+  },
+  "partial_83704216": {
+    "connected": 293288,
+    "fragmented": 28053
+  },
+  "combined_83704216": {
+    "connected": 316109,
+    "fragmented": 32729
+  },
+  "indexed_83704216": {
+    "connected": 293167,
+    "fragmented": 28164
+  },
+  "original_191713": {
+    "connected": 294348,
+    "fragmented": 28017
+  },
+  "probe_191713": {
+    "connected": 271044,
+    "fragmented": 36295
+  },
+  "shape_191713": {
+    "connected": 269374,
+    "fragmented": 37196
+  },
+  "sort_191713": {
+    "connected": 293155,
+    "fragmented": 28107
+  },
+  "space_191713": {
+    "connected": 321975,
+    "fragmented": 27334
+  },
+  "mixed_191713": {
+    "connected": 288848,
+    "fragmented": 33360
+  },
+  "partial_191713": {
+    "connected": 293908,
+    "fragmented": 28037
+  },
+  "combined_191713": {
+    "connected": 316063,
+    "fragmented": 32420
+  },
+  "indexed_191713": {
+    "connected": 293758,
+    "fragmented": 27981
+  },
+  "original_426007": {
+    "connected": 294522,
+    "fragmented": 28277
+  },
+  "probe_426007": {
+    "connected": 271416,
+    "fragmented": 36576
+  },
+  "shape_426007": {
+    "connected": 269470,
+    "fragmented": 37731
+  },
+  "sort_426007": {
+    "connected": 293399,
+    "fragmented": 28149
+  },
+  "space_426007": {
+    "connected": 322909,
+    "fragmented": 27647
+  },
+  "mixed_426007": {
+    "connected": 289057,
+    "fragmented": 33539
+  },
+  "partial_426007": {
+    "connected": 293870,
+    "fragmented": 28201
+  },
+  "combined_426007": {
+    "connected": 317027,
+    "fragmented": 32808
+  },
+  "indexed_426007": {
+    "connected": 293967,
+    "fragmented": 28188
+  }
+}

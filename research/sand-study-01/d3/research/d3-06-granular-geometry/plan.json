@@ -1,0 +1,6 @@
+{
+  "case": "grain-control",
+  "scene": "Study 01, unchanged low sun, focus 0.352, dry bed",
+  "goal": "Test whether fixed cap cuts improve grain variety without losing contact detail",
+  "run": [{"id":"D3-06","amount":1,"why":"Expose the repeated cut profile at full strength and check shell chips as a control."}]
+}

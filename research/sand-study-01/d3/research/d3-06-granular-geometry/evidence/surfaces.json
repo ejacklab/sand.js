@@ -1,0 +1,1865 @@
+{
+  "original_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438686,
+      1.121681,
+      2.046743,
+      2.900158
+    ],
+    "nearest_ratio": [
+      0.12852,
+      0.355731,
+      0.759178,
+      1.194337
+    ],
+    "close_fraction": 0.701326,
+    "neighbor_corr": 0.00352,
+    "tile_radius_cv": 0.019183,
+    "fourfold_R": 0.002198,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 450649,
+    "singletons": 128663,
+    "covered": 0.640915,
+    "height_sd": 0.900953,
+    "dark_fraction": 0.138189,
+    "mean_ao": 204.844339,
+    "rms_1": 0.509394,
+    "rms_4": 1.083119,
+    "rms_16": 1.265268,
+    "rms_64": 1.27032,
+    "center_sha": "052eb4b4ee1225fd2292235f4f70086526ad1733a38601b7957cd7f0fcd67496",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "8e05831de5a2470eb9f1a2781e3ab9e1cc03aed08cbee130b725c0ce78456962",
+    "tint_sha": "cc9ef0962ac4a44aeabb76280bbbcda19b09ade37e5fa9ff9838c0e2a7d1b7e3",
+    "winner_sha": "3494d296b519f6a65664bed92b18a9786e7febcc2257b10d9333b1df5a2bedec"
+  },
+  "probe_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438686,
+      1.121681,
+      2.046743,
+      2.900158
+    ],
+    "nearest_ratio": [
+      0.12852,
+      0.355731,
+      0.759178,
+      1.194337
+    ],
+    "close_fraction": 0.701326,
+    "neighbor_corr": 0.00352,
+    "tile_radius_cv": 0.019183,
+    "fourfold_R": 0.002198,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 428723,
+    "singletons": 121946,
+    "covered": 0.627279,
+    "height_sd": 0.819604,
+    "dark_fraction": 0.11961,
+    "mean_ao": 206.864546,
+    "rms_1": 0.480267,
+    "rms_4": 0.977017,
+    "rms_16": 1.148918,
+    "rms_64": 1.154624,
+    "center_sha": "052eb4b4ee1225fd2292235f4f70086526ad1733a38601b7957cd7f0fcd67496",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "a909d8ae4df0142fca378227eab631f10032cccd09018fcb52ddbf643a1466c2",
+    "tint_sha": "199b131013e97566f50e39260ba283e20434041410dc0877463b2cdd1b1f9932",
+    "winner_sha": "eb3152cfe9dfedafd418867db077905a4407bece41e151a13b896414d9efa791"
+  },
+  "shape_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438686,
+      1.121681,
+      2.046743,
+      2.900158
+    ],
+    "nearest_ratio": [
+      0.12852,
+      0.355731,
+      0.759178,
+      1.194337
+    ],
+    "close_fraction": 0.701326,
+    "neighbor_corr": 0.00352,
+    "tile_radius_cv": 0.019183,
+    "fourfold_R": 0.002198,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 428167,
+    "singletons": 122299,
+    "covered": 0.624533,
+    "height_sd": 0.817648,
+    "dark_fraction": 0.119308,
+    "mean_ao": 206.90102,
+    "rms_1": 0.481651,
+    "rms_4": 0.974827,
+    "rms_16": 1.145782,
+    "rms_64": 1.151816,
+    "center_sha": "052eb4b4ee1225fd2292235f4f70086526ad1733a38601b7957cd7f0fcd67496",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "0ed315bbe6625b66f6e19cca2890072c81265ecf6fe3bd14a894983938f7b09b",
+    "tint_sha": "d116dbaccbb502f65abe0227a4405326d7fb4bc2fd6cd6a2dd3d5f199233f96d",
+    "winner_sha": "29c132659b0e434da27523647ecc5ad0da57fd0ac1a937bf9659a0ac130f915c"
+  },
+  "sort_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438523,
+      1.122711,
+      2.050551,
+      2.908511
+    ],
+    "nearest_ratio": [
+      0.128131,
+      0.357674,
+      0.771324,
+      1.209596
+    ],
+    "close_fraction": 0.697082,
+    "neighbor_corr": 0.081132,
+    "tile_radius_cv": 0.129011,
+    "fourfold_R": 0.000689,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 461747,
+    "singletons": 141267,
+    "covered": 0.611946,
+    "height_sd": 0.907711,
+    "dark_fraction": 0.13262,
+    "mean_ao": 205.813626,
+    "rms_1": 0.500414,
+    "rms_4": 1.043301,
+    "rms_16": 1.218519,
+    "rms_64": 1.250851,
+    "center_sha": "452a04c97334f24d004db4ab031c57efc6a51ecc394c31cc4ddb9c53226ecb5f",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "a552f889abe9f423f8d72bfdef5f4f447a8bf534839bbab43e7ba489c1d78d6c",
+    "tint_sha": "8cc8500a74e6f7153576caf9195fb157bc63b71845eae9582ceef247acb3d76e",
+    "winner_sha": "ef3ee2dd17dd2af42c4373ef658d2b7b6577184db017a3e6ea952b6499c3fd7f"
+  },
+  "space_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      1.030656,
+      1.617965,
+      2.195847,
+      2.740244
+    ],
+    "nearest_ratio": [
+      0.26948,
+      0.52166,
+      0.876803,
+      1.174822
+    ],
+    "close_fraction": 0.465687,
+    "neighbor_corr": 0.004623,
+    "tile_radius_cv": 0.01925,
+    "fourfold_R": 0.002808,
+    "count_excess": [
+      -0.552393,
+      0.021771,
+      0.064685,
+      0.017852,
+      0.016628,
+      0.010118,
+      0.006833,
+      0.005473,
+      0.002393,
+      0.004804,
+      0.002322,
+      0.001066
+    ],
+    "exposed": 500740,
+    "singletons": 151134,
+    "covered": 0.667989,
+    "height_sd": 0.895132,
+    "dark_fraction": 0.136703,
+    "mean_ao": 205.014862,
+    "rms_1": 0.504687,
+    "rms_4": 1.071669,
+    "rms_16": 1.255537,
+    "rms_64": 1.260339,
+    "center_sha": "25bef6dc683a481642b6876ff58d94fbc25d1c40a24b40e71c757a578da0c567",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "025bdace2f24ac4def3e6c47dc582d01cfa1ac2be59b3da7bcf68c4a825ec648",
+    "tint_sha": "46f1c999d46bc63e44f85ae5c2be8134655a637b030032b902b5beceb266be2e",
+    "winner_sha": "bcd7e9f19eb43a41d02c7d16ed67f7fadd5e53ce1b69eeb03f1a917d8452f81b"
+  },
+  "mixed_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438686,
+      1.121681,
+      2.046743,
+      2.900158
+    ],
+    "nearest_ratio": [
+      0.12852,
+      0.355731,
+      0.759178,
+      1.194337
+    ],
+    "close_fraction": 0.701326,
+    "neighbor_corr": 0.00352,
+    "tile_radius_cv": 0.019183,
+    "fourfold_R": 0.002198,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 452777,
+    "singletons": 131001,
+    "covered": 0.635034,
+    "height_sd": 0.845461,
+    "dark_fraction": 0.12568,
+    "mean_ao": 206.209499,
+    "rms_1": 0.491717,
+    "rms_4": 1.011925,
+    "rms_16": 1.185574,
+    "rms_64": 1.191513,
+    "center_sha": "052eb4b4ee1225fd2292235f4f70086526ad1733a38601b7957cd7f0fcd67496",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "2b3c6e8dd22d0e9a4592db9b1d1c2cc360ffcef031c4cd81c89e9fd2ad724ded",
+    "tint_sha": "e5efb115dd1fd426ce7d12c0b1d07e93d8f28f815c063d528ba893d86a7f2245",
+    "winner_sha": "8b85ca2e6415569a66332607f3fd2e487c1b54ac9b78ddd650a56a223687792a"
+  },
+  "partial_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438104,
+      1.123369,
+      2.051812,
+      2.899482
+    ],
+    "nearest_ratio": [
+      0.1284,
+      0.356579,
+      0.764657,
+      1.199465
+    ],
+    "close_fraction": 0.699257,
+    "neighbor_corr": 0.029646,
+    "tile_radius_cv": 0.078841,
+    "fourfold_R": 0.001444,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 453891,
+    "singletons": 132550,
+    "covered": 0.631454,
+    "height_sd": 0.903895,
+    "dark_fraction": 0.136212,
+    "mean_ao": 205.165962,
+    "rms_1": 0.506549,
+    "rms_4": 1.07042,
+    "rms_16": 1.252162,
+    "rms_64": 1.265206,
+    "center_sha": "062d8e62478f3c4ef98d1526e22e1c0df2799ead6d3d7d60e3d4e665fc7d1c9a",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "13427fe05a2ed0dafaba2d0d8c7ca91a3240f44e1c5463520eaf7af872ac6022",
+    "tint_sha": "a2fe2d04fbb777a34dbab7fdac0ddd4931e76e15cd2c071af770432c1fc495cb",
+    "winner_sha": "57a8259d6536b841ab96e48da3bf015a15c632cfec3d627e947b4bc20711d96d"
+  },
+  "combined_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      1.030656,
+      1.617965,
+      2.195847,
+      2.740244
+    ],
+    "nearest_ratio": [
+      0.26948,
+      0.52166,
+      0.876803,
+      1.174822
+    ],
+    "close_fraction": 0.465687,
+    "neighbor_corr": 0.004623,
+    "tile_radius_cv": 0.01925,
+    "fourfold_R": 0.002808,
+    "count_excess": [
+      -0.552393,
+      0.021771,
+      0.064685,
+      0.017852,
+      0.016628,
+      0.010118,
+      0.006833,
+      0.005473,
+      0.002393,
+      0.004804,
+      0.002322,
+      0.001066
+    ],
+    "exposed": 501715,
+    "singletons": 152877,
+    "covered": 0.661584,
+    "height_sd": 0.839842,
+    "dark_fraction": 0.124535,
+    "mean_ao": 206.376366,
+    "rms_1": 0.486806,
+    "rms_4": 1.000724,
+    "rms_16": 1.176175,
+    "rms_64": 1.181774,
+    "center_sha": "25bef6dc683a481642b6876ff58d94fbc25d1c40a24b40e71c757a578da0c567",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "099bb232e028b99e45fd8b23224a9ddaf45a9343a1334fcf4981ec9093fe96d1",
+    "tint_sha": "4c9fc5aedb713e440ae20a95dcd5d820fa0bb1f51d0e59ae6763908ba3a1239a",
+    "winner_sha": "3320b6115b7ed0b130d8c37cdbe1131bef103b276996f2bf717df6b9958a3737"
+  },
+  "indexed_83704216": {
+    "diameter_cells": [
+      1.941439,
+      2.478741,
+      5.924037,
+      8.472486
+    ],
+    "aspect": [
+      0.531308,
+      0.689102,
+      0.869623,
+      0.979257
+    ],
+    "height_over_radius": [
+      0.338227,
+      0.61222,
+      0.897886,
+      1.053389
+    ],
+    "major_axis_R": 0.00086,
+    "nearest_cells": [
+      0.438721,
+      1.124156,
+      2.048725,
+      2.897639
+    ],
+    "nearest_ratio": [
+      0.128815,
+      0.356892,
+      0.763772,
+      1.200807
+    ],
+    "close_fraction": 0.699718,
+    "neighbor_corr": 0.031168,
+    "tile_radius_cv": 0.07902,
+    "fourfold_R": 0.00204,
+    "count_excess": [
+      0.000708,
+      0.000864,
+      -2.3e-05,
+      0.00039,
+      0.001214,
+      -0.001783,
+      0.000767,
+      0.00059,
+      0.000513,
+      0.001015,
+      0.002095,
+      0.0015
+    ],
+    "exposed": 454355,
+    "singletons": 133024,
+    "covered": 0.630907,
+    "height_sd": 0.903085,
+    "dark_fraction": 0.136502,
+    "mean_ao": 205.194573,
+    "rms_1": 0.506204,
+    "rms_4": 1.069154,
+    "rms_16": 1.249502,
+    "rms_64": 1.264117,
+    "center_sha": "3d735381eac853f80bb1d5491a2c4ba0393f4bbe1b7b59cedf1e0b538ec8489b",
+    "marks_sha": "d386b70e9d5cfc90bc3dea9022260dd8a2e0cdde341dc04dd58659d75a8af8ce",
+    "chips_sha": "09389a7c530cf8df6294a2588e67c29c946c07394c247ef6ba49a88dc8c273a6",
+    "bed_sha": "1b75ea3d5cdf6001285706ccefb4afd8380ae3804d6f00529028323f4ba485ae",
+    "seed": 845018504,
+    "top_sha": "1f195f309973d62a51694583f5d9e9daa6917e55fe82b32cb59af42dbf3a60c3",
+    "tint_sha": "b16757a374c0357ef608ab9cecd912e519322ca7bb339dd41b680139a21bbe28",
+    "winner_sha": "418e939a6d877d01476d84b48d4932a2620bb24b926924445b8d047a5c453025"
+  },
+  "original_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.434919,
+      1.121911,
+      2.049767,
+      2.896848
+    ],
+    "nearest_ratio": [
+      0.127207,
+      0.356645,
+      0.761236,
+      1.1927
+    ],
+    "close_fraction": 0.700972,
+    "neighbor_corr": 0.00012,
+    "tile_radius_cv": 0.019004,
+    "fourfold_R": 0.001589,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 451208,
+    "singletons": 128843,
+    "covered": 0.641594,
+    "height_sd": 0.905343,
+    "dark_fraction": 0.139348,
+    "mean_ao": 205.000773,
+    "rms_1": 0.512411,
+    "rms_4": 1.087141,
+    "rms_16": 1.268689,
+    "rms_64": 1.27358,
+    "center_sha": "d51ce68f237cbf5607206820e490ef3bf9d418ee2655119410a3d4bac81fbb72",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "d4be5df844bd7c46f23470dac6eaee7a5bec8d30fd3ffae556bdf7d1335e607d",
+    "tint_sha": "b8046c4c94aba6b64ef5a0a2f93dadb25800c65de0f875aba0187bbd54399752",
+    "winner_sha": "3ddbf110641bb7c28dc0fc31c6d82d69018ddc3ee7c47e65d202a113eb258903"
+  },
+  "probe_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.434919,
+      1.121911,
+      2.049767,
+      2.896848
+    ],
+    "nearest_ratio": [
+      0.127207,
+      0.356645,
+      0.761236,
+      1.1927
+    ],
+    "close_fraction": 0.700972,
+    "neighbor_corr": 0.00012,
+    "tile_radius_cv": 0.019004,
+    "fourfold_R": 0.001589,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 429329,
+    "singletons": 121990,
+    "covered": 0.627897,
+    "height_sd": 0.824301,
+    "dark_fraction": 0.120199,
+    "mean_ao": 207.029208,
+    "rms_1": 0.483333,
+    "rms_4": 0.981235,
+    "rms_16": 1.152786,
+    "rms_64": 1.158422,
+    "center_sha": "d51ce68f237cbf5607206820e490ef3bf9d418ee2655119410a3d4bac81fbb72",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "e740d34b7592dbcc00f546befa7f82d6d61392247d2113fd3f819e575cd53492",
+    "tint_sha": "d2b1e9eb37cb4484665e5ffd036bdacee6ecb8dfe3e39d30ec6f3f59d19621de",
+    "winner_sha": "f935d1376a2be55cd0be090adfd3cb473941da768b3357b35a44a005184158b8"
+  },
+  "shape_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.434919,
+      1.121911,
+      2.049767,
+      2.896848
+    ],
+    "nearest_ratio": [
+      0.127207,
+      0.356645,
+      0.761236,
+      1.1927
+    ],
+    "close_fraction": 0.700972,
+    "neighbor_corr": 0.00012,
+    "tile_radius_cv": 0.019004,
+    "fourfold_R": 0.001589,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 428780,
+    "singletons": 122210,
+    "covered": 0.625219,
+    "height_sd": 0.823404,
+    "dark_fraction": 0.120227,
+    "mean_ao": 207.052925,
+    "rms_1": 0.484876,
+    "rms_4": 0.979911,
+    "rms_16": 1.151212,
+    "rms_64": 1.157066,
+    "center_sha": "d51ce68f237cbf5607206820e490ef3bf9d418ee2655119410a3d4bac81fbb72",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "f1eab148b87ed70c975a17e4caeb8343455b8fb4f2d74704b603bcd5cbc70b78",
+    "tint_sha": "12d0e999f61d8b4e2ab96cc03eef6c08281d674afedf3b306475b16609bf5d83",
+    "winner_sha": "8f112bcb20327f561d6e3f2db686dfe7caf35159596ea89399fbd0188052e5df"
+  },
+  "sort_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.437108,
+      1.120986,
+      2.053399,
+      2.898396
+    ],
+    "nearest_ratio": [
+      0.126834,
+      0.357628,
+      0.768896,
+      1.205455
+    ],
+    "close_fraction": 0.696264,
+    "neighbor_corr": 0.073923,
+    "tile_radius_cv": 0.127664,
+    "fourfold_R": 0.002637,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 462904,
+    "singletons": 141642,
+    "covered": 0.612891,
+    "height_sd": 0.902006,
+    "dark_fraction": 0.134,
+    "mean_ao": 205.75324,
+    "rms_1": 0.499421,
+    "rms_4": 1.040442,
+    "rms_16": 1.214927,
+    "rms_64": 1.249844,
+    "center_sha": "e3e6840ae9ef36e04bd452d13110f844279f7644bfe218f6109547593b586851",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "d5d9e6da4ad95c61d95288d77c0f6e924c4b831d9ea10b2cdb8aec44beb2f2f8",
+    "tint_sha": "8d56773a7371d74ab3c64d5f256f33179f58ed25e57d0220c23f132999bd4e04",
+    "winner_sha": "969453a985a4d1767c972cbc7b34902dde7c08955a691020e3103ad33ee1fefc"
+  },
+  "space_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      1.030499,
+      1.621581,
+      2.197785,
+      2.747402
+    ],
+    "nearest_ratio": [
+      0.269598,
+      0.521279,
+      0.876666,
+      1.181888
+    ],
+    "close_fraction": 0.465687,
+    "neighbor_corr": -0.001308,
+    "tile_radius_cv": 0.01899,
+    "fourfold_R": 0.001893,
+    "count_excess": [
+      -0.55228,
+      0.020267,
+      0.06154,
+      0.014824,
+      0.01888,
+      0.011182,
+      0.005998,
+      0.005794,
+      0.004699,
+      0.002572,
+      0.000637,
+      0.00335
+    ],
+    "exposed": 500251,
+    "singletons": 150942,
+    "covered": 0.667958,
+    "height_sd": 0.900116,
+    "dark_fraction": 0.137673,
+    "mean_ao": 205.184357,
+    "rms_1": 0.50781,
+    "rms_4": 1.076758,
+    "rms_16": 1.260361,
+    "rms_64": 1.265151,
+    "center_sha": "a34376a692031140e7c5056b2db7200a0c9c8c60fd8de6b3cb87371797b8862b",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "62a90641dde0e90957378f4cef6ab543608175ae2e4235189f40adc2322b90a5",
+    "tint_sha": "7d5dd866142f5aa9378d851977906acbf12734013becd3f2862802fb2ca8d2e5",
+    "winner_sha": "23087380648fa06b4b8ba2f3a0b5b176e519290b3676339a204fb53c87506308"
+  },
+  "mixed_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.434919,
+      1.121911,
+      2.049767,
+      2.896848
+    ],
+    "nearest_ratio": [
+      0.127207,
+      0.356645,
+      0.761236,
+      1.1927
+    ],
+    "close_fraction": 0.700972,
+    "neighbor_corr": 0.00012,
+    "tile_radius_cv": 0.019004,
+    "fourfold_R": 0.001589,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 453325,
+    "singletons": 131117,
+    "covered": 0.635683,
+    "height_sd": 0.851518,
+    "dark_fraction": 0.126648,
+    "mean_ao": 206.357028,
+    "rms_1": 0.494863,
+    "rms_4": 1.016965,
+    "rms_16": 1.191626,
+    "rms_64": 1.197202,
+    "center_sha": "d51ce68f237cbf5607206820e490ef3bf9d418ee2655119410a3d4bac81fbb72",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "a9ab7727373a5dad626867226ec9728b9d82deb224bf77fefd66f1a9a244c7e7",
+    "tint_sha": "4fa0e4f7a4afd0d6485cc3b66c234df72667a98f291f099f03d988c30585594a",
+    "winner_sha": "81ccaeefaa2cf9ca48eca1137a7ff68381d87a1a141d2e59858d13a9a6349cff"
+  },
+  "partial_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.435166,
+      1.122108,
+      2.046514,
+      2.895613
+    ],
+    "nearest_ratio": [
+      0.127276,
+      0.35712,
+      0.76166,
+      1.198228
+    ],
+    "close_fraction": 0.69934,
+    "neighbor_corr": 0.028128,
+    "tile_radius_cv": 0.07805,
+    "fourfold_R": 0.001302,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 455132,
+    "singletons": 133187,
+    "covered": 0.631538,
+    "height_sd": 0.90226,
+    "dark_fraction": 0.137736,
+    "mean_ao": 205.207408,
+    "rms_1": 0.507044,
+    "rms_4": 1.069912,
+    "rms_16": 1.249688,
+    "rms_64": 1.264644,
+    "center_sha": "0d768b9b18bf8d6f5829098ce56eeae8ac88cdf9f4e8736ae6efffa3a043b5aa",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "957918822ebce9b24e23bbddd02102687067665b8ec34cc5185b849acf054d37",
+    "tint_sha": "3c12b8ba806ce140df64e38fe9d63192059be66f4982b9e3349f0487ad9fed8c",
+    "winner_sha": "839ab6a48fb529ca6778876f0c1e89ef4f44511f4ad8e76a53f2bc71a30dfaf9"
+  },
+  "combined_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      1.030499,
+      1.621581,
+      2.197785,
+      2.747402
+    ],
+    "nearest_ratio": [
+      0.269598,
+      0.521279,
+      0.876666,
+      1.181888
+    ],
+    "close_fraction": 0.465687,
+    "neighbor_corr": -0.001308,
+    "tile_radius_cv": 0.01899,
+    "fourfold_R": 0.001893,
+    "count_excess": [
+      -0.55228,
+      0.020267,
+      0.06154,
+      0.014824,
+      0.01888,
+      0.011182,
+      0.005998,
+      0.005794,
+      0.004699,
+      0.002572,
+      0.000637,
+      0.00335
+    ],
+    "exposed": 501323,
+    "singletons": 152840,
+    "covered": 0.661577,
+    "height_sd": 0.846591,
+    "dark_fraction": 0.125289,
+    "mean_ao": 206.537766,
+    "rms_1": 0.490168,
+    "rms_4": 1.006835,
+    "rms_16": 1.183469,
+    "rms_64": 1.189061,
+    "center_sha": "a34376a692031140e7c5056b2db7200a0c9c8c60fd8de6b3cb87371797b8862b",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "e80366a5bde37d2b655965cdfa99de021435ee1a6c0482eb2ffa243a3aeb640b",
+    "tint_sha": "330b0fa1202474d48bcdbfa6a52e00ee3d91c4be6a3c9fce0826e31ab86ba875",
+    "winner_sha": "f74dab37231864dc0ebb79932e758e70256a614ab498d9683e251cf746d2b340"
+  },
+  "indexed_191713": {
+    "diameter_cells": [
+      1.942206,
+      2.479262,
+      5.923609,
+      8.458996
+    ],
+    "aspect": [
+      0.531637,
+      0.689236,
+      0.869774,
+      0.979734
+    ],
+    "height_over_radius": [
+      0.338435,
+      0.612288,
+      0.897788,
+      1.053656
+    ],
+    "major_axis_R": 0.000777,
+    "nearest_cells": [
+      0.436548,
+      1.120928,
+      2.050357,
+      2.894616
+    ],
+    "nearest_ratio": [
+      0.127351,
+      0.356904,
+      0.762595,
+      1.194802
+    ],
+    "close_fraction": 0.699398,
+    "neighbor_corr": 0.025873,
+    "tile_radius_cv": 0.077862,
+    "fourfold_R": 0.001391,
+    "count_excess": [
+      -0.000134,
+      0.001817,
+      -0.001664,
+      0.001635,
+      0.002493,
+      0.00251,
+      -0.002667,
+      -0.00152,
+      0.000243,
+      0.000837,
+      -8.1e-05,
+      0.00329
+    ],
+    "exposed": 455018,
+    "singletons": 133279,
+    "covered": 0.631582,
+    "height_sd": 0.901863,
+    "dark_fraction": 0.137594,
+    "mean_ao": 205.255532,
+    "rms_1": 0.507188,
+    "rms_4": 1.069468,
+    "rms_16": 1.248249,
+    "rms_64": 1.263925,
+    "center_sha": "d0f6dfbaa82935c959f5013ef6c8af15b7a110408f712622a9f50c230a8a8677",
+    "marks_sha": "1a29ce4415c98f07e599cf3d5a68e3f563361939a18a9a1ecd4bceabbff91d56",
+    "chips_sha": "f4f1b49b9baf77ee0c7d1525439d05d77047b528eaa2e74a08e87ff3fe252dea",
+    "bed_sha": "6570fee691d1e10173ef1f68303222f7c4203e5fd6ba41fb350fed5426d4aced",
+    "seed": -943359614,
+    "top_sha": "3bcf4645e0664ef51b7c7899d4906c42b34925a8b8ae03e01b52f46624432d16",
+    "tint_sha": "90ac2634a0516c16ef2a2339cd65a5263c5638ab5ecdc711c6f5a6b343017b1e",
+    "winner_sha": "f729788a28a0707d144b19efda247e43d9bab79cbc3a3a1a446b852d5954637e"
+  },
+  "original_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.438198,
+      1.119708,
+      2.044846,
+      2.890441
+    ],
+    "nearest_ratio": [
+      0.127576,
+      0.355893,
+      0.758349,
+      1.189968
+    ],
+    "close_fraction": 0.70276,
+    "neighbor_corr": -0.003015,
+    "tile_radius_cv": 0.019635,
+    "fourfold_R": 0.002833,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 452255,
+    "singletons": 129456,
+    "covered": 0.641247,
+    "height_sd": 0.898686,
+    "dark_fraction": 0.140231,
+    "mean_ao": 203.791967,
+    "rms_1": 0.511282,
+    "rms_4": 1.081991,
+    "rms_16": 1.257425,
+    "rms_64": 1.267272,
+    "center_sha": "497385529604d8b1295d9aad37d0dcfe5b7599d2e46acfb0ee74127e8dbdf4e3",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "256b975f24e787ff4419fff6379e16422d26c3a6f1541eb92a8b7924b7d18c81",
+    "tint_sha": "15881b344417313fe602dc2babd313d229fa2265574bf9bf2dce7a82e6f67cab",
+    "winner_sha": "5f6c35a9f6d77eec9b9dfbe36b5160b68ae1c4f4eb1422d52a7d1ab9c42590e0"
+  },
+  "probe_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.438198,
+      1.119708,
+      2.044846,
+      2.890441
+    ],
+    "nearest_ratio": [
+      0.127576,
+      0.355893,
+      0.758349,
+      1.189968
+    ],
+    "close_fraction": 0.70276,
+    "neighbor_corr": -0.003015,
+    "tile_radius_cv": 0.019635,
+    "fourfold_R": 0.002833,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 430452,
+    "singletons": 122460,
+    "covered": 0.627577,
+    "height_sd": 0.818519,
+    "dark_fraction": 0.121065,
+    "mean_ao": 205.777084,
+    "rms_1": 0.482409,
+    "rms_4": 0.97676,
+    "rms_16": 1.14281,
+    "rms_64": 1.153086,
+    "center_sha": "497385529604d8b1295d9aad37d0dcfe5b7599d2e46acfb0ee74127e8dbdf4e3",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "0052fb7c2d1a0c5173c702807857718f365a6ab58c50e8db64d821dd2d63774b",
+    "tint_sha": "83faa181c2e86b19a1aae8448ef8be6f7aec0aa230219feeeea299fcdf8378de",
+    "winner_sha": "c84c77efb67d79f54a4599bbbbb6c495d5a538ba3f4cbe833569d815106f0869"
+  },
+  "shape_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.438198,
+      1.119708,
+      2.044846,
+      2.890441
+    ],
+    "nearest_ratio": [
+      0.127576,
+      0.355893,
+      0.758349,
+      1.189968
+    ],
+    "close_fraction": 0.70276,
+    "neighbor_corr": -0.003015,
+    "tile_radius_cv": 0.019635,
+    "fourfold_R": 0.002833,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 429827,
+    "singletons": 122626,
+    "covered": 0.624844,
+    "height_sd": 0.81668,
+    "dark_fraction": 0.12066,
+    "mean_ao": 205.815716,
+    "rms_1": 0.48385,
+    "rms_4": 0.974504,
+    "rms_16": 1.13977,
+    "rms_64": 1.150298,
+    "center_sha": "497385529604d8b1295d9aad37d0dcfe5b7599d2e46acfb0ee74127e8dbdf4e3",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "0b17aca552540b0a7dc8e4ed00318a88364a5e12a8e38f0acc6c7ea3ef34f684",
+    "tint_sha": "2f6a2e5700125ab03a016c69f17ac60c5844fec99728d5bb220275986be0bd5c",
+    "winner_sha": "4eb8966cc7a6bc3ecddc933a8852197875e20c480b0eaf7b4044fcbed65137df"
+  },
+  "sort_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.436864,
+      1.117429,
+      2.040036,
+      2.889172
+    ],
+    "nearest_ratio": [
+      0.127173,
+      0.35706,
+      0.767053,
+      1.204383
+    ],
+    "close_fraction": 0.698327,
+    "neighbor_corr": 0.078683,
+    "tile_radius_cv": 0.128861,
+    "fourfold_R": 0.001157,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 463423,
+    "singletons": 141875,
+    "covered": 0.611639,
+    "height_sd": 0.899333,
+    "dark_fraction": 0.132915,
+    "mean_ao": 204.665275,
+    "rms_1": 0.500121,
+    "rms_4": 1.038807,
+    "rms_16": 1.207398,
+    "rms_64": 1.239446,
+    "center_sha": "b4bfeb9155f3ba8e58076ed6bee6b4083f1c1c316d027e11679ef15721b9d5e8",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "51fa664ce7448027888c9e4fd0e214318813c8f5c6b777d90781fe8bed684f19",
+    "tint_sha": "5515f7e090850b5474b5809df09a77a286d8f53eded0452180c5d3a59d0f51c7",
+    "winner_sha": "44884bc46b4115c2083f17f7ee2a67ffbbf228ad585f98062dba54686fe7ae92"
+  },
+  "space_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      1.026859,
+      1.617069,
+      2.196872,
+      2.741833
+    ],
+    "nearest_ratio": [
+      0.270182,
+      0.519664,
+      0.877088,
+      1.178267
+    ],
+    "close_fraction": 0.468119,
+    "neighbor_corr": 0.003361,
+    "tile_radius_cv": 0.019742,
+    "fourfold_R": 0.002645,
+    "count_excess": [
+      -0.550959,
+      0.02032,
+      0.068183,
+      0.01328,
+      0.018128,
+      0.013319,
+      0.00708,
+      0.004206,
+      0.000168,
+      0.00436,
+      2.3e-05,
+      0.002888
+    ],
+    "exposed": 501857,
+    "singletons": 151301,
+    "covered": 0.668225,
+    "height_sd": 0.893059,
+    "dark_fraction": 0.138448,
+    "mean_ao": 203.952453,
+    "rms_1": 0.507055,
+    "rms_4": 1.072257,
+    "rms_16": 1.248303,
+    "rms_64": 1.259269,
+    "center_sha": "a200a009d70da2c3abf74c1fd695a3301358c1e8eb7e76d8cea5725546138a89",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "d7e95256d9e4e27939cbd18aabadf31f721513efb5385024bc9f64f297dee73a",
+    "tint_sha": "14b534e6842543796faa1eef57b75d69d6453af637a8cd0831561a46e7ba82bd",
+    "winner_sha": "5c6df8c1c8b53f16ab31d6c51bc49439a7ead67bf7bb279235106ac8d102c014"
+  },
+  "mixed_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.438198,
+      1.119708,
+      2.044846,
+      2.890441
+    ],
+    "nearest_ratio": [
+      0.127576,
+      0.355893,
+      0.758349,
+      1.189968
+    ],
+    "close_fraction": 0.70276,
+    "neighbor_corr": -0.003015,
+    "tile_radius_cv": 0.019635,
+    "fourfold_R": 0.002833,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 454246,
+    "singletons": 131650,
+    "covered": 0.63531,
+    "height_sd": 0.844611,
+    "dark_fraction": 0.12727,
+    "mean_ao": 205.135024,
+    "rms_1": 0.493789,
+    "rms_4": 1.011603,
+    "rms_16": 1.17971,
+    "rms_64": 1.190097,
+    "center_sha": "497385529604d8b1295d9aad37d0dcfe5b7599d2e46acfb0ee74127e8dbdf4e3",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "fa6229915a4fccfe8d914d56d0cd554684c4c7db847539617297c8a7683b816a",
+    "tint_sha": "bae44f47eba935890aeb8c94bd99e21a262e0954c23c8c8aa0769a5e056a0a0e",
+    "winner_sha": "dda2535837fcbf4447a043550cafc32f04d788cc9b5302b17a5cfafcf46ec890"
+  },
+  "partial_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.435973,
+      1.117744,
+      2.038286,
+      2.885888
+    ],
+    "nearest_ratio": [
+      0.127323,
+      0.355289,
+      0.760753,
+      1.19513
+    ],
+    "close_fraction": 0.702159,
+    "neighbor_corr": 0.027224,
+    "tile_radius_cv": 0.079101,
+    "fourfold_R": 0.002643,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 455994,
+    "singletons": 133923,
+    "covered": 0.630875,
+    "height_sd": 0.897684,
+    "dark_fraction": 0.137224,
+    "mean_ao": 204.074906,
+    "rms_1": 0.507013,
+    "rms_4": 1.067059,
+    "rms_16": 1.240141,
+    "rms_64": 1.255155,
+    "center_sha": "f15d5ccec41b5304e16514c3021c1c4648aa9c171778f974a303bbd066ea06e4",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "9a0a679fd9c043b1332117b4ee1fe34edf88e60d99e1e16e186ecc3ac808a104",
+    "tint_sha": "f8de2d7c78da6ac107d54045e89d9d12f209cf4a8366836aae452683b91259f9",
+    "winner_sha": "aec1862f498107e205a37e5eb1370d9a3406c4690881196fd6899551e6f24fc2"
+  },
+  "combined_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      1.026859,
+      1.617069,
+      2.196872,
+      2.741833
+    ],
+    "nearest_ratio": [
+      0.270182,
+      0.519664,
+      0.877088,
+      1.178267
+    ],
+    "close_fraction": 0.468119,
+    "neighbor_corr": 0.003361,
+    "tile_radius_cv": 0.019742,
+    "fourfold_R": 0.002645,
+    "count_excess": [
+      -0.550959,
+      0.02032,
+      0.068183,
+      0.01328,
+      0.018128,
+      0.013319,
+      0.00708,
+      0.004206,
+      0.000168,
+      0.00436,
+      2.3e-05,
+      0.002888
+    ],
+    "exposed": 502939,
+    "singletons": 153104,
+    "covered": 0.661782,
+    "height_sd": 0.839129,
+    "dark_fraction": 0.125663,
+    "mean_ao": 205.295333,
+    "rms_1": 0.489335,
+    "rms_4": 1.002029,
+    "rms_16": 1.170696,
+    "rms_64": 1.182456,
+    "center_sha": "a200a009d70da2c3abf74c1fd695a3301358c1e8eb7e76d8cea5725546138a89",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "447feac577b3e8529b3a5638a1ad08397bbc56721cc42e3df1c6822e947cee55",
+    "tint_sha": "6168c9e9864bb548a4bda4efa8e5ecca526cfb7db370d7fc96634ac723defc3f",
+    "winner_sha": "347ccde06fc747312fa1aacfe784ed3163421e7f6877774a87d91ea843906572"
+  },
+  "indexed_426007": {
+    "diameter_cells": [
+      1.94186,
+      2.478514,
+      5.927674,
+      8.471798
+    ],
+    "aspect": [
+      0.531153,
+      0.689023,
+      0.869166,
+      0.979539
+    ],
+    "height_over_radius": [
+      0.33794,
+      0.611496,
+      0.898017,
+      1.054046
+    ],
+    "major_axis_R": 0.000737,
+    "nearest_cells": [
+      0.437032,
+      1.117726,
+      2.041681,
+      2.89119
+    ],
+    "nearest_ratio": [
+      0.127173,
+      0.356054,
+      0.759556,
+      1.191042
+    ],
+    "close_fraction": 0.701946,
+    "neighbor_corr": 0.026246,
+    "tile_radius_cv": 0.078863,
+    "fourfold_R": 0.002705,
+    "count_excess": [
+      0.000129,
+      0.002146,
+      0.003389,
+      0.000268,
+      0.002698,
+      0.000981,
+      0.00441,
+      -0.000188,
+      0.000651,
+      0.000643,
+      0.001497,
+      0.00123
+    ],
+    "exposed": 455869,
+    "singletons": 133714,
+    "covered": 0.630496,
+    "height_sd": 0.898462,
+    "dark_fraction": 0.137935,
+    "mean_ao": 204.096043,
+    "rms_1": 0.507136,
+    "rms_4": 1.067404,
+    "rms_16": 1.240627,
+    "rms_64": 1.255436,
+    "center_sha": "8c24cb4e3ed18a4001bd1062c849111418d51c04c3fe0dfa1800d153b32882bc",
+    "marks_sha": "ca6dd79e226698f93966ae3b8308d026463a50851659486d71c3132f96498396",
+    "chips_sha": "3c9684d9a6bd2055043750b58b39f572be4ca770622e04ebf1746e6f83f0df04",
+    "bed_sha": "47e4430692de4370ce0bb761fea4e73c0b1c4a99380df93e99b84212b5656e2e",
+    "seed": -1355173560,
+    "top_sha": "08296578542082a7321734eff487e70bd11bb017b14d882bffacea84e295c190",
+    "tint_sha": "de2edf62d753698d729dbaf8156a1a3aab39e093779fb2c6e09ecf897325e271",
+    "winner_sha": "3cd76bfda24883066e5652510a54d15ed48fa0621b22ae0fabe90d8cc51a878a"
+  }
+}
