@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sand.js · Glints in motion</title>
+<style>
+:root{color-scheme:dark;--sand:#ffc58b}
+body{margin:0 auto;background:#151b20;color:#f8eddf;font:16px/1.5 system-ui,sans-serif;max-width:1260px;padding:24px}
+h1{font:normal clamp(28px,4vw,46px)/1.2 Georgia,serif;margin:.4em 0}
+header{border-bottom:1px solid #5c5146;padding-bottom:14px}
+small,a,output{color:var(--sand)}
+nav,.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:24px 0}
+button,select{font:inherit;padding:8px 12px;border:1px solid #726458;background:#232a30;border-radius:6px}
+select{max-width:100%}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px}
+canvas{width:100%;height:auto;image-rendering:pixelated;display:block;margin-top:12px;background:#090909}
+input{flex:1;min-width:100px;accent-color:var(--sand)}
+footer{font-size:14px;color:#cdc2b7}
+output{min-width:7em}
+</style>
+<header><small>SAND.JS &nbsp; / &nbsp; STUDY 01 &nbsp; / &nbsp; D3-08</small>
+<h1>Follow a glint through one pixel</h1>
+Move the slider in quarter-pixel steps. Compare the light from the direct reflection with the final grains after focus.</header>
+<nav><label>View <select id="view"><option value="motion">Direct light</option><option value="encoded">Before focus</option><option value="focused">After focus</option></select></label>
+<button id="swap">Swap sides</button><small id="status" role="status"></small></nav>
+<main>
+<section><select id="left" aria-label="Left treatment"></select><canvas id="a"></canvas></section>
+<section><select id="right" aria-label="Right treatment"></select><canvas id="b"></canvas></section>
+</main>
+<div class="bar"><label for="phase">Sample offset</label><input type="range" id="phase" min="0" max="4" value="0"><output id="position"></output></div>
+<footer>
+<p id="note"></p>
+<p>The crops are enlarged with nearest-neighbor sampling. A five-position sweep tests crawling within a pixel. It cannot show long-term flicker. The arrows on the slider step through the measured frames.</p>
+<a href="evidence/motion.webp">Direct light plate</a> · <a href="evidence/distance.webp">Three distances</a> · <a href="evidence/models.webp">Native stills</a>
+</footer>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const modes = {
+  motion: [240,160,'Linear direct red mapped with a square root, clipped at 0.5 for visibility. The reference averages 64 raster samples per pixel.'],
+  encoded: [240,160,'The intermediate texture contains square-root encoded RGB. The direct highlight is only one part of this color.'],
+  focused: [162,108,'Original 52-tap focus, tone curve and dither. The smaller crop covers approximately the same area at output resolution.']
+};
+const names = ['Original','Glint off','Stock probe','A · Ellipse','B · Four samples','C · Finite facets','A1 · Limited'];
+const left = el('left'), right = el('right'), phase = el('phase'), view = el('view');
+let sheet;
+function draw() {
+  el('position').textContent = (phase.value/4).toFixed(2)+' px';
+  if (!sheet || !sheet.naturalWidth) return;
+  const [w,h] = modes[view.value];
+  for (const [choice,canvas] of [[left,el('a')],[right,el('b')]]) {
+    canvas.width=w;
+    canvas.height=h;
+    canvas.getContext('2d').drawImage(sheet,150+phase.value*(w+8),42+choice.selectedIndex*(h+8),w,h,0,0,w,h);
+  }
+}
+function load() {
+  const options = view.value==='motion' ? ['64 samples',...names] : names;
+  for (const choice of [left,right]) {
+    const previous = choice.value;
+    choice.replaceChildren();
+    for (const label of options) choice.add(new Option(label,label));
+    choice.value = options.includes(previous) ? previous : choice===left ? names[0] : names[6];
+    choice.onchange=draw;
+  }
+  el('note').textContent=modes[view.value][2];
+  el('status').textContent='Loading local plate…';
+  sheet=new Image();
+  sheet.onload=()=>{el('status').textContent='';draw();};
+  sheet.onerror=()=>{el('status').textContent='Keep the evidence folder next to this file.';};
+  sheet.src='evidence/'+view.value+'.webp';
+}
+phase.oninput=draw;
+el('swap').onclick=()=>{[left.value,right.value]=[right.value,left.value];draw();};
+view.onchange=load;
+load();
+</script>
+</html>
