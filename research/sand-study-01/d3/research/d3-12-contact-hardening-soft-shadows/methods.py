@@ -67,7 +67,7 @@ SLICES = """
     // Ordered crossings of grid lines and triangle diagonals.
     const events=[];
     for(const rate of [dx,-dy,Math.abs(dx+dy)])
-      for(let j=1;j/rate*low*step<=ceiling-floorHeight && j/rate<W+H;j++)
+      for(let j=1;j<rate*(W+H) && j/rate*low*step<=ceiling-floorHeight;j++)
         events.push(j/rate);
     events.sort((a,b)=>a-b);
     const path=[];
@@ -75,7 +75,9 @@ SLICES = """
       if(path.length && t-path[path.length-1].t<1e-9)continue;
       const a=t*dx,b=t*dy;
       const ix=Math.abs(a-Math.round(a))<1e-9,iy=Math.abs(b-Math.round(b))<1e-9;
-      const x=ix?Math.round(a):Math.floor(a),y=iy?Math.round(b):Math.floor(b);
+      const x=ix?Math.round(a):Math.floor(a);
+      // Stride 1-W goes right and up. Start a diagonal at its larger y.
+      const y=iy?Math.round(b):(ix?Math.floor(b):Math.ceil(b));
       path.push({t,x,y,i:x+W*y,stride:ix?(iy?0:W):(iy?1:1-W),f:ix?(iy?0:b-y):a-x,d:t*step});
     }
     for(let y=0;y<H;y++)for(let x=0;x<W;x++){
@@ -110,6 +112,11 @@ def scan(name,e,r):
     import math
     if not 0<r<e<1.4:
         raise ValueError('Require a low light above the horizon')
+    if name in ('disk5','adaptive'):
+        # The five slice centers span s = -0.8 ... 0.8. Traversal assumes
+        # positive dx and -dy and a finite, forward upper elevation slope.
+        if e+r >= math.pi/2 or .8*math.tan(r) >= math.cos(e):
+            raise ValueError('Slices must stay below zenith and travel toward +x and -y')
     header = f"""
   const sn={math.sin(e)},cs0={math.cos(e)},radius={math.tan(r)};
   const result=new Float32Array(W*H);

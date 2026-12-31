@@ -109,10 +109,12 @@ def images(root):
 
 
 def report(root,products):
-    obs,data = evidence.read(root)
-    d = json.loads(products['data.json'])
-    if d['hashes']!=obs['frames'] or products['walls.json']!=data['walls.json']:
-        raise ValueError('Report input changed')
+    # The frame hashes alone say nothing about the numbers copied into the table.
+    current = measure(root)
+    for key,value in current.items():
+        if products.get(key)!=value:
+            raise ValueError('Report input changed: '+key)
+    d = json.loads(current['data.json'])
     lines = ['# Measured results','',
              '| Kernel | Uniform MAE | Edge MAE | Partial MAE | Scan ms | Surface ms | Cache ms | Focus ms | Lines |',
              '|---|---:|---:|---:|---:|---:|---:|---:|---:|']

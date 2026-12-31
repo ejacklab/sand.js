@@ -20,6 +20,25 @@ from methods import scan
 
 
 class Controls(unittest.TestCase):
+    def test_distant_diagonal(self):
+        # One high vertex, far enough for the outer slices to cross x+y=±1.
+        # Only the middle slice is blocked. Its area is the strip |s| <= 1/5.
+        blocked = 2*(np.arcsin(.2)+.2*np.sqrt(.96))/np.pi
+        grid = np.zeros((145,145),np.float32)
+        grid[8,135] = 45*1.13
+        for name in ('disk5','adaptive'):
+            js = numeric.PRE+'const W=145,H=W,raw=new Float32Array(W*H),tint=new Uint8Array(W*H*4);\n'
+            js += numeric.kernel(name)+'\nprocess.stdout.write(Buffer.from(raw.buffer));'
+            v = np.frombuffer(numeric.node(js,grid),np.float32).reshape(grid.shape)
+            self.assertAlmostEqual(v[140,3],1-blocked,places=6,msg=name)
+
+    def test_unsupported_slice_angles(self):
+        for name in ('disk5','adaptive'):
+            for e,r in ((1.,.7),(.8,.74),(1.3,.28)):
+                with self.subTest(name=name,e=e,r=r), self.assertRaises(ValueError):
+                    scan(name,e,r)
+            scan(name,E,2*R)
+
     def test_isolation(self):
         original = source('original')
         for name in evidence.NAMES:
@@ -89,6 +108,31 @@ class Integrity(unittest.TestCase):
         with self.substitute('numeric/samples.npy',b'changed'):
             with self.assertRaisesRegex(ValueError,'Artifact mismatch'):
                 publish.report(self.root,{})
+
+    def test_timing_record(self):
+        raw = json.loads((self.root/'original/run.json').read_bytes())
+        raw['generation_ms'][1] /= 10
+        with self.substitute('original/run.json',json.dumps(raw).encode()):
+            with self.assertRaisesRegex(ValueError,'Artifact mismatch'):
+                publish.report(self.root,{})
+
+    def test_report_inputs(self):
+        products = publish.measure(self.root)
+        clean = products['data.json']
+        # Keep all frame hashes intact. Each edit alone must invalidate the report.
+        for key in ('timing','error','warmth'):
+            with self.subTest(key=key):
+                data = json.loads(clean)
+                disk = data['images']['disk5']
+                if key=='timing':
+                    disk['meta']['generation_ms'][1] = 1.
+                elif key=='error':
+                    data['results']['partial']['disk5']['mae'] = .999
+                else:
+                    disk['focus']['warmth'] = data['images']['original']['focus']['warmth']
+                products['data.json'] = publish.encode(data)
+                with self.assertRaisesRegex(ValueError,'Report input changed: data.json'):
+                    publish.report(self.root,products)
 
     def test_record_and_mix(self):
         path, = self.root.glob('original-*.json')
