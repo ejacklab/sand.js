@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 01 · Grain contacts</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#171c22; color:#e0e7ed; font:16px/1.5 system-ui,sans-serif }
+main { margin:auto; padding:24px 16px; max-width:1056px }
+h1 { font-size:clamp(22px,4vw,34px); color:#ffca89; margin:0 0 8px }
+nav,footer { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:8px }
+select,button { background:#2b343f; color:inherit; padding:6px; font:inherit; border:1px solid #8495a6; border-radius:4px }
+figure { margin:16px 0 0; aspect-ratio:16/9; position:relative; --split:50% }
+img { position:absolute; width:100%; height:100% }
+#left { clip-path:inset(0 calc(100% - var(--split)) 0 0) }
+figure::after { content:''; position:absolute; top:0; bottom:0; left:var(--split); width:2px; background:white; pointer-events:none }
+input { width:100%; accent-color:#ffca89; margin:10px 0 }
+a { color:#ffca89 }
+p { color:#c7d0db }
+</style>
+<main>
+<h1>Study 01 &nbsp;/&nbsp; Grain contacts</h1>
+<p>Move the divider across the dark hollow, then compare the sunlit grains at right. These half-size previews retain the original focus and exposure.</p>
+<nav>
+<label>Left <select id="a"></select></label>
+<button id="swap">Swap sides</button>
+<label>Right <select id="b"></select></label>
+</nav>
+<figure>
+<img id="right" alt="Right comparison">
+<img id="left" alt="Left comparison">
+</figure>
+<input type="range" aria-label="Divider position" min="0" max="100" value="50">
+<footer>
+<a href="evidence/choice.webp">Native brightness comparison</a>
+<a href="evidence/targets.webp">Unlit contact tests</a>
+<a href="evidence/views.webp">Three distances</a>
+</footer>
+<p>Grid 8 and Fan 16 use the study’s original lighting formula. The graded version applies Grid 8 only to ambient light and adjusts the existing broad hollow shading.</p>
+</main>
+<script>
+const find = selector => document.querySelector( selector );
+const a = find( '#a' ), b = find( '#b' );
+const options = { original: 'Original', lattice: 'Grid 8', fan: 'Fan 16', graded: 'Grid 8 · graded' };
+for ( const menu of [ a, b ] ) {
+	for ( const [ key, text ] of Object.entries( options ) ) menu.add( new Option( text, key ) );
+	menu.onchange = show;
+}
+b.value = 'graded';
+function show() {
+	find( '#left' ).src = 'evidence/' + a.value + '.webp';
+	find( '#right' ).src = 'evidence/' + b.value + '.webp';
+}
+find( '#swap' ).onclick = () => {
+	[ a.value, b.value ] = [ b.value, a.value ];
+	show();
+};
+find( 'input' ).oninput = event => {
+	find( 'figure' ).style.setProperty( '--split', event.target.value + '%' );
+};
+show();
+</script>
+</html>

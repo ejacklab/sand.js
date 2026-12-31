@@ -1,0 +1,6 @@
+{
+  "case": "grain-contact",
+  "scene": "Dry Study 01, initial focus, low sun",
+  "goal": "Separate local sky obstruction from repeated valley darkening without losing the hollow.",
+  "run": [{"id":"D3-09","amount":1,"why":"Equalize the axial and diagonal contributions and check for residual orientation and contact errors."}]
+}

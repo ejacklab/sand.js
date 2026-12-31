@@ -1,0 +1,34 @@
+{
+ "original": {
+  "browser": "d3edc35fb200433afcad7e8fe66dee2949dceb8c7adada366a0c4455b6b06fd9",
+  "page": "39eaf890831e67228afc02af5fe251329fe314fce642a0fa56da9657f4a1839a",
+  "mean": 0.1973029242621528,
+  "p95": 1.0,
+  "max": 107,
+  "public_changed": 0
+ },
+ "probe": {
+  "browser": "f81fc04fc48cb33d7b1710d1c525e2efb3a82fabdaf7be1c7483c52d85c19f6e",
+  "page": "1c898bc59ca39ed9504af526baf561b930f2d7c8e284696a6084a76e0a39ef8e",
+  "mean": 0.19741510461877892,
+  "p95": 1.0,
+  "max": 107,
+  "public_changed": 1664631
+ },
+ "lattice": {
+  "browser": "cdbce2e296bdc461e9a665e6de94ce9b45fdd5777038d0308fca9c2c6a51abff",
+  "page": "fdc47c0d86cefbc01ec42a4d51661036851e801673d9aef46cc9ab85c9711e11",
+  "mean": 0.19658759788230615,
+  "p95": 1.0,
+  "max": 95,
+  "public_changed": 2336739
+ },
+ "graded": {
+  "browser": "90bb3946cb9cb7dcf1a018d3d2b76c068665205122fe538007766ce39bca9ff6",
+  "page": "b679d7d05db27bb378a314e57652be31c86da2ea8daa138cb25c7c84e55dff89",
+  "mean": 0.19630276715313946,
+  "p95": 1.0,
+  "max": 98,
+  "public_changed": 2355099
+ }
+}
